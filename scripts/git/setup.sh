@@ -48,6 +48,11 @@ add_remote() {
 add_remote origin "$GITEE_URL"
 add_remote backup "$GITHUB_URL"
 add_remote upstream "$UPSTREAM_URL"
+# 上游只读：把 push URL 指向一个无效值，避免误推
+if git remote get-url upstream >/dev/null 2>&1; then
+  git remote set-url --push upstream "DISABLED_READ_ONLY_UPSTREAM"
+  say "  upstream push 已禁用（只读）"
+fi
 
 say ""
 say "== 3. 仓库级策略（不影响全局） =="
