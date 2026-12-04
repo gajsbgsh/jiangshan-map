@@ -1,0 +1,17 @@
+# Keep text files normalized to LF across macOS, Linux, and Windows
+* text=auto eol=lf
+
+# Shell scripts must stay LF or they fail on macOS/Linux with $'\r': command not found
+*.sh text eol=lf
+
+# Collapse generated bundles in PR diffs
+js/atlas_snapshots.js linguist-generated=true
+js/atlas_boot.js linguist-generated=true
+js/snapshots/*.js linguist-generated=true
+js/event_pinyin.js linguist-generated=true
+js/poetry_index.js linguist-generated=true
+js/poetry_lines.js linguist-generated=true
+data/poetry/place-chain.json linguist-generated=true
+
+# Auto-resolve ?v= / data-v-* cache-busting hash conflicts in index.html
+index.html merge=sync-version

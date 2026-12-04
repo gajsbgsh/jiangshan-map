@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "module": "poetry",
+  "updated": "2026-12-04",
+  "note": "诗词模块的唯一配置入口。构建器、核对脚本与文档都读这里，避免路径与阈值散落在代码里。前端不请求本文件（多一次往返），其检索权重由构建期写入 poetry_index.js 的 meta，改这里后需重新 build。",
+
+  "source": {
+    "dir": "../poem_solo/poem_solo",
+    "index": "data/index.js",
+    "lines": "data/lines.js",
+    "sentences": "data/sentences.js",
+    "envOverride": "POEM_SOLO_DIR"
+  },
+
+  "output": {
+    "index": "js/poetry_index.js",
+    "lines": "js/poetry_lines.js",
+    "placeChain": "data/poetry/place-chain.json",
+    "auditReport": "data/poetry/audit-report.json"
+  },
+
+  "chronology": {
+    "file": "data/poetry/chronology.json",
+    "requireBasis": true,
+    "allowedConf": ["exact", "circa", "disputed"],
+    "note": "系年表是年份与地点唯一权威；行迹站点只用来补坐标，不参与定年。"
+  },
+
+  "dataset": {
+    "coreLimit": 10000,
+    "includeSentences": true,
+    "note": "只收精选 1 万首；全库 46 万首既无系年也无正文译文，收进来只会让索引膨胀。"
+  },
+
+  "runtime": {
+    "indexUrl": "js/poetry_index.js",
+    "linesUrl": "js/poetry_lines.js",
+    "prefetch": "on-load",
+    "searchBudget": 6,
+    "note": "prefetch=on-load：首屏 load 后立即取索引；不要改回 idle/timeout，实测会把首搜推迟 1 秒以上。"
+  },
+
+  "search": {
+    "weights": {
+      "titleExact": 100,
+      "titlePrefix": 92,
+      "authorExact": 88,
+      "titleContains": 84,
+      "firstLine": 70,
+      "place": 64
+    },
+    "note": "authorExact 必须高于 titleContains，否则搜「杜甫」会先出《沙丘城下寄杜甫》（李白作）。"
+  },
+
+  "placeChain": {
+    "groupBy": ["dynasty", "place", "poet"],
+    "minPoemsPerNode": 1,
+    "note": "年代→地点→诗人→诗词。只收有核定地点的诗；无地点的归入 pending，不强行归组。"
+  }
+}

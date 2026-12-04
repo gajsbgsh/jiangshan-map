@@ -1,0 +1,13 @@
+{
+  "name": "jiangshan-map",
+  "version": "2.2.0",
+  "upstream": "DeanChensj/jiangshan-map",
+  "note": "本仓库在上游基础上接入诗词模块。version 为本仓库版本，与上游版本不通用；改动前请先看 CHANGELOG.md。",
+  "poetry": {
+    "schema": 1,
+    "chronologyUpdated": "2026-12-04",
+    "chronologyEntries": 24,
+    "chainPoems": 25
+  },
+  "updated": "2026-12-04"
+}

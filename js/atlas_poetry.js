@@ -1,0 +1,824 @@
+/**
+ * Poetry Module (诗库接入：检索、诗卡、与人物行迹联动)
+ *
+ * Turns the atlas into a reader for the classical-poetry corpus built by
+ * scripts/build_poetry.js, without touching the map's core: everything here is a mixin, so
+ * js/app.js and js/atlas_search.js keep working unchanged if this file is dropped.
+ *
+ * Three entry points, all inside the existing quick-search box:
+ *   - a poem title or line   -> opens the poem card
+ *   - a poet name            -> "poet + works" row, then the work list
+ *   - a famous line          -> the poem it belongs to
+ *
+ * Deliberately not done: guessing a poem's year or place of composition. The corpus has no such
+ * fields, so the card only offers what the text itself supports:
+ *   - "追随行迹" appears only when the poet is an exact name/alias match in PERSON_PROFILES
+ *   - place words are sliced out of the title and verified against the gazetteer on click;
+ *     a miss says so instead of falling back to a plausible-looking guess
+ *
+ * Lazy loading: the index (~1.1 MB) is fetched when the search box is first focused, the texts
+ * (~0.85 MB) only when a poem card opens. Neither is in the first-paint budget.
+ */
+(function () {
+  'use strict';
+
+  // Bound at install time so this file may load before or after js/app.js.
+  let HistoricalAtlasController = null;
+
+  const INDEX_SRC = 'js/poetry_index.js';
+  const LINES_SRC = 'js/poetry_lines.js';
+
+  // 与 js/poetry_index.js 的 poems[i][4] 对应（构建时写入 types 字段，这里只做兜底）
+  const FALLBACK_TYPES = [
+    '五绝', '七绝', '五律', '七律', '五古', '七古',
+    '绝句', '古体', '词', '曲', '文', '其他',
+  ];
+
+  // 诗题里的行旅/题咏动词，切地名时先剥掉
+  const TITLE_LEAD =
+    /^(?:登|题|望|过|游|宿|送|别|赠|寄|和|读|观|咏|至|入|出|经|行|早发|夜泊|晓出|独坐|自|赋得|奉命|陪|同|酬|哭|悼|忆|怀|梦)+/;
+  // 地名候选的分隔符
+  const TITLE_SPLIT = /[送之至过登临游宿别赠寄和读观咏忆怀梦·，,、。；;：:\s（）()「」]+/;
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  class AtlasPoetryMixin {
+    /* ------------------------------------------------------------------ 数据 */
+
+    _poetryUrl(src, datasetKey) {
+      return typeof this._lazyAssetUrl === 'function'
+        ? this._lazyAssetUrl(src, datasetKey || 'vPoetry')
+        : src;
+    }
+
+    _ensurePoetry() {
+      if (window.ATLAS_POETRY) return Promise.resolve(window.ATLAS_POETRY);
+      if (!this._poetryPromise) {
+        this._poetryPromise = Promise.resolve(this._loadScriptOnce(this._poetryUrl(INDEX_SRC)))
+          .then(() => {
+            const data = window.ATLAS_POETRY || null;
+            if (!data) this._poetryPromise = null;
+            return data;
+          });
+      }
+      return this._poetryPromise;
+    }
+
+    _ensurePoetryLines() {
+      if (window.ATLAS_POETRY_LINES) return Promise.resolve(window.ATLAS_POETRY_LINES);
+      if (!this._poetryLinesPromise) {
+        this._poetryLinesPromise = Promise.resolve(
+          this._loadScriptOnce(this._poetryUrl(LINES_SRC, 'vPoetryLines'))
+        ).then(() => {
+          const lines = window.ATLAS_POETRY_LINES || null;
+          if (!lines) this._poetryLinesPromise = null;
+          return lines;
+        });
+      }
+      return this._poetryLinesPromise;
+    }
+
+    /* 诗库在首次聚焦搜索框时预取；到达时若搜索框仍在使用，主动刷新一次下拉 */
+    _warmPoetry() {
+      if (this._poetryWarmed) return;
+      this._poetryWarmed = true;
+      this._ensurePoetry().then((data) => {
+        if (!data) return;
+        const inp =
+          (typeof this._id === 'function' && this._id('inp-map-search')) ||
+          document.getElementById('inp-map-search');
+        if (inp && document.activeElement === inp && inp.value.trim()) {
+          inp.dispatchEvent(new Event('input', { bubbles: true }));
+        }
+      });
+    }
+
+    _poetryTypes() {
+      const data = window.ATLAS_POETRY;
+      return (data && Array.isArray(data.types) && data.types.length ? data.types : FALLBACK_TYPES);
+    }
+
+    /* ---------------------------------------------------------------- 检索 */
+
+    /* 返回 { poems: [...], authors: [...], sentences: [...] }，按相关度截断。
+     * 只做字面匹配：标题 / 作者 / 首句 / 名句。诗库没有年份与地点，这里也不编。 */
+    _poetryMatch(rawQuery, budget) {
+      const data = window.ATLAS_POETRY;
+      if (!data) return null;
+      const q = String(rawQuery || '').trim();
+      if (!q) return null;
+      const limit = budget || 6;
+
+      const poems = [];
+      const authorHits = new Map();
+      let authorExact = null;
+
+      for (let i = 0; i < data.poems.length; i += 1) {
+        const row = data.poems[i];
+        const title = row[1];
+        const author = row[2];
+        let score = 0;
+        if (title === q) score = 100;
+        else if (title.indexOf(q) === 0) score = 92;
+        else if (author === q) score = 88; // 搜诗人，先给本人的作品
+        else if (title.indexOf(q) > 0) score = 84;
+        else if (row[5] && row[5].indexOf(q) >= 0) score = 70;
+        else if (row[7] && row[7][0] === q) score = 64; // 诗中提及此地
+        if (!score) continue;
+        if (author === q) {
+          if (authorExact === null) authorExact = author;
+          authorHits.set(author, (authorHits.get(author) || 0) + 1);
+        }
+        poems.push({ i, score });
+      }
+
+      // 输入诗人名时，作品太多会把地名/人物结果挤下去，只留代表作，其余走 "作者" 聚合行
+      const cap = authorExact ? 3 : limit;
+      poems.sort((a, b) => b.score - a.score || a.i - b.i);
+      const picked = poems.slice(0, cap);
+
+      const sentences = [];
+      const sents = data.sentences || [];
+      for (let i = 0; i < sents.length && sentences.length < 3; i += 1) {
+        if (sents[i][0].indexOf(q) >= 0) sentences.push({ i, score: 66 });
+      }
+
+      const authors = [];
+      if (authorExact) {
+        const poet = this._poetEntry(authorExact);
+        authors.push({
+          name: authorExact,
+          count: authorHits.get(authorExact) || 0,
+          total: poet ? poet[2] : 0,
+          dynasty: poet ? poet[1] : '',
+          personKey: poet && poet[3] ? poet[3] : null,
+        });
+      }
+
+      return { poems: picked, authors, sentences, authorExact };
+    }
+
+    _poetEntry(name) {
+      const data = window.ATLAS_POETRY;
+      if (!data || !name) return null;
+      if (!this._poetMap) {
+        this._poetMap = new Map();
+        for (const p of data.poets || []) this._poetMap.set(p[0], p);
+      }
+      return this._poetMap.get(name) || null;
+    }
+
+    /* 快搜渲染器对 item.dynasty 调 dynastyBadge()，它要的是朝代对象而不是字符串，
+     * 这里补一层包装，避免结果行出现 "undefined · 诗" */
+    _poetryDynasty(name) {
+      return name ? { badge: name, title: name } : null;
+    }
+
+    _poetryResultItem(hit) {
+      const data = window.ATLAS_POETRY;
+      const row = data.poems[hit.i];
+      /* 不显示体裁：诗库的 type 是启发式推断，抽样 20 首错 16 首
+       * （《将进酒》标词、《绝句》标五律）。作者、朝代、编年是可靠的，只显示这些。 */
+      const conf = row[8] && row[8].conf;
+      const tail = row[6]
+        ? (conf === 'circa' ? '约 ' : '') + row[6] + ' 年' + (conf === 'disputed' ? '（存疑）' : '')
+        : '';
+      const parts = [row[2]];
+      if (row[3]) parts.push(row[3]);
+      if (tail) parts.push(tail);
+      return {
+        kind: 'poem',
+        titleZh: row[1],
+        titleEn: row[1],
+        subZh: parts.join(' · '),
+        subEn: [row[2], row[3], tail].filter(Boolean).join(' · '),
+        dynasty: this._poetryDynasty(row[3]),
+        bucket: 'poem',
+        poemIndex: hit.i,
+        score: hit.score,
+      };
+    }
+
+    _poetryAuthorItem(author) {
+      const label = this.locale === 'en' ? 'Poet' : '诗人';
+      const works = author.total || author.count;
+      return {
+        kind: 'poem_author',
+        titleZh: author.name,
+        titleEn: author.name,
+        subZh: [label, author.dynasty, works + ' 首'].filter(Boolean).join(' · '),
+        subEn: [label, author.dynasty, works + ' poems'].filter(Boolean).join(' · '),
+        dynasty: this._poetryDynasty(author.dynasty),
+        bucket: 'poem',
+        authorName: author.name,
+        personKey: author.personKey,
+        score: 74,
+      };
+    }
+
+    _poetrySentenceItem(hit) {
+      const data = window.ATLAS_POETRY;
+      const row = data.sentences[hit.i];
+      const poem = this._findPoemByTitleAuthor(row[1], row[2]);
+      return {
+        kind: 'poem',
+        titleZh: row[0],
+        titleEn: row[0],
+        subZh: [row[2], row[1] ? '《' + row[1] + '》' : ''].filter(Boolean).join(' · '),
+        subEn: [row[2], row[1] ? 'from ' + row[1] : ''].filter(Boolean).join(' · '),
+        dynasty: this._poetryDynasty(row[3]),
+        bucket: 'poem',
+        poemIndex: poem,
+        score: hit.score,
+      };
+    }
+
+    _findPoemByTitleAuthor(title, author) {
+      const data = window.ATLAS_POETRY;
+      if (!data || !title) return -1;
+      if (!this._poemLookup) {
+        this._poemLookup = new Map();
+        data.poems.forEach((row, i) => {
+          const k = row[1] + '\u0000' + row[2];
+          if (!this._poemLookup.has(k)) this._poemLookup.set(k, i);
+        });
+      }
+      const k = title + '\u0000' + author;
+      if (this._poemLookup.has(k)) return this._poemLookup.get(k);
+      // 名句的 from 常只写书名号内的题名，作者可能缺失或写作「佚名」
+      for (let i = 0; i < data.poems.length; i += 1) {
+        if (data.poems[i][1] === title) return i;
+      }
+      return -1;
+    }
+
+    /* ------------------------------------------------------- 包装快搜与选中 */
+
+    /* app.js 的原实现由 install() 保存为 __poetryBaseQuery；这里只做追加，
+     * 地名、人物、纪年的排序权重不受影响（诗歌统一排在它们之后）。 */
+    _queryQuickSearch(rawQuery) {
+      const base = this.__poetryBaseQuery.call(this, rawQuery);
+      const data = window.ATLAS_POETRY;
+      if (!data) {
+        this._warmPoetry();
+        return base;
+      }
+      let hit = null;
+      try {
+        hit = this._poetryMatch(rawQuery, 6);
+      } catch (err) {
+        hit = null;
+      }
+      if (!hit || (!hit.poems.length && !hit.authors.length && !hit.sentences.length)) {
+        return base;
+      }
+      const extra = [];
+      for (const a of hit.authors) extra.push(this._poetryAuthorItem(a));
+      for (const p of hit.poems) extra.push(this._poetryResultItem(p));
+      for (const s of hit.sentences) {
+        const item = this._poetrySentenceItem(s);
+        if (item.poemIndex >= 0) extra.push(item);
+      }
+      // 诗库里有同名同作者的重复条目（如《六月二十日夜渡海》两条），按题名+作者去重
+      const seen = new Set();
+      const merged = base.concat(
+        extra.filter((item) => {
+          if (item.kind !== 'poem' || item.poemIndex < 0) return true;
+          const row = data.poems[item.poemIndex];
+          const key = row ? row[1] + '\u0000' + row[2] : 'i' + item.poemIndex;
+          if (seen.has(key)) return false;
+          seen.add(key);
+          return true;
+        })
+      );
+      return merged;
+    }
+
+    _selectSearchResult(item) {
+      if (item && item.kind === 'poem') {
+        if (item.poemIndex >= 0) this.openPoemCard(item.poemIndex);
+        return;
+      }
+      if (item && item.kind === 'poem_author') {
+        this.openPoetWorks(item.authorName);
+        return;
+      }
+      return this.__poetryBaseSelect.call(this, item);
+    }
+
+    /* --------------------------------------------------------------- 诗卡 */
+
+    _poemCardEl() {
+      return document.getElementById('poem-card');
+    }
+
+    _closeGenealogyForPoem() {
+      const card = document.getElementById('genealogy-card');
+      if (!card || card.classList.contains('is-hidden')) return;
+      const btn = document.getElementById('act-close-genealogy');
+      if (btn) btn.click();
+      else card.classList.add('is-hidden');
+    }
+
+    openPoemCard(poemIndex) {
+      const data = window.ATLAS_POETRY;
+      if (!data || !data.poems[poemIndex]) return;
+      const card = this._poemCardEl();
+      if (!card) return;
+      this._closeGenealogyForPoem();
+      this._poemCurrent = { mode: 'poem', index: poemIndex };
+      this._renderPoemCard(poemIndex);
+      card.classList.remove('is-hidden');
+      this._ensurePoetryLines().then(() => {
+        if (this._poemCurrent && this._poemCurrent.mode === 'poem' &&
+            this._poemCurrent.index === poemIndex) {
+          this._paintPoemText(poemIndex);
+        }
+      });
+    }
+
+    openPoetWorks(authorName) {
+      const data = window.ATLAS_POETRY;
+      const poet = this._poetEntry(authorName);
+      if (!data || !poet) return;
+      const card = this._poemCardEl();
+      if (!card) return;
+      this._closeGenealogyForPoem();
+      this._poemCurrent = { mode: 'poet', name: authorName };
+
+      const title = this._poemTitleEl();
+      if (title) title.textContent = authorName;
+      this._setText('poem-sub', [poet[1], poet[2] + ' 首'].filter(Boolean).join(' · '));
+      this._setText('poem-kicker', this.locale === 'en' ? 'POETRY · WORKS' : this._zh('诗库 · 诗人作品'));
+
+      const body = this._poemBodyEl();
+      if (!body) return;
+      const rows = [];
+      data.poems.forEach((row, i) => {
+        if (row[2] === authorName) rows.push(i);
+      });
+      body.innerHTML =
+        '<ol class="poem-work-list">' +
+        rows
+          .map((i) => {
+            const row = data.poems[i];
+            return (
+              `<li><button type="button" class="poem-work" data-poem-index="${i}">` +
+              `<span class="poem-work-title">${esc(row[1])}</span>` +
+              (row[6] ? `<span class="poem-work-type">${esc(row[6] + ' 年')}</span>` : '') +
+              `</button></li>`
+            );
+          })
+          .join('') +
+        '</ol>';
+      const links = document.getElementById('poem-links');
+      if (links) {
+        links.innerHTML = '';
+        if (poet[3]) links.appendChild(this._poemAction('追随行迹', 'Follow the journey', () => {
+          this._openPerson(poet[3]);
+        }));
+      }
+      card.classList.remove('is-hidden');
+      body.scrollTop = 0;
+      this._bindPoemWorkList(body);
+    }
+
+    _bindPoemWorkList(body) {
+      if (!body || body.__poemBound) return;
+      body.__poemBound = true;
+      body.addEventListener('click', (e) => {
+        const btn = e.target && e.target.closest ? e.target.closest('[data-poem-index]') : null;
+        if (!btn) return;
+        e.preventDefault();
+        this.openPoemCard(Number(btn.dataset.poemIndex));
+      });
+    }
+
+    _renderPoemCard(poemIndex) {
+      const data = window.ATLAS_POETRY;
+      const row = data.poems[poemIndex];
+      const title = this._poemTitleEl();
+      if (title) title.textContent = row[1];
+      this._setText('poem-kicker', this.locale === 'en' ? 'POETRY · VERSE' : this._zh('诗库 · 名篇'));
+      // 只标作者与朝代。体裁字段来自诗库的启发式推断，准确率有限，不放在主标题行
+      this._setText('poem-sub', [row[2], row[3]].filter(Boolean).join(' · '));
+
+      const body = this._poemBodyEl();
+      if (!body) return;
+      body.innerHTML =
+        this._poemMetaHtml(row) +
+        '<div id="poem-text" class="poem-text"><span class="poem-loading">' +
+        esc(this.locale === 'en' ? 'Loading text…' : this._zh('正在载入正文…')) +
+        '</span></div>' +
+        '<div id="poem-place" class="poem-place is-hidden"></div>';
+      this._bindPoemGeo(row);
+      // 卡片上已有可点的地名时，提前把 atlasAPI 取回来，免得第一次点击要等它懒加载
+      if (row[7] && typeof this._ensureApi === 'function') this._ensureApi();
+
+      const links = document.getElementById('poem-links');
+      if (links) {
+        links.innerHTML = '';
+        const poet = this._poetEntry(row[2]);
+        if (poet && poet[3]) {
+          links.appendChild(
+            this._poemAction('追随行迹', 'Follow the journey', () => this._openPerson(poet[3]))
+          );
+        }
+        if (poet) {
+          links.appendChild(
+            this._poemAction('此人全部作品', 'All works', () => this.openPoetWorks(row[2]))
+          );
+        }
+      }
+      body.scrollTop = 0;
+      this._paintPoemPlaces(row);
+    }
+
+    /* 正文按句读切行：句号/问号/叹号断行，逗号留在行内 */
+    _paintPoemText(poemIndex) {
+      const lines = window.ATLAS_POETRY_LINES;
+      const data = window.ATLAS_POETRY;
+      const box = document.getElementById('poem-text');
+      if (!box || !lines || !data) return;
+      const raw = lines[poemIndex];
+      if (!raw) {
+        box.innerHTML =
+          '<span class="poem-loading">' +
+          esc(this.locale === 'en' ? 'Text unavailable' : this._zh('正文暂缺')) +
+          '</span>';
+        return;
+      }
+      const sentences = String(raw)
+        .split(/(?<=[。！？；])/)
+        .map((s) => s.trim())
+        .filter(Boolean);
+      const chunk = sentences.length ? sentences : [String(raw)];
+      box.innerHTML = chunk
+        .map((s) => `<p class="poem-line">${esc(s)}</p>`)
+        .join('');
+    }
+
+    /* 诗题里能切出的地名片段：只做文本切片，不去猜写作地。
+     * 点击后才向地名索引求证，查不到就明说查不到。 */
+    _paintPoemPlaces(row) {
+      const box = document.getElementById('poem-place');
+      if (!box) return;
+      // 数据里已经有地名（meta 行），不再拿题面切分出来的候选去凑
+      if (row && row[7]) {
+        box.classList.add('is-hidden');
+        box.innerHTML = '';
+        return;
+      }
+      const words = this._poemPlaceWords(row[1], row[2]);
+      if (!words.length) {
+        box.classList.add('is-hidden');
+        return;
+      }
+      box.classList.remove('is-hidden');
+      box.innerHTML =
+        `<span class="poem-place-label">${esc(
+          this.locale === 'en' ? 'Places named in the title' : this._zh('题中地名')
+        )}</span>` +
+        words
+          .map(
+            (w) =>
+              `<button type="button" class="poem-place-chip" data-place="${esc(w)}">${esc(w)}</button>`
+          )
+          .join('');
+      box.querySelectorAll('[data-place]').forEach((btn) => {
+        btn.addEventListener('click', () => this._openPoemPlace(btn.dataset.place));
+      });
+    }
+
+    /* 年份与地名只有两种来源：作者本人的行迹站点（作于此地）与诗题里出现的地名（诗中提及）。
+     * 数据里用 place[4] 区分，文案也跟着区分，不把「诗中提及」说成「作于此地」。 */
+    _poemMetaHtml(row) {
+      const year = row[6];
+      const place = row[7];
+      const meta = row[8] || null;
+      const conf = meta && meta.conf;
+      const parts = [];
+
+      if (year) {
+        const label = (conf === 'circa' ? '约 ' : '') + year + ' 年' +
+          (conf === 'disputed' ? '（存疑）' : '');
+        parts.push(`<span class="poem-year">${esc(label)}</span>`);
+      } else {
+        // 没有可靠系年时明说待考，不用朝代或生卒年凑一个看起来精确的数字
+        parts.push(
+          `<span class="poem-year poem-year--soft">${esc(
+            this.locale === 'en' ? 'Date unknown' : this._zh('创作时地待考')
+          )}</span>`
+        );
+      }
+
+      if (place && place[0]) {
+        const name = place[0];
+        const modern = place[3] || '';
+        const suffix = modern && modern !== name ? ' · ' + modern : '';
+        parts.push(
+          `<button type="button" class="poem-geo" data-geo-name="${esc(name)}" data-geo-year="${
+            year || ''
+          }" title="${esc(this.locale === 'en' ? 'Open in the atlas' : this._zh('在舆图中打开'))}">` +
+            `${esc(name + suffix)}</button>`
+        );
+      }
+
+      let note = '';
+      if (meta && meta.route) {
+        const r = meta.route;
+        // 同地不同时：诗作于 767 年，路线节点记的是 766 年夔州，两者要分开说
+        note =
+          r.stopYear === year
+            ? `与行迹「${r.stopYear} 年 ${r.stopPlace}」同站`
+            : `行迹 ${r.stopYear} 年曾驻 ${r.stopPlace}`;
+      }
+
+      /* 依据不能只藏在折叠块里：默认收起等于没有（上一版就是这样，用户以为依据被删了）。
+       * 这里始终先给一行可见的来源摘要，全文再按需展开。 */
+      let source = '';
+      let basis = '';
+      if (meta && meta.basis) {
+        source =
+          `<div class="poem-source"><span class="poem-source-label">${esc(
+            this.locale === 'en' ? 'Basis' : this._zh('依据')
+          )}</span>${esc(this._poemSourceSummary(meta.basis))}</div>`;
+        basis =
+          `<details class="poem-basis"><summary>${esc(
+            this.locale === 'en' ? 'Full note' : this._zh('全文')
+          )}</summary><p>${esc(meta.basis)}</p></details>`;
+      }
+
+      if (!parts.length) return '';
+      return (
+        '<div class="poem-meta">' + parts.join('<span class="poem-meta-dot">·</span>') + '</div>' +
+        (note ? `<div class="poem-note">${esc(note)}</div>` : '') +
+        source +
+        basis
+      );
+    }
+
+    /* 从考据文字里挑出书名，做一行摘要：据《杜诗详注》《中国历代文学作品选》
+     * 没有书名号就截取开头，保证这一行永远有内容。 */
+    _poemSourceSummary(basis) {
+      const books = [];
+      const re = /《([^》]{2,20})》/g;
+      let m;
+      while ((m = re.exec(basis))) {
+        if (books.indexOf(m[1]) < 0) books.push(m[1]);
+      }
+      if (books.length) {
+        const shown = books.slice(0, 3).join('》《');
+        return '《' + shown + '》' + (books.length > 3 ? ' 等' : '');
+      }
+      const flat = basis.replace(/[。；]$/, '');
+      return flat.slice(0, 30) + (flat.length > 30 ? '…' : '');
+    }
+
+    _bindPoemGeo(row) {
+      const btn = document.querySelector('#poem-card [data-geo-name]');
+      if (!btn) return;
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const y = btn.dataset.geoYear ? Number(btn.dataset.geoYear) : this.year;
+        this._locatePoemPlace(btn.dataset.geoName, y);
+      });
+    }
+
+    /* 数据里已校验过的地名，直接用坐标接口定位，不再走一次 resolvePlace */
+    _locatePoemPlace(name, year) {
+      const run = () => {
+        const api = window.atlasAPI;
+        if (!api || typeof api.locate !== 'function') return;
+        api.locate({ year, place: name });
+      };
+      if (window.atlasAPI && window.atlasAPI.locate) {
+        run();
+        return;
+      }
+      if (typeof this._ensureApi === 'function') {
+        this._ensureApi().then((ok) => {
+          if (ok) run();
+        });
+      }
+    }
+
+    /* 诗题里能切出的地名片段：只做文本切片，不去猜写作地；
+     * 已经有 place 字段的诗不会走到这里。
+     * 规则刻意保守 —— 整段诗题本身不当地名；作者名与已知诗人名先排除；
+     * 只有整段超过 6 字时才按行旅动词切开，避免「枫桥夜泊」被切成一堆噪音。
+     * 点击后才向地名索引求证，查不到就明说查不到。 */
+    _poemPlaceWords(title, author) {
+      const full = String(title || '').trim();
+      const out = [];
+      const seen = new Set();
+      const push = (w) => {
+        const s = String(w || '').trim();
+        if (s.length < 2 || s.length > 6) return;
+        if (s === full || s === author) return;
+        if (this._poetEntry(s)) return; // 人名不是地名
+        if (seen.has(s)) return;
+        seen.add(s);
+        out.push(s);
+      };
+
+      const stripped = full.replace(TITLE_LEAD, '');
+      if (stripped.length <= 6) {
+        push(stripped);
+        return out;
+      }
+      for (const seg of stripped.split(TITLE_SPLIT)) push(seg);
+      return out.slice(0, 4);
+    }
+
+    _openPoemPlace(name) {
+      const run = () => {
+        const api = window.atlasAPI;
+        if (!api || typeof api.resolvePlace !== 'function') return;
+        Promise.resolve(api.resolvePlace(name)).then((hit) => {
+          if (hit && typeof api.locate === 'function') {
+            api.locate({ year: this.year, place: name });
+          } else {
+            this._toastPoem(
+              this.locale === 'en'
+                ? 'No such place in the atlas gazetteer: ' + name
+                : this._zh('舆图地名索引中没有「' + name + '」')
+            );
+          }
+        });
+      };
+      if (window.atlasAPI && window.atlasAPI.resolvePlace) {
+        run();
+        return;
+      }
+      if (typeof this._ensureApi === 'function') {
+        this._ensureApi().then((ok) => {
+          if (ok) run();
+        });
+      }
+    }
+
+    _toastPoem(msg) {
+      if (typeof this._toast === 'function') {
+        this._toast(msg);
+        return;
+      }
+      const card = this._poemCardEl();
+      if (!card) return;
+      let tip = card.querySelector('.poem-toast');
+      if (!tip) {
+        tip = document.createElement('div');
+        tip.className = 'poem-toast';
+        card.appendChild(tip);
+      }
+      tip.textContent = msg;
+      tip.classList.add('is-on');
+      clearTimeout(this._poemToastTimer);
+      this._poemToastTimer = setTimeout(() => tip.classList.remove('is-on'), 2600);
+    }
+
+    /* 搜索框是诗库的唯一入口，提示语里必须出现「诗句」——
+     * 否则用户只会用它找地名，不会想到还能搜诗。覆盖上游的 placeholder 与示例。 */
+    _searchPlaceholder(expanded = false) {
+      const narrow = typeof window !== 'undefined' && window.innerWidth > 0 && window.innerWidth <= 640;
+      if (this.locale === 'en') {
+        if (expanded) return narrow ? 'People, places, poems' : 'Search people, places, events, poems';
+        return narrow ? 'Search people, places, poems' : 'People, places, events, poems';
+      }
+      if (expanded) {
+        return this._zh(narrow ? '搜人物 / 地名 / 诗句' : '搜人物（李白 杜甫）/ 地名 / 史事 / 诗句');
+      }
+      return this._zh(narrow ? '搜人物 · 地名 · 诗句' : '搜人物 / 地名 / 史事 / 诗句');
+    }
+
+    _getSearchSampleQueries() {
+      return this.locale === 'en'
+        ? ["Chang'an", 'Hangu Pass', 'Zhenguan', 'Li Bai']
+        : ['长安', '函谷关', '贞观', '登高'].map((s) => this._zh(s));
+    }
+
+    /* -------------------------------------------------------------- 小工具 */
+
+    _poemTitleEl() {
+      return document.getElementById('poem-title');
+    }
+
+    _poemBodyEl() {
+      return document.getElementById('poem-body');
+    }
+
+    _setText(id, text) {
+      const el = document.getElementById(id);
+      if (el) el.textContent = text || '';
+    }
+
+    _poemAction(zh, en, onClick) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'poem-action';
+      btn.textContent = this.locale === 'en' ? en : this._zh(zh);
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        onClick();
+      });
+      return btn;
+    }
+
+    closePoemCard() {
+      const card = this._poemCardEl();
+      if (card) card.classList.add('is-hidden');
+      this._poemCurrent = null;
+    }
+
+    _bindPoetryUi() {
+      if (this._poetryUiBound) return;
+      this._poetryUiBound = true;
+
+      const card = this._poemCardEl();
+      const closeBtn = document.getElementById('act-close-poem');
+      if (closeBtn) closeBtn.addEventListener('click', () => this.closePoemCard());
+      if (card) {
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            e.stopPropagation();
+            this.closePoemCard();
+          }
+        });
+      }
+
+      const inp = document.getElementById('inp-map-search');
+      if (inp) {
+        // 聚焦即拉索引，点了搜索框的人不该再等一次
+        inp.addEventListener('focus', () => this._warmPoetry(), { once: true });
+      }
+
+      /* 预取时机见 install()：那里在 load 后立刻取，不再等 2.5s——
+       * 实测等到 2.5s 会让「打开页面就搜」的人白等一秒多。 */
+    }
+  }
+
+  function install(Ctrl) {
+    HistoricalAtlasController = Ctrl;
+    // 保存原实现，包装后仍能走到地图既有的排序与分发
+    if (!Ctrl.prototype.__poetryBaseQuery) {
+      Ctrl.prototype.__poetryBaseQuery = Ctrl.prototype._queryQuickSearch;
+    }
+    if (!Ctrl.prototype.__poetryBaseSelect) {
+      Ctrl.prototype.__poetryBaseSelect = Ctrl.prototype._selectSearchResult;
+    }
+    Ctrl._extendPrototype(AtlasPoetryMixin);
+
+    if (typeof document !== 'undefined') {
+      // 卡片按钮绑定要等 app 实例建好
+      const bind = () => {
+        const app = window.atlasApp;
+        if (app && typeof app._bindPoetryUi === 'function') app._bindPoetryUi();
+      };
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => setTimeout(bind, 0));
+      } else {
+        setTimeout(bind, 0);
+      }
+      window.addEventListener('load', bind);
+
+      /* 搜索框聚焦即预取。用 document 上的捕获式委托，而不是等 _bindPoetryUi 挂完监听——
+       * 后者要等 app 实例，用户若在首屏就点搜索框，监听还没绑上，只能空等预取。 */
+      document.addEventListener(
+        'focusin',
+        (e) => {
+          if (!e.target || e.target.id !== 'inp-map-search') return;
+          const app = window.atlasApp;
+          if (app && typeof app._warmPoetry === 'function') app._warmPoetry();
+        },
+        true
+      );
+
+      /* 首屏 load 后立刻在空闲时预取索引（约 2.6MB，gzip 后 0.8MB）。
+       * 之前延迟 2.5s，实测「打开页面马上搜索」要等 1130ms 才出诗；提前后只剩匹配耗时。
+       * 用 idle 而不是立即，避免和地图瓦片抢首屏带宽。 */
+      const warmEarly = () => {
+        const app = window.atlasApp;
+        if (app && typeof app._warmPoetry === 'function') app._warmPoetry();
+      };
+      /* load 之后立刻取，不再排进 idle：idle 的 timeout 会把首搜推迟到一秒以上，
+       * 而 load 时首屏已经画完，此时取 2.6MB 不影响 LCP。 */
+      if (document.readyState === 'complete') setTimeout(warmEarly, 0);
+      else window.addEventListener('load', () => setTimeout(warmEarly, 0), { once: true });
+    }
+  }
+
+  if (typeof window === 'undefined') return;
+  const readyCtrl = window.HistoricalAtlasController;
+  if (readyCtrl && typeof readyCtrl._extendPrototype === 'function') {
+    install(readyCtrl);
+  } else {
+    (window.__ATLAS_MIXINS = window.__ATLAS_MIXINS || []).push(install);
+  }
+})();

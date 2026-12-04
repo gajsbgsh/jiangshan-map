@@ -1,0 +1,7452 @@
+{
+ "schema": 1,
+ "built": "2026-12-04",
+ "note": "年代→地点→诗人→诗词。只收同时具备核定年份与核定地点的诗；缺任一项的进 pending，不按朝代或生卒年硬凑。conf 与 basis 逐条保留，便于回溯。",
+ "stats": {
+  "chained": 25,
+  "pending": 618,
+  "pendingNoPlace": 9357,
+  "eras": 2,
+  "places": 19,
+  "conf": {
+   "exact": 21,
+   "circa": 4,
+   "disputed": 0
+  }
+ },
+ "eras": [
+  {
+   "key": "tang",
+   "label": "唐",
+   "from": 618,
+   "to": 907,
+   "places": [
+    {
+     "name": "岳州",
+     "modern": "湖南岳阳",
+     "coord": [
+      113.129,
+      29.357
+     ],
+     "poets": [
+      {
+       "name": "杜甫",
+       "personKey": "dufu",
+       "poems": [
+        {
+         "title": "登岳阳楼",
+         "year": 768,
+         "conf": "exact",
+         "basis": "大历三年（768）冬，漂泊至岳州登楼作。通行系年，为杜甫晚年代表作。",
+         "routeStop": {
+          "key": "dufu",
+          "stopYear": 768,
+          "stopPlace": "岳州"
+         },
+         "line": "昔闻洞庭水，今上岳阳楼。",
+         "placeKind": "composed"
+        }
+       ]
+      },
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "与夏十二登岳阳楼",
+         "year": 759,
+         "conf": "exact",
+         "basis": "乾元二年（759）秋，流放夜郎途中遇赦东归，南游岳阳，与友人夏十二登楼作。岳阳市人民政府、岳阳日报、古文岛、百度百科并同。此诗是「岳阳楼」之名现存最早、最明确的诗题出处，与杜甫 768 年《登岳阳楼》相隔九年。",
+         "routeStop": null,
+         "line": "楼观岳阳尽，川迥洞庭开。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "成都",
+     "modern": "四川成都",
+     "coord": [
+      104.071,
+      30.571
+     ],
+     "poets": [
+      {
+       "name": "杜甫",
+       "personKey": "dufu",
+       "poems": [
+        {
+         "title": "茅屋为秋风所破歌",
+         "year": 761,
+         "conf": "exact",
+         "basis": "上元二年（761）八月，成都浣花溪草堂为秋风所破而作。古诗文网创作背景、四川省情网、中国新闻网、中国孔子网并同；草堂建于 760 年春，诗作于次年秋。",
+         "routeStop": {
+          "key": "dufu",
+          "stopYear": 760,
+          "stopPlace": "成都"
+         },
+         "line": "八月秋高风怒号，卷我屋上三重茅。茅飞渡江洒江郊，高者挂罥长林梢，下者飘转沉塘坳。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "蜀相",
+         "year": 760,
+         "conf": "exact",
+         "basis": "上元元年（760）春，初至成都游武侯祠作。四川省情网等明确系于成都；注意本诗虽咏诸葛亮，作者为杜甫，不可系于诸葛亮行迹。",
+         "routeStop": {
+          "key": "dufu",
+          "stopYear": 760,
+          "stopPlace": "成都"
+         },
+         "line": "丞相祠堂何处寻，锦官城外柏森森。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "长安",
+     "modern": "陕西西安",
+     "coord": [
+      108.941,
+      34.341
+     ],
+     "poets": [
+      {
+       "name": "杜甫",
+       "personKey": "dufu",
+       "poems": [
+        {
+         "title": "春望",
+         "year": 757,
+         "conf": "exact",
+         "basis": "至德二载（757）春，陷居长安时作。通行系年，与「国破山河在」的安史之乱背景相合。",
+         "routeStop": {
+          "key": "dufu",
+          "stopYear": 746,
+          "stopPlace": "长安"
+         },
+         "line": "国破山河在，城春草木深。",
+         "placeKind": "composed"
+        }
+       ]
+      },
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "南陵别儿童入京",
+         "year": 742,
+         "conf": "exact",
+         "basis": "天宝元年（742）奉诏入京，自南陵别家而作。通行系年，与《旧唐书·李白传》天宝初待诏翰林相合。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "白酒新熟山中归，黄鸡啄黍秋正肥。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "夔州",
+     "modern": "重庆奉节",
+     "coord": [
+      109.57,
+      31.04
+     ],
+     "poets": [
+      {
+       "name": "杜甫",
+       "personKey": "dufu",
+       "poems": [
+        {
+         "title": "登高",
+         "year": 767,
+         "conf": "exact",
+         "basis": "大历二年（767）秋夔州作。仇兆鳌《杜诗详注》系于夔州；朱东润《中国历代文学作品选》、顾青《唐诗三百首》、邓魁英聂石樵《杜甫选集》并同。作于重阳节当日之说有争议（杨秋荣等主张深秋而非重九），年份无异议。",
+         "routeStop": {
+          "key": "dufu",
+          "stopYear": 766,
+          "stopPlace": "夔州"
+         },
+         "line": "风急天高猿啸哀，渚清沙白鸟飞回。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "宣州",
+     "modern": "安徽宣城",
+     "coord": [
+      118.75,
+      30.94
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "宣州谢脁楼饯别校书叔云",
+         "year": 753,
+         "conf": "exact",
+         "basis": "天宝十二载（753）秋游宣城，与李云（一说李华）登谢朓楼宴别作。宣城市委党史地方志室、香港教育局中国语文教材、百度百科并系于 753 年秋。送别对象有李云/李华两说（此诗一作《陪侍御叔华登楼歌》），年份与地点无异议。题中「脁」为「朓」的异体写法，诗库沿用源数据字形。",
+         "routeStop": null,
+         "line": "弃我去者，昨日之日不可留；",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "梓州",
+     "modern": "四川绵阳三台",
+     "coord": [
+      105.09,
+      31.1
+     ],
+     "poets": [
+      {
+       "name": "杜甫",
+       "personKey": "dufu",
+       "poems": [
+        {
+         "title": "闻官军收河南河北",
+         "year": 763,
+         "conf": "exact",
+         "basis": "宝应二年（763）春，流寓梓州闻安史之乱平定而作。中国新闻网《杜甫与蜀中草堂》等明确系于梓州。",
+         "routeStop": {
+          "key": "dufu",
+          "stopYear": 763,
+          "stopPlace": "梓州"
+         },
+         "line": "剑外忽传收蓟北，初闻涕泪满衣裳。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "江夏",
+     "modern": "湖北武汉武昌",
+     "coord": [
+      114.31,
+      30.55
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "黄鹤楼送孟浩然之广陵",
+         "year": 730,
+         "conf": "exact",
+         "basis": "开元十八年（730）三月，送孟浩然东下广陵，作于江夏黄鹤楼。湖北省文明网、襄阳市文旅局、新民晚报等均据此说；此前 727 年李白方寓居安陆，本诗不作于安陆。",
+         "routeStop": null,
+         "line": "故人西辞黄鹤楼，烟花三月下扬州。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "泰山",
+     "modern": "山东泰安",
+     "coord": [
+      117.1,
+      36.25
+     ],
+     "poets": [
+      {
+       "name": "杜甫",
+       "personKey": "dufu",
+       "poems": [
+        {
+         "title": "望岳",
+         "year": 736,
+         "conf": "circa",
+         "basis": "约开元二十四年（736）漫游齐赵时遥望泰山作，杜甫时年二十四五岁。主流系于 736（古诗文网、中国新闻网、中国侨网）；亦有系于开元二十八年（740）者，故标 circa。注意诗为「望」岳，非登顶。",
+         "routeStop": {
+          "key": "dufu",
+          "stopYear": 736,
+          "stopPlace": "泰山"
+         },
+         "line": "岱宗夫如何？齐鲁青未了。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "洛阳",
+     "modern": "河南洛阳",
+     "coord": [
+      112.451,
+      34.621
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "春夜洛城闻笛 / 春夜洛阳城闻笛",
+         "year": 744,
+         "conf": "circa",
+         "basis": "约天宝三载（744）客居洛阳时作。另有系于开元二十三年（735）者，两说并存，故标 circa；地点洛阳无异议。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 744,
+          "stopPlace": "洛阳"
+         },
+         "line": "谁家玉笛暗飞声，散入春风满洛城。 ",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "渝州",
+     "modern": "重庆",
+     "coord": [
+      106.55,
+      29.56
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "峨眉山月歌",
+         "year": 724,
+         "conf": "exact",
+         "basis": "开元十二年（724）秋，初离蜀地、舟行下渝州途中作。华龙网、中国青年作家报、中国社会科学网、南方文化并同。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 724,
+          "stopPlace": "渝州"
+         },
+         "line": "峨眉山月半轮秋，影入平羌江水流。 ",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "白帝城",
+     "modern": "重庆奉节",
+     "coord": [
+      109.57,
+      31.04
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "早发白帝城 / 白帝下江陵",
+         "year": 759,
+         "conf": "exact",
+         "basis": "乾元二年（759）春，流放夜郎途中遇赦，自白帝城放舟东下江陵时作。通行系年，与李白行迹「759 白帝城」节点相合。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 759,
+          "stopPlace": "白帝城"
+         },
+         "line": "朝辞白帝彩云间，千里江陵一日还。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "秦州",
+     "modern": "甘肃天水",
+     "coord": [
+      105.721,
+      34.581
+     ],
+     "poets": [
+      {
+       "name": "杜甫",
+       "personKey": "dufu",
+       "poems": [
+        {
+         "title": "月夜忆舍弟",
+         "year": 759,
+         "conf": "exact",
+         "basis": "乾元二年（759）秋，弃官西行寓居秦州时作，时安史之乱未平、兄弟离散。通行系年。",
+         "routeStop": {
+          "key": "dufu",
+          "stopYear": 759,
+          "stopPlace": "秦州"
+         },
+         "line": "戍鼓断人行，边秋一雁声。(边秋 一作:秋边)",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "荆门",
+     "modern": "湖北宜都",
+     "coord": [
+      112.2,
+      31.03
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "渡荆门送别",
+         "year": 725,
+         "conf": "exact",
+         "basis": "开元十三年（725）出蜀至荆门山外，楚地初游时作，与《峨眉山月歌》同一次出蜀行程。通行系年。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 725,
+          "stopPlace": "荆门"
+         },
+         "line": "渡远荆门外，来从楚国游。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beisong",
+   "label": "北宋",
+   "from": 960,
+   "to": 1127,
+   "places": [
+    {
+     "name": "密州",
+     "modern": "山东诸城",
+     "coord": [
+      119.4,
+      35.99
+     ],
+     "poets": [
+      {
+       "name": "苏轼",
+       "personKey": "sushi",
+       "poems": [
+        {
+         "title": "水调歌头·明月几时有",
+         "year": 1076,
+         "conf": "exact",
+         "basis": "熙宁九年（1076）中秋作于密州，词前小序「丙辰中秋」自证干支。行迹节点记为 1075 年（到任之年），词不作于该年。",
+         "routeStop": {
+          "key": "sushi",
+          "stopYear": 1075,
+          "stopPlace": "密州"
+         },
+         "line": "丙辰中秋，欢饮达旦，大醉，作此篇，兼怀子由。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "江城子·密州出猎",
+         "year": 1075,
+         "conf": "exact",
+         "basis": "熙宁八年（1075）知密州时出猎作，与行迹「1075 密州」节点相合。通行系年。",
+         "routeStop": {
+          "key": "sushi",
+          "stopYear": 1075,
+          "stopPlace": "密州"
+         },
+         "line": "老夫聊发少年狂，左牵黄，右擎苍，锦帽貂裘，千骑卷平冈。为报倾城随太守，亲射虎，看",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "琼州",
+     "modern": "海南海口",
+     "coord": [
+      110.35,
+      20.02
+     ],
+     "poets": [
+      {
+       "name": "苏轼",
+       "personKey": "sushi",
+       "poems": [
+        {
+         "title": "六月二十日夜渡海",
+         "year": 1100,
+         "conf": "exact",
+         "basis": "元符三年（1100）六月二十日夜渡琼州海峡北归时作。中国作家网、眉山三苏祠博物馆、湛江日报、学习强国并同；非 1097 年贬谪儋州时所作。",
+         "routeStop": null,
+         "line": "参横斗转欲三更，苦雨终风也解晴。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "六月二十日夜渡海",
+         "year": 1100,
+         "conf": "exact",
+         "basis": "元符三年（1100）六月二十日夜渡琼州海峡北归时作。中国作家网、眉山三苏祠博物馆、湛江日报、学习强国并同；非 1097 年贬谪儋州时所作。",
+         "routeStop": null,
+         "line": "参横斗转欲三更，苦雨终风也解晴。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "黄州",
+     "modern": "湖北黄冈",
+     "coord": [
+      114.87,
+      30.45
+     ],
+     "poets": [
+      {
+       "name": "苏轼",
+       "personKey": "sushi",
+       "poems": [
+        {
+         "title": "定风波·莫听穿林打叶声",
+         "year": 1082,
+         "conf": "exact",
+         "basis": "元丰五年（1082）三月七日，黄州沙湖道中遇雨作，词前小序自记时日。",
+         "routeStop": {
+          "key": "sushi",
+          "stopYear": 1080,
+          "stopPlace": "黄州"
+         },
+         "line": "三月七日，沙湖道中遇雨。雨具先去，同行皆狼狈，余独不觉，已而遂晴，故作此词。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "卜算子·黄州定慧院寓居作",
+         "year": 1080,
+         "conf": "circa",
+         "basis": "约元丰三年（1080）初贬黄州、寓定慧院时作。具体年份有元丰三年前后异说，故标 circa；地点黄州无异议。",
+         "routeStop": {
+          "key": "sushi",
+          "stopYear": 1080,
+          "stopPlace": "黄州"
+         },
+         "line": "缺月挂疏桐，漏断人初静。时见幽人独往来，缥缈孤鸿影。(时见 一作：谁见)",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "凤翔府",
+     "modern": "陕西凤翔",
+     "coord": [
+      107.39,
+      34.52
+     ],
+     "poets": [
+      {
+       "name": "苏轼",
+       "personKey": "sushi",
+       "poems": [
+        {
+         "title": "喜雨亭记",
+         "year": 1061,
+         "conf": "exact",
+         "basis": "嘉祐六年（1061）任凤翔府签判时作。文体为「记」而非诗，收入诗库时沿用了源数据的分类，此处照录以便与地图上的凤翔节点对应。",
+         "routeStop": {
+          "key": "sushi",
+          "stopYear": 1061,
+          "stopPlace": "凤翔府"
+         },
+         "line": "　　亭以雨名，志喜也。古者有喜，则以名物，示不忘也。周公得禾，以名其书；汉武得鼎",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "常州",
+     "modern": "江苏常州",
+     "coord": [
+      119.971,
+      31.811
+     ],
+     "poets": [
+      {
+       "name": "苏轼",
+       "personKey": "sushi",
+       "poems": [
+        {
+         "title": "自题金山画像",
+         "year": 1101,
+         "conf": "circa",
+         "basis": "建中靖国元年（1101）北归途中过金山寺题像，同年卒于常州。题壁之年通行作 1101，具体月日有异说，故标 circa。",
+         "routeStop": {
+          "key": "sushi",
+          "stopYear": 1101,
+          "stopPlace": "常州"
+         },
+         "line": "心似已灰之木，身如不系之舟。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "庐山",
+     "modern": "江西九江庐山",
+     "coord": [
+      115.99,
+      29.55
+     ],
+     "poets": [
+      {
+       "name": "苏轼",
+       "personKey": "sushi",
+       "poems": [
+        {
+         "title": "题西林壁",
+         "year": 1084,
+         "conf": "exact",
+         "basis": "元丰七年（1084）由黄州量移汝州，途经庐山游西林寺题壁。通行系年。",
+         "routeStop": null,
+         "line": "横看成岭侧成峰，远近高低各不同。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pending": [
+  {
+   "title": "岳阳楼记",
+   "author": "范仲淹",
+   "dynasty": "宋",
+   "year": null,
+   "place": "岳阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "　　庆历四年春，滕子京谪守巴陵郡。越明年，政通人和，百废具兴。乃重修岳阳楼，增其",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "念奴娇·赤壁怀古",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "赤壁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "大江东去，浪淘尽，千古风流人物。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "沁园春·长沙",
+   "author": "毛泽东",
+   "dynasty": "现代",
+   "year": null,
+   "place": "长沙",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "独立寒秋，湘江北去，橘子洲头。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "闻王昌龄左迁龙标遥有此寄",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "龙标",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "杨花落尽子规啼，闻道龙标过五溪。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "酬乐天扬州初逢席上见赠",
+   "author": "刘禹锡",
+   "dynasty": "唐",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "巴山楚水凄凉地，二十三年弃置身。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "南乡子·登京口北固亭有怀",
+   "author": "辛弃疾",
+   "dynasty": "宋",
+   "year": null,
+   "place": "京口",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "何处望神州？满眼风光北固楼。千古兴亡多少事？悠悠。不尽长江滚滚流。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "永遇乐·京口北固亭怀古",
+   "author": "辛弃疾",
+   "dynasty": "宋",
+   "year": null,
+   "place": "京口",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "千古江山，英雄无觅，孙仲谋处。舞榭歌台，风流总被雨打风吹去。斜阳草树，寻常巷陌，",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送东阳马生序(节选)",
+   "author": "宋濂",
+   "dynasty": "明",
+   "year": null,
+   "place": "东阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "　　余幼时即嗜学。家贫，无从致书以观，每假借于藏书之家，手自笔录，计日以还。天大",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "滁州西涧",
+   "author": "韦应物",
+   "dynasty": "唐",
+   "year": null,
+   "place": "滁州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "独怜幽草涧边生，上有黄鹂深树鸣。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赤壁",
+   "author": "杜牧",
+   "dynasty": "唐",
+   "year": null,
+   "place": "赤壁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "折戟沉沙铁未销，自将磨洗认前朝。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "前赤壁赋",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "赤壁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "　　壬戌之秋，七月既望，苏子与客泛舟游于赤壁之下。清风徐来，水波不兴。举酒属客，",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "登幽州台歌",
+   "author": "陈子昂",
+   "dynasty": "唐",
+   "year": null,
+   "place": "幽州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "前不见古人，后不见来者。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "隆中对",
+   "author": "陈寿",
+   "dynasty": "魏晋",
+   "year": null,
+   "place": "隆中",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "　　亮躬耕陇亩，好为《梁父吟》。身长八尺，每自比于管仲、乐毅，时人莫之许也。惟博",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题临安邸",
+   "author": "林升",
+   "dynasty": "宋",
+   "year": null,
+   "place": "临安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "山外青山楼外楼，西湖歌舞几时休？",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "登金陵凤凰台",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "凤凰台上凤凰游，凤去台空江自流。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "水龙吟·登建康赏心亭",
+   "author": "辛弃疾",
+   "dynasty": "宋",
+   "year": null,
+   "place": "建康",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "楚天千里清秋，水随天去秋无际。遥岑远目，献愁供恨，玉簪螺髻。落日楼头，断鸿声里，",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送东阳马生序",
+   "author": "宋濂",
+   "dynasty": "明",
+   "year": null,
+   "place": "东阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "　　余幼时即嗜学。家贫，无从致书以观，每假借于藏书之家，手自笔录，计日以还。天大",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送李少府贬峡中王少府贬长沙",
+   "author": "高适",
+   "dynasty": "唐",
+   "year": null,
+   "place": "长沙",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "嗟君此别意何如，驻马衔杯问谪居。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "凉州词二首",
+   "author": "王之涣",
+   "dynasty": "唐",
+   "year": null,
+   "place": "凉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "黄河远上白云间，一片孤城万仞山。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "登岳阳楼二首",
+   "author": "陈与义",
+   "dynasty": "宋",
+   "year": null,
+   "place": "岳阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "洞庭之东江水西，帘旌不动夕阳迟。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "临安春雨初霁",
+   "author": "陆游",
+   "dynasty": "宋",
+   "year": null,
+   "place": "临安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "世味年来薄似纱，谁令骑马客京华。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "寄扬州韩绰判官",
+   "author": "杜牧",
+   "dynasty": "唐",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "青山隐隐水迢迢，秋尽江南草未凋。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "除夜太原寒甚",
+   "author": "于谦",
+   "dynasty": "明",
+   "year": null,
+   "place": "太原",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "寄语天涯客，轻寒底用愁。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "后赤壁赋",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "赤壁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "　　是岁十月之望，步自雪堂，将归于临皋。二客从予过黄泥之坂。霜露既降，木叶尽脱，",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "凉州词二首",
+   "author": "王翰",
+   "dynasty": "唐",
+   "year": null,
+   "place": "凉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "葡萄美酒夜光杯，欲饮琵琶马上催。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "踏莎行·郴州旅舍",
+   "author": "秦观",
+   "dynasty": "宋",
+   "year": null,
+   "place": "郴州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "雾失楼台，月迷津渡。桃源望断无寻处。可堪孤馆闭春寒，杜鹃声里斜阳暮。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵酒肆留别",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "风吹柳花满店香，吴姬压酒唤客尝。(劝客 一作：唤客)",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "水调歌头·黄州快哉亭赠张偓佺",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "黄州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "落日绣帘卷，亭下水连空。知君为我新作，窗户湿青红。长记平山堂上，欹枕江南烟雨，杳",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "南乡子·和杨元素时移守密州",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "密州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "东武望余杭，云海天涯两渺茫。何日功成名遂了，还乡，醉笑陪公三万场。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "秋登宣城谢脁北楼",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "宣城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "江城如画里，山晚望晴空。(山'晚', 一作：晓)",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "水调歌头·徐州中秋",
+   "author": "苏辙",
+   "dynasty": "宋",
+   "year": null,
+   "place": "徐州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "离别一何久，七度过中秋。去年东武今夕，明月不胜愁。岂意彭城山下，同泛清河古汴，船",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "新竹",
+   "author": "郑燮",
+   "dynasty": "清",
+   "year": null,
+   "place": "新竹",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "新竹高于旧竹枝，全凭老干为扶持。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "咸阳城东楼 / 咸阳城西楼晚眺",
+   "author": "许浑",
+   "dynasty": "唐",
+   "year": null,
+   "place": "咸阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "一上高城万里愁，蒹葭杨柳似汀洲。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "长安春望",
+   "author": "卢纶",
+   "dynasty": "唐",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "东风吹雨过青山，却望千门草色闲。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "桂枝香·金陵怀古",
+   "author": "王安石",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "登临送目，正故国晚秋，天气初肃。千里澄江似练，翠峰如簇。归帆去棹残阳里，背西风，",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "太常引·建康中秋夜为吕叔潜赋",
+   "author": "辛弃疾",
+   "dynasty": "宋",
+   "year": null,
+   "place": "建康",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "一轮秋影转金波，飞镜又重磨。把酒问姮娥：被白发、欺人奈何？",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "汴京元夕",
+   "author": "李梦阳",
+   "dynasty": "明",
+   "year": null,
+   "place": "汴京",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "中山孺子倚新妆，郑女燕姬独擅场。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "邯郸冬至夜思家",
+   "author": "白居易",
+   "dynasty": "唐",
+   "year": null,
+   "place": "邯郸",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "邯郸驿里逢冬至，抱膝灯前影伴身。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "咏早梅 / 扬州法曹梅花盛开",
+   "author": "何逊",
+   "dynasty": "南北朝",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "兔园标物序，惊时最是梅。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "凉州词",
+   "author": "孟浩然",
+   "dynasty": "唐",
+   "year": null,
+   "place": "凉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "浑成紫檀金屑文，作得琵琶声入云。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "长安秋望",
+   "author": "杜牧",
+   "dynasty": "唐",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "楼倚霜树外，镜天无一毫。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "西江月·顷在黄州",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "黄州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "顷在黄州，春夜行蕲水中，过酒家饮，酒醉，乘月至一溪桥上，解鞍，由肱醉卧少休。及觉",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "行军九日思长安故园",
+   "author": "岑参",
+   "dynasty": "唐",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "强欲登高去，无人送酒来。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送梓州李使君",
+   "author": "王维",
+   "dynasty": "唐",
+   "year": null,
+   "place": "梓州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "万壑树参天，千山响杜鹃。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "咏华山",
+   "author": "寇准",
+   "dynasty": "宋",
+   "year": null,
+   "place": "华山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "只有天在上，更无山与齐。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "闻乐天授江州司马",
+   "author": "元稹",
+   "dynasty": "唐",
+   "year": null,
+   "place": "江州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "残灯无焰影幢幢，此夕闻君谪九江。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵晚望",
+   "author": "高蟾",
+   "dynasty": "唐",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "曾伴浮云归晚翠，犹陪落日泛秋声。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "鹧鸪天·西都作",
+   "author": "朱敦儒",
+   "dynasty": "宋",
+   "year": null,
+   "place": "西都",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "我是清都山水郎，天教分付与疏狂。曾批给雨支风券，累上留云借月章。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "少年游·长安古道马迟迟",
+   "author": "柳永",
+   "dynasty": "宋",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "长安古道马迟迟，高柳乱蝉嘶。夕阳岛外，秋风原上，目断四天垂。(岛 一作：鸟)",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "闻武均州报已复西京",
+   "author": "陆游",
+   "dynasty": "宋",
+   "year": null,
+   "place": "均州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "白发将军亦壮哉，西京昨夜捷书来。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "池州翠微亭",
+   "author": "岳飞",
+   "dynasty": "宋",
+   "year": null,
+   "place": "池州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "经年尘土满征衣，特特寻芳上翠微。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "长安清明",
+   "author": "韦庄",
+   "dynasty": "唐",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "蚤是伤春梦雨天，可堪芳草更芊芊。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "于长安归还扬州九月九日行薇山亭赋韵 / 长安九日诗",
+   "author": "江总",
+   "dynasty": "南北朝",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "心逐南云逝，形随北雁来。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "陇西行",
+   "author": "王维",
+   "dynasty": "唐",
+   "year": null,
+   "place": "陇西",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "十里一走马，五里一扬鞭。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "水龙吟·黄州梦过栖霞楼",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "黄州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "闾丘大夫孝终公显尝守黄州，作栖霞楼，为郡中胜绝。元丰五年，余谪居黄。正月十七日，",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "永遇乐·彭城夜宿燕子楼",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "彭城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "彭城夜宿燕子楼，梦盼盼，因作此词。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "永州八记",
+   "author": "柳宗元",
+   "dynasty": "唐",
+   "year": null,
+   "place": "永州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "始得西山宴游记",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "长安古意",
+   "author": "卢照邻",
+   "dynasty": "唐",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "长安大道连狭斜，青牛白马七香车。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "黄州快哉亭记",
+   "author": "苏辙",
+   "dynasty": "宋",
+   "year": null,
+   "place": "黄州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "　　江出西陵，始得平地，其流奔放肆大。南合沅、湘 ，北合汉沔，其势益张。至于赤壁",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "凉州馆中与诸判官夜集",
+   "author": "岑参",
+   "dynasty": "唐",
+   "year": null,
+   "place": "凉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "弯弯月出挂城头，城头月出照凉州。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "秋下荆门",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "荆门",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "霜落荆门江树空，布帆无恙挂秋风。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "太原早秋",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "太原",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "岁落众芳歇，时当大火流。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "登柳州城楼寄漳汀封连四州",
+   "author": "柳宗元",
+   "dynasty": "唐",
+   "year": null,
+   "place": "柳州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "城上高楼接大荒，海天愁思正茫茫。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "江陵愁望寄子安 / 江陵愁望有寄",
+   "author": "鱼玄机",
+   "dynasty": "唐",
+   "year": null,
+   "place": "江陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "枫叶千枝复万枝，江桥掩映暮帆迟。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赤壁歌送别",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "赤壁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "二龙争战决雌雄，赤壁楼船扫地空。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "玉树后庭花",
+   "author": "陈叔宝",
+   "dynasty": "南北朝",
+   "year": null,
+   "place": "玉树",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "丽宇芳林对高阁，新装艳质本倾城。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "凉州词三首",
+   "author": "张籍",
+   "dynasty": "唐",
+   "year": null,
+   "place": "凉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "边城暮雨雁飞低，芦笋初生渐欲齐。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "宣城见杜鹃花 / 子规",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "宣城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "蜀国曾闻子规鸟，宣城还见杜鹃花。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "满江红·赤壁怀古",
+   "author": "戴复古",
+   "dynasty": "宋",
+   "year": null,
+   "place": "赤壁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "赤壁矶头，一番过、一番怀古。想当时，周郎年少，气吞区宇。万骑临江貔虎噪，千艘列炬",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "元和十年自朗州至京戏赠看花诸君子 / 玄都观桃花",
+   "author": "刘禹锡",
+   "dynasty": "唐",
+   "year": null,
+   "place": "朗州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "紫陌红尘拂面来，无人不道看花回。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "秋波媚·七月十六日晚登高兴亭望长安南山",
+   "author": "陆游",
+   "dynasty": "宋",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "秋到边城角声哀，烽火照高台。悲歌击筑，凭高酹酒，此兴悠哉。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵图",
+   "author": "韦庄",
+   "dynasty": "唐",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "谁谓伤心画不成，画人心逐世人情。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "凉州词",
+   "author": "薛逢",
+   "dynasty": "唐",
+   "year": null,
+   "place": "凉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "昨夜蕃兵报国仇，沙州都护破凉州。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题金陵渡",
+   "author": "张祜",
+   "dynasty": "唐",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "金陵津渡小山楼，一宿行人自可愁。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "与韩荆州书",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "荆州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "　　白闻天下谈士相聚而言曰：“生不用封万户侯，但愿一识韩荆州。”何令人之景慕，一",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "将赴吴兴登乐游原一绝",
+   "author": "杜牧",
+   "dynasty": "唐",
+   "year": null,
+   "place": "吴兴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "清时有味是无能，闲爱孤云静爱僧。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题长安壁主人",
+   "author": "张谓",
+   "dynasty": "唐",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "世人结交须黄金，黄金不多交不深。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "嘲王历阳不肯饮酒",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "历阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "地白风色寒，雪花大如手。笑杀陶渊明，不饮杯中酒。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "相见欢·金陵城上西楼",
+   "author": "朱敦儒",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "金陵城上西楼，倚清秋。万里夕阳垂地，大江流。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵望汉江",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "汉江回万里，派作九龙盘。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "少年游·润州作",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "润州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "去年相送，余杭门外，飞雪似杨花。今年春尽，杨花似雪，犹不见还家。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "长安晚秋 / 秋望 / 秋夕",
+   "author": "赵嘏",
+   "dynasty": "唐",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "云雾凄凉拂曙流，汉家宫阙动高秋。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "踏莎行·自沔东来丁未元日至金陵江上感梦而作",
+   "author": "姜夔",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "燕燕轻盈，莺莺娇软，分明又向华胥见。夜长争得薄情知？春初早被相思染。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "雨中登岳阳楼望君山",
+   "author": "黄庭坚",
+   "dynasty": "宋",
+   "year": null,
+   "place": "岳阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "投荒万死鬓毛斑，生出瞿塘滟滪关。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "长安夜雨",
+   "author": "薛逢",
+   "dynasty": "唐",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "滞雨通宵又彻明，百忧如草雨中生。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "木兰花慢·滁州送范倅",
+   "author": "辛弃疾",
+   "dynasty": "宋",
+   "year": null,
+   "place": "滁州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "老来情味减，对别酒，怯流年。况屈指中秋，十分好月，不照人圆。无情水都不管；共西风",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "浣溪沙·送梅庭老赴上党学官",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "上党",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "门外东风雪洒裾，山头回首望三吴。不应弹铗为无鱼。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "望海潮·洛阳怀古",
+   "author": "秦观",
+   "dynasty": "宋",
+   "year": null,
+   "place": "洛阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "梅英疏淡，冰澌溶泄，东风暗换年华。金谷俊游，铜驼巷陌，新晴细履平沙。长记误随车。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "蝶恋花·京口得乡书",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "京口",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "雨后春容清更丽。只有离人，幽恨终难洗。北固山前三面水。碧琼梳拥青螺髻。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "临江仙·夜到扬州席上作",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "尊酒何人怀李白，草堂遥指江东。珠帘十里卷香风。花开又花谢，离恨几千重。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "惠州一绝 / 食荔枝",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "惠州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "罗浮山下四时春，卢橘杨梅次第新。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "鄂州南楼书事",
+   "author": "黄庭坚",
+   "dynasty": "宋",
+   "year": null,
+   "place": "鄂州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "四顾山光接水光，凭栏十里芰荷香。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "成都曲",
+   "author": "张籍",
+   "dynasty": "唐",
+   "year": null,
+   "place": "成都",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "锦江近西烟水绿，新雨山头荔枝熟。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "京师得家书",
+   "author": "袁凯",
+   "dynasty": "明",
+   "year": null,
+   "place": "京师",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "江水三千里，家书十五行。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "临江仙·自洛阳往孟津道中作",
+   "author": "元好问",
+   "dynasty": "金",
+   "year": null,
+   "place": "洛阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "今古北邙山下路，黄尘老尽英雄。人生长恨水长东。幽怀谁共语，远目送归鸿。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "二翁登泰山",
+   "author": "佚名",
+   "dynasty": "",
+   "year": null,
+   "place": "泰山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "　　昔有二翁，同邑(里）而居。甲翁之妻子去乡，唯叟一人而已。一日，叟携酒至乙翁第",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "登泰山记",
+   "author": "姚鼐",
+   "dynasty": "清",
+   "year": null,
+   "place": "泰山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "　　泰山之阳，汶水西流；其阴，济水东流。阳谷皆入汶，阴谷皆入济。当其南北分者，古",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送李判官之润州行营",
+   "author": "刘长卿",
+   "dynasty": "唐",
+   "year": null,
+   "place": "润州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "万里辞家事鼓鼙，金陵驿路楚云西。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "武威送刘判官赴碛西行军",
+   "author": "岑参",
+   "dynasty": "唐",
+   "year": null,
+   "place": "武威",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "火山五月行人少，看君马去疾如鸟。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "咸阳值雨",
+   "author": "温庭筠",
+   "dynasty": "唐",
+   "year": null,
+   "place": "咸阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "咸阳桥上雨如悬，万点空濛隔钓船。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "重送裴郎中贬吉州",
+   "author": "刘长卿",
+   "dynasty": "唐",
+   "year": null,
+   "place": "吉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "猿啼客散暮江头，人自伤心水自流。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "忆扬州",
+   "author": "徐凝",
+   "dynasty": "唐",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "萧娘脸薄难胜泪，桃叶眉尖易觉愁。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "黄冈竹楼记",
+   "author": "王禹偁",
+   "dynasty": "宋",
+   "year": null,
+   "place": "黄冈",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "　　黄冈之地多竹，大者如椽。竹工破之，刳去其节，用代陶瓦。比屋皆然，以其价廉而工",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "念奴娇·登建康赏心亭呈史致道留守",
+   "author": "辛弃疾",
+   "dynasty": "宋",
+   "year": null,
+   "place": "建康",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "我来吊古，上危楼、赢得闲愁千斛。虎踞龙蟠何处是，只有兴亡满目。柳外斜阳，水边归鸟",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵新亭",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "金陵风景好，豪士集新亭。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "长沙过贾谊宅",
+   "author": "刘长卿",
+   "dynasty": "唐",
+   "year": null,
+   "place": "长沙",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "三年谪宦此栖迟，万古惟留楚客悲。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "鹧鸪天·座中有眉山隐客史应之和前韵即席答之",
+   "author": "黄庭坚",
+   "dynasty": "宋",
+   "year": null,
+   "place": "眉山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "黄菊枝头生晓寒。人生莫放酒杯干。风前横笛斜吹雨，醉里簪花倒著冠。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题扬州禅智寺",
+   "author": "杜牧",
+   "dynasty": "唐",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "雨过一蝉噪，飘萧松桂秋。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赠从兄襄阳少府皓",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "襄阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "结发未识事，所交尽豪雄。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送程给事知越州",
+   "author": "石麟之",
+   "dynasty": "宋",
+   "year": null,
+   "place": "越州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "鹿轓龙节上恩华，衣绣先归士论嘉。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "徐州道中",
+   "author": "文天祥",
+   "dynasty": "宋",
+   "year": null,
+   "place": "徐州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "彭城古官道，日中十马驰。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "宣州杂诗二十首",
+   "author": "梅尧臣",
+   "dynasty": "宋",
+   "year": null,
+   "place": "宣州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "昭亭万仞山，古庙半山间。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "六安枕铭",
+   "author": "崔骃",
+   "dynasty": "汉",
+   "year": null,
+   "place": "六安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "枕有规矩，恭一其德。承元宁躬，终始不忒。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "望池州山",
+   "author": "贡奎",
+   "dynasty": "元",
+   "year": null,
+   "place": "池州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "少年江上一官閒，老去重来似梦间。欲觅故人行乐处，白云遮尽九华山。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "遂宁府境内火池",
+   "author": "袁说友",
+   "dynasty": "宋",
+   "year": null,
+   "place": "遂宁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "泽中有火犹为革，焰出方池更异常。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "次南京尚宝泰和杨公述职诗韵 其一",
+   "author": "程敏政",
+   "dynasty": "明",
+   "year": null,
+   "place": "南京",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "忧国长思策治安，迩来微觉鬓毛残。牙绯当殿初书最，清白传家久耐寒。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "景德镇客中余兄招偕刘陈二子茶楼夜坐分韵得水字适闻次日大幅降温",
+   "author": "陈忠平",
+   "dynasty": "当代",
+   "year": null,
+   "place": "景德镇",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "昌江夜谧适吾子，一角楼台閒照水。几上清茶款款添，窗前新月姗姗起。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "中都",
+   "author": "欧大任",
+   "dynasty": "明",
+   "year": null,
+   "place": "中都",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "钟离山绕鼎门东，此地曾橐万里弓。王气远浮珠树外，帝乡犹在白云中。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "辰阳待岳祠之命舟发武陵回寄从游诸公",
+   "author": "赵蕃",
+   "dynasty": "宋",
+   "year": null,
+   "place": "武陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "叔父同流元佑支，清贫远自相国时。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送僧之金陵",
+   "author": "释重显",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "胜游生末迹，杳自狎时群。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "随□家大人过净公吉林兰若",
+   "author": "杨宾",
+   "dynasty": "清",
+   "year": null,
+   "place": "吉林",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "南极开初地，西方变吉林。山围祇树密，江到寺门深。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "过扬州忆昔四首 其四",
+   "author": "袁桷",
+   "dynasty": "元",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "四城赋拟张衡丽，十鉴书同贾谊哀。腹里春秋纳云梦，案头今古起风雷。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "寿邵阳唐倅二首 其一",
+   "author": "廖行之",
+   "dynasty": "宋",
+   "year": null,
+   "place": "邵阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "君不见大士化身兜率天，地涌两足双金莲。光明照耀十方界，至今犹记周昭年。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "长安旅宿",
+   "author": "钱起",
+   "dynasty": "唐",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "九秋旅夜长，万感何时歇。蕙花渐寒暮，心事犹楚越。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "彭城河复",
+   "author": "弘历",
+   "dynasty": "清",
+   "year": null,
+   "place": "彭城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "苏公河复昔非复，彭城河复今仍河。仍河何以谓之复，解嘲聊尔为斯歌。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送周学士归永嘉",
+   "author": "胡宿",
+   "dynasty": "宋",
+   "year": null,
+   "place": "永嘉",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "三最初承予告恩，一双青翰出都门。关繻旧弃人多识，桥柱前题墨未昏。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "绍兴祀岳镇海渎四十三首",
+   "author": "佚名",
+   "dynasty": "隋",
+   "year": null,
+   "place": "绍兴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "维吴崇崇，于汧之西。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "吴兴寄庞镇卿京兆",
+   "author": "李时行",
+   "dynasty": "明",
+   "year": null,
+   "place": "吴兴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "燕郊斗酒忆论文，白下音书久未闻。海色暗浮吴苑树，星光虚映霅川云。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "汀州哭崔惟正",
+   "author": "张宁",
+   "dynasty": "明",
+   "year": null,
+   "place": "汀州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "别来三月叹蹉跎，落日惊看逝水波。清泪欲乾还自落，羁愁未遣又添多。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送沅州通判",
+   "author": "徐积",
+   "dynasty": "宋",
+   "year": null,
+   "place": "沅州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "过湘江时君且听，但恐水中有冤声。当时无地容屈平，众人皆醉嫌独醒。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵杂咏 其三",
+   "author": "朱谋㬜",
+   "dynasty": "明",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "古寺门当雉堞横，老僧犹指是台城。寒云夜傍缭垣宿，野草春从辇路生。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "薛卿教长行歌（时量移湖州别驾）",
+   "author": "皎然",
+   "dynasty": "唐",
+   "year": null,
+   "place": "湖州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "桂阳仙柳道家说，昔传苏君今是薛。聊将握槊偶时人， ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "桐城青山裴山人枉步见寻兴尽遽归",
+   "author": "郭祥正",
+   "dynasty": "宋",
+   "year": null,
+   "place": "桐城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "门外青山是我山，手携筇杖只今还。岩花落尽莺啼懒，纸帐孤灯梦亦閒。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "再宿京口禅院",
+   "author": "栖蟾",
+   "dynasty": "唐",
+   "year": null,
+   "place": "京口",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "滩声依旧水溶溶，岸影参差对梵宫。楚树七回凋旧叶， ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "沁园春 将之成都",
+   "author": "李齐贤",
+   "dynasty": "元",
+   "year": null,
+   "place": "成都",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "堪笑书生，谬算狂谋，所就几何。谓一朝遭遇，云龙风虎，五湖归去，月艇烟蓑。人事多乖",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "襄阳歌",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "襄阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "落日欲没岘山西，倒著接蓠花下迷。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "轮台歌",
+   "author": "施补华",
+   "dynasty": "清",
+   "year": null,
+   "place": "轮台",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "胡麻叶大麦穗黄，百株垂柳干株杨。东村西村通桥梁，鸡鸣犬吠流水长。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送黄元章秘书还馀杭待次荆门",
+   "author": "许及之",
+   "dynasty": "宋",
+   "year": null,
+   "place": "荆门",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "蓬莱云色正飞浮，猛乞分符向玉州。抵鹊信嫌三献辱，如虹肯要万金酬。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "唐子两司锡学前后八年矣迁教授岳州以行锡诸生碑之以志去思",
+   "author": "王世贞",
+   "dynasty": "明",
+   "year": null,
+   "place": "岳州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "聊携杏坛席，去上洞庭船。碑洒阳城泪，官深夏禹年。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "澶州行",
+   "author": "刘炳",
+   "dynasty": "明",
+   "year": null,
+   "place": "澶州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "澶州城头河水浑，南城北城如虎蹲。当年敌人犯畿甸，烽火照夜惊边尘。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "徐珍伯招游惠州西湖得西字",
+   "author": "徐勃",
+   "dynasty": "明",
+   "year": null,
+   "place": "惠州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "十里湖山碧树齐，遥闻钟磬出招提。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "淳熙乙未登科是夏再中教官得绍兴府教授秋末还家待阙时杨枢密为帅送程先生赴省八绝句 其三",
+   "author": "项安世",
+   "dynasty": "宋",
+   "year": null,
+   "place": "绍兴府",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "向来多士首何方，此学巍然道有光。付与能言子程子，莫教章蔡更专场。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "琅琊溪",
+   "author": "满执中",
+   "dynasty": "宋",
+   "year": null,
+   "place": "琅琊",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "岩下桃花红，溪流碧如玉。逋翁隔云歌，不是人间曲。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵怀古",
+   "author": "释保暹",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "石城秋月满，烟水冷萧萧。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "自赣上南安川路甚曲未至南康县已有三十六湾舟人称为湘江湾云 其三",
+   "author": "屈大均",
+   "dynasty": "明",
+   "year": null,
+   "place": "南康",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "曲似湘江色不如，湘江空翠映芙蕖。衡山九面皆临镜，清绝尤宜烟雨馀。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送九江潘同知赴任",
+   "author": "倪岳",
+   "dynasty": "明",
+   "year": null,
+   "place": "九江",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "水部潘翁老圣朝，却看雏凤起冲霄。一官高占人中选，二守尊居郡上僚。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赠历阳褚司马 时此公为稚子舞故作是诗",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "历阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "北堂千万寿，侍奉有光辉。先同稚子舞，更著老莱衣。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "访黄山人希旦留饮得杯字",
+   "author": "李英",
+   "dynasty": "明",
+   "year": null,
+   "place": "黄山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "十月莼鲈美，盘餐许我陪。当门聊系艇，密坐一衔杯。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "侯官陈省斋编修自辽左入都率尔投赠",
+   "author": "赵俞",
+   "dynasty": "清",
+   "year": null,
+   "place": "侯官",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "才名弱岁冠群贤，岂料遭逢坎壈缠。陷贼曾修衣带表，投荒竟谪夜郎天。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "福州杂诗 其十九",
+   "author": "黄浚",
+   "dynasty": "近代",
+   "year": null,
+   "place": "福州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "万瓦浮空月堕烟，徘徊八十一阶前。丛祠朔骑还吹角，不许南人媚九仙。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送王仲矜倅兴元",
+   "author": "楼钥",
+   "dynasty": "宋",
+   "year": null,
+   "place": "兴元",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "蜀道难，难於上青天。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "答成都侍其纯父用其韵",
+   "author": "李之仪",
+   "dynasty": "宋",
+   "year": null,
+   "place": "成都",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "鹿头关下花深处，竹马曾寻綵衣路。虽知梨栗是生涯，人道风烟如鄠杜。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "黄州二首",
+   "author": "孔武仲",
+   "dynasty": "宋",
+   "year": null,
+   "place": "黄州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "客路深秋一转蓬，淮天牢落此将穷。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "长安寓居寄赠贾岛",
+   "author": "马戴",
+   "dynasty": "唐",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "岁暮见华发，平生志半空。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "胡文昌和东坡子由彭城月诗并绿澹庵新州以所",
+   "author": "陈元晋",
+   "dynasty": "宋",
+   "year": null,
+   "place": "彭城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "澹庵眼似坡仙高，眇视轩冕如秋毫。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "江北纪行十六绝 其十五 桐城赠方与义同年",
+   "author": "张吉",
+   "dynasty": "明",
+   "year": null,
+   "place": "桐城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "鬓根花影帽檐风，闪闪风花百醉中。欲蹑芒鞋寻别墅，今吾恐与故吾同。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "将谒延庐州行至板桥忽病而止复还建康以五诗",
+   "author": "赵蕃",
+   "dynasty": "宋",
+   "year": null,
+   "place": "建康",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "甑倒悬知解死饥，故殊道路永为嗤。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "江阴晓行",
+   "author": "邹本荃",
+   "dynasty": "清",
+   "year": null,
+   "place": "江阴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "百里澄江路，衣侵晓雾轻。潮乘风势涌，露共日华明。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送丁大卿知庐州",
+   "author": "姜特立",
+   "dynasty": "宋",
+   "year": null,
+   "place": "庐州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "寄迹双溪喜盍簪，剖符庐子遽分襟。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "登华山三首 其二",
+   "author": "高孝本",
+   "dynasty": "清",
+   "year": null,
+   "place": "华山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "谁开千尺峡，断处若相连。岂有丹梯接，惟凭铁绠悬。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "舟过湖州",
+   "author": "贡奎",
+   "dynasty": "元",
+   "year": null,
+   "place": "湖州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "楼台金碧照嵯峨，故国诸公奈乐何。辽鹤归来城郭在，海鸥飞处水云多。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "八声甘州二首 其二 哀济南",
+   "author": "顾随",
+   "dynasty": "近代",
+   "year": null,
+   "place": "济南",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "便将来重复到明湖，胜游总成空。任三更渔唱，数声柔橹。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "同家兄题渭南王公别业",
+   "author": "蔡希寂",
+   "dynasty": "唐",
+   "year": null,
+   "place": "渭南",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "好闲知在家，退迹何必深。不出人境外，萧条江海心。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送夏璪下第还江阴",
+   "author": "王鏊",
+   "dynasty": "明",
+   "year": null,
+   "place": "江阴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "家声戚里流传久，才气科场挺出殊。自昔昆山誇片玉，一朝沧海得双珠。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "过通州浮桥即景杂咏 其三",
+   "author": "弘历",
+   "dynasty": "清",
+   "year": null,
+   "place": "通州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "郡城塔影落波尖，生齿休和日日添。才命农官出红朽，顿教米贱乐穷阎。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "白河篇送李南阳",
+   "author": "李梦阳",
+   "dynasty": "明",
+   "year": null,
+   "place": "南阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "白河日赤沙吐云，人喧吏閧迎神君。三月万花拥车入，满城竹马儿童出。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "永叔自南阳至余郊迓焉",
+   "author": "梅尧臣",
+   "dynasty": "宋",
+   "year": null,
+   "place": "南阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "郭门临汝水，镜色入高衢。鞍马过其上，尘襟荡已无。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "重华宫曲宴于阗回长漠咱帕尔",
+   "author": "弘历",
+   "dynasty": "清",
+   "year": null,
+   "place": "于阗",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "朝天兼值预朝正，曲宴宜教沐宠荣。尔父诚为识时务，王臣讵有限禆瀛。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "八月十七日扁舟渡钱塘江 其一",
+   "author": "沈与求",
+   "dynasty": "宋",
+   "year": null,
+   "place": "钱塘江",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "一言初欲寤明君，去矣终缘丞相嗔。凫雁江湖真我辈，龙蛇山泽定何人。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "高宗郊前朝献景灵宫二十一首 其八 奉馔用《吉安》。",
+   "author": "郊庙朝会歌辞",
+   "dynasty": "宋",
+   "year": null,
+   "place": "吉安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "百职骏奔，来相于庭。奉盛以告，登兹芳馨。际天蟠地，默运三灵。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "上泸州杨尚书四十韵",
+   "author": "程公许",
+   "dynasty": "宋",
+   "year": null,
+   "place": "泸州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "清莹玻璃水，巉岩石笋峰。孕才供世用，有道致时雍。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "和阳念三自武昌至京师",
+   "author": "张耒",
+   "dynasty": "宋",
+   "year": null,
+   "place": "武昌",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "三年别我客荆州，一日长安从我游。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "咏儒释道三教总赠程洁庵：释教十三首 其十一 朝阳补破衲",
+   "author": "李道纯",
+   "dynasty": "元",
+   "year": null,
+   "place": "朝阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "朝阳补衲假妆么，补了肩头又补腰。补了破时重又补，到头争似赤条条。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "道无情 秋阳观作，答宣德州道友请",
+   "author": "尹志平",
+   "dynasty": "元",
+   "year": null,
+   "place": "德州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "深谢将书来请。才到西岩春令。百鸟正喧呼。乐无余。道众满川和气。醮罢更看天意。缘契",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵别施平叔秋官",
+   "author": "李时行",
+   "dynasty": "明",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "知己难为别，相携白下门。斜阳江上树，野水驿边村。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "小重山令 与保庵话扬州湖上旧游",
+   "author": "杜文澜",
+   "dynasty": "清",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "十载虹桥买醉时。携尊梅树下，说相思。三生杜牧恨来迟。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "京师九日城南黑窑厂登高",
+   "author": "周远",
+   "dynasty": "清",
+   "year": null,
+   "place": "京师",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "愁思天涯九日晴，凭高闲望夕阳明。天清万丈秋潭影，风急三关落木声。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "冯大参汝言出饯临汾驿留别",
+   "author": "谢榛",
+   "dynasty": "明",
+   "year": null,
+   "place": "临汾",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "归鸿不失洞庭群，樽酒天涯此别君。残岁冰霜仍道路，早春书剑又河汾。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "续催送日鼓谣（邓侍郎崖山作催送日鼓谣文丞",
+   "author": "汪德钧",
+   "dynasty": "明",
+   "year": null,
+   "place": "崖山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "冬冬晨鼓催，目注东方白。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送江陵刘县丞得多字 其一",
+   "author": "项安世",
+   "dynasty": "宋",
+   "year": null,
+   "place": "江陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "一语动愁思，良朋能几多。相持看鬓发，容易隔山河。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "成都试飞",
+   "author": "魏新河",
+   "dynasty": "当代",
+   "year": null,
+   "place": "成都",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "身共浮云作意飘，江山巴蜀望中遥。横江半寸如毛发，知是成都万里桥。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "杭州探梅历游超山西泠烟霞洞灵峰以中有万斛江南愁为韵 其二",
+   "author": "黄浚",
+   "dynasty": "近代",
+   "year": null,
+   "place": "杭州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "空山晚吹香，松竹导清黝。思当如旸台，绣谷奄群有。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "哈密送长节帅",
+   "author": "方希孟",
+   "dynasty": "清",
+   "year": null,
+   "place": "哈密",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "茫茫大碛四边秋，山满寒城雪满楼。一帜元戎千骑捧，月明笳吹下伊州。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "历城道中",
+   "author": "黄景仁",
+   "dynasty": "清",
+   "year": null,
+   "place": "历城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "北游忽不乐，东来揽齐岱。陆尽燕赵交，水送汶泗会。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送户部尚书贡泰甫开司闽中榷盐易米给京师 其二",
+   "author": "贝琼",
+   "dynasty": "明",
+   "year": null,
+   "place": "京师",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "两隅未挣出师频，圣主经营伏老臣。天河转粟遥通蓟，腊月看花近到闽。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "过金陵四首",
+   "author": "苏泂",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "老树前头柿叶红，又骑瘦马立西风。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "将别迪化登机口号",
+   "author": "秦鸿",
+   "dynasty": "当代",
+   "year": null,
+   "place": "迪化",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "雪岭方传昔我来，青林红柳竞毰毸。天风又送蓬莱去，满注流霞溢此杯。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵杂兴二百首 其三十七",
+   "author": "苏泂",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "龙虎江山未改形，临高一目但青青。春风岂是无才思，不洗从来战伐腥。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "元宵中都太守放灯作律诗五首 其三",
+   "author": "郑真",
+   "dynasty": "明",
+   "year": null,
+   "place": "中都",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "北极中天正斗杓，风流人物共今宵。当楼绮彩丹心结，隔幔琉璃翠影摇。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "咏金陵曲中遗事 其一",
+   "author": "屈大均",
+   "dynasty": "明",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "国初南院首皇州，官妓居连十四楼。手帕结成多姊妹，春盘笑为赏灯留。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赠永嘉高生",
+   "author": "郑元祐",
+   "dynasty": "元",
+   "year": null,
+   "place": "永嘉",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "高生永嘉秀，秀也实南金。学启麟经秘，雏生凤穴深。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "长沙行送胡子",
+   "author": "皇甫汸",
+   "dynasty": "明",
+   "year": null,
+   "place": "长沙",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "贾生昔被长沙谪，湘水千年动颜色。吊古空劳忆芷兰，世途久已生荆棘。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "岭外怀宣城旧游",
+   "author": "吕本中",
+   "dynasty": "宋",
+   "year": null,
+   "place": "宣城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "中原未敢说归期，却忆宣城近别离。叠嶂雨来如画里，敬亭秋入胜花时。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "绍兴癸丑上巳日",
+   "author": "曹勋",
+   "dynasty": "宋",
+   "year": null,
+   "place": "绍兴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "连岁羌酋不荷戈，今年禊饮喜如何。中兴乐事虽无象，甲子先同晋永和。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "洛阳道",
+   "author": "朱诚泳",
+   "dynasty": "明",
+   "year": null,
+   "place": "洛阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "纵横洛阳道，来往觅行踪。宫车若流水，仗马似游龙。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题敦煌县署七年四至之堂",
+   "author": "苏履吉",
+   "dynasty": "清",
+   "year": null,
+   "place": "敦煌",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "七年四至此名堂，坐对斯民信悚煌。不改书生真面目，犹怀慈母旧心肠。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "虞美人 泊京口有寄",
+   "author": "曹溶",
+   "dynasty": "明",
+   "year": null,
+   "place": "京口",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "故园寒食看花客，眠尽云帆窄。王郎难信不风流，惯学吹箫弄酒石城游。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "沁园春 金陵凤凰台眺望",
+   "author": "白朴",
+   "dynasty": "元",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "独上遗台，目断清秋，凤兮不还。怅吴宫幽径，埋深花草，晋时高冢，锁尽衣冠。横吹声沉",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "辛亥三月二十九日广州之役，余在北京狱中闻展堂死事，为诗哭之，才成三首，复闻展堂未死，遂辍作 其一",
+   "author": "汪精卫",
+   "dynasty": "近代",
+   "year": null,
+   "place": "广州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "马革平生志，君今幸已酬。却怜二人血，不作一时流。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "淮阴杂诗六首 其五",
+   "author": "邹祖符",
+   "dynasty": "清",
+   "year": null,
+   "place": "淮阴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "天花菌子色如银，青玉红樱缀满林。几日濯枝新雨过，鹧鸪声里采林檎。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送王孝廉归柳州兼寄刘司理",
+   "author": "卢龙云",
+   "dynasty": "明",
+   "year": null,
+   "place": "柳州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "风尘漂泊始龙城，岁月长悬旧友生。拙宦积薪殊未达，故人怀璞晚初成。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "行次淮安甘蔗因悼同门友被谴没于京",
+   "author": "王恭",
+   "dynasty": "明",
+   "year": null,
+   "place": "淮安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "伤心不见旧同游，离思萧萧醉未休。暮雨门临青蔗圃，夕阳潮到白沙洲。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "雪中送舒文质归广信",
+   "author": "蓝智",
+   "dynasty": "明",
+   "year": null,
+   "place": "广信",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "积雪千峰迥，空林一鸟归。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "长安四时辞四首 其一",
+   "author": "胡应麟",
+   "dynasty": "明",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "携手七香车，春风向狭斜。燕姬年二八，烂醉碧桃花。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "命免天津府及顺天府所属积欠诗以志事",
+   "author": "弘历",
+   "dynasty": "清",
+   "year": null,
+   "place": "顺天府",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "休助古有云，怀保今所勉。昨岁此地灾，赈赒期均遍。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "晋阳怀古 其六 怀阳谏议",
+   "author": "何乔新",
+   "dynasty": "明",
+   "year": null,
+   "place": "晋阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "晴壑凝黛色，寒溪漾澄流。眷昔阳谏议，韬光此夷犹。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵秋兴八首次草堂韵 其七",
+   "author": "钱谦益",
+   "dynasty": "明",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "铃索警传航海功，秋宵蜡炬井梧中。冯夷怒击前潮鼓，飓母谁催后鹢风？",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "济宁逢春二首 其一",
+   "author": "潘希曾",
+   "dynasty": "明",
+   "year": null,
+   "place": "济宁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "忽忽浮生已向衰，悠悠拙宦竟何裨。碧山笑我红尘久，青镜输谁白发迟。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "罢徐州，往南京，马上走笔寄子由五首 其三",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "徐州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "古汴从西来，迎我向南京。东流入淮泗，送我东南行。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "丙午乡试领荐乡人聚观于会江门外马上口占一绝",
+   "author": "邹智",
+   "dynasty": "明",
+   "year": null,
+   "place": "江门",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "龙泉庵上苦书生，偶窃三巴第一名。天下许多难了事，乡人何用太相惊。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "淮阴寄门人赖韦兼酬诸生",
+   "author": "魏禧",
+   "dynasty": "清",
+   "year": null,
+   "place": "淮阴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "闻说淮东形势地，三城万瓦夹江滨。小山赋后谁招隐，漂母祠前早闭门。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送王嘉叟编修出佐南昌",
+   "author": "陆游",
+   "dynasty": "宋",
+   "year": null,
+   "place": "南昌",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "玉殿求衣早，鸾台退食迟。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赠汕头工艺美术陈列馆",
+   "author": "老舍",
+   "dynasty": "现代",
+   "year": null,
+   "place": "汕头",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "潮汕文化最风流，",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "过长安车中口占",
+   "author": "秦鸿",
+   "dynasty": "当代",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "太华依稀迟曙色，长安仿佛负唐暄。班扬李杜千秋下，遥望车流尚武门。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "留别安庆李太守",
+   "author": "储光羲",
+   "dynasty": "唐",
+   "year": null,
+   "place": "安庆",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "明牧念行子，又言悲解携。初筵方落日，醉止到鸣鸡。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "和子瞻沿牒京口忆西湖寒食出游见寄二首",
+   "author": "陈襄",
+   "dynasty": "宋",
+   "year": null,
+   "place": "京口",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "春阴漠漠燕飞飞，可惜春光与子违。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "元宵中都太守放灯作律诗五首 其五",
+   "author": "郑真",
+   "dynasty": "明",
+   "year": null,
+   "place": "中都",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "烛花暗结竹窗低，星月光寒思欲迷。深念老兄居海峤，更怜舍弟客青齐。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "自安仁至豫章途中杂兴十九首 其二",
+   "author": "赵蕃",
+   "dynasty": "宋",
+   "year": null,
+   "place": "豫章",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "漠漠平芜远际天，青山若个暗霾烟。行人更说桥新断，试遣招呼与借船。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题三沙",
+   "author": "郯韶",
+   "dynasty": "元",
+   "year": null,
+   "place": "三沙",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "三洲宛在碧波中，海色晴霞绚烂红。夜半鸡鸣先见日，天边月晕又生风。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "大同路石佛谷过啼哭岭",
+   "author": "蓝仁",
+   "dynasty": "元",
+   "year": null,
+   "place": "大同",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "云京石寺游，西北上丰州。山险为啼哭，路艰成阻脩。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "将赴江浙大府校进士试会疾止建安驿上后山东眺郡城作十二韵",
+   "author": "范梈",
+   "dynasty": "元",
+   "year": null,
+   "place": "建安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "青云建安郡，人物故钟秀。承旭开芳树，凌虚列遥岫。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "和益阳赵宰六首 其二",
+   "author": "廖行之",
+   "dynasty": "宋",
+   "year": null,
+   "place": "益阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "食黮从吾化，安舆本若情。有能奔晋盗，何用筑秦城。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "初游黄山二首",
+   "author": "宛敏灏",
+   "dynasty": "近代",
+   "year": null,
+   "place": "黄山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "云谷松风送晚凉，披襟跣足话长廊。人生几得名山宿，梦里微闻百合香。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送沈琛笙归衡山 其四",
+   "author": "许南英",
+   "dynasty": "清",
+   "year": null,
+   "place": "衡山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "清漳山水多生色，印住衡山老寓公。食不累官今闵贡，舂甘赁庑古梁鸿。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "解佩令 江州讯吴松严令君",
+   "author": "丁澎",
+   "dynasty": "清",
+   "year": null,
+   "place": "江州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "城临小别，无多听事，近潇湘、弄雨疏帘静。束带公庭，苦相对、督邮清冷。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "次韵王信州",
+   "author": "邓肃",
+   "dynasty": "宋",
+   "year": null,
+   "place": "信州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "煤炱飞上天，沉沉三日雾。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "故太原郡太夫人李氏挽歌诗二首 其一",
+   "author": "赵鼎臣",
+   "dynasty": "宋",
+   "year": null,
+   "place": "太原",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "德配平原盛，家传相国亲。桂抽三笋茂，玉种两株成。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "崖山大忠祠 其二",
+   "author": "沈周",
+   "dynasty": "明",
+   "year": null,
+   "place": "崖山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "二公至此不能为，力尽堂堂是死时。一块肉同今日丧，孤儿事属老天知。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送袁季源之婺州因简范经历",
+   "author": "戴表元",
+   "dynasty": "宋",
+   "year": null,
+   "place": "婺州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "为山不愿高，为水不原深。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "王承德四时花鸟图 其一",
+   "author": "王佐（汝学）",
+   "dynasty": "明",
+   "year": null,
+   "place": "承德",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "杏花疏雨枌香深，朵朵迎风艳不任。老眼不谙花态度，从教春色付山禽。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "奉饯高尊师如贵道士传道录毕归北海 【录竹",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "北海",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "道隐不可见，灵书藏洞天。吾师四万劫，历世递相传。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "表忠卷为宁德李太华死倭难次韵三首 其一",
+   "author": "庞嵩",
+   "dynasty": "明",
+   "year": null,
+   "place": "宁德",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "百里郎官正属贤，闽山漳浦遘烽烟。撄城厉剑思酬主，裹革旋缰誓死边。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "月上海棠",
+   "author": "赵我佩",
+   "dynasty": "清",
+   "year": null,
+   "place": "上海",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "曲屏移过斜阳影。怨黄昏、一霎林烟暝。小立苍苔，隔花阴、袜尘香凝。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "大梁候吴明卿不得闻尚留里中赋此促之",
+   "author": "王世贞",
+   "dynasty": "明",
+   "year": null,
+   "place": "大梁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "一往除书岁月深，怪来鸿信误追寻。三朝老共思家梦，万里归偏薄宦心。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "病中别沈子嘉则之扬州",
+   "author": "王世贞",
+   "dynasty": "明",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "溽炎始见蠲，微痾俄相逐。故人弃我去，使我惊局促。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "暮春寄怀曹南通任寺丞",
+   "author": "林逋",
+   "dynasty": "宋",
+   "year": null,
+   "place": "南通",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "跌荡情怀每事同，十年曹社醉春风。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "读赤壁赋前后二首 其一",
+   "author": "文天祥",
+   "dynasty": "宋",
+   "year": null,
+   "place": "赤壁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "昔年仙子谪黄州，赤壁矶头汗漫游。今古兴亡真过影，乾坤俯仰一虚舟。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "寄徐滁州埻立",
+   "author": "韩元吉",
+   "dynasty": "宋",
+   "year": null,
+   "place": "滁州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "青琐金鸾迹未容，寘公犹在昔贤中。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "秦州杂诗二十首 其三",
+   "author": "杜甫",
+   "dynasty": "唐",
+   "year": null,
+   "place": "秦州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "州图领同谷，驿道出流沙。降虏兼千帐，居人有万家。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "挽京口使君丰郎中十首",
+   "author": "刘宰",
+   "dynasty": "宋",
+   "year": null,
+   "place": "京口",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "妙年意气已横秋，不为身谋为国谋。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "和韦开州盛山十二首 茶岭",
+   "author": "张籍",
+   "dynasty": "唐",
+   "year": null,
+   "place": "开州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "紫芽连白蕊，初向岭头生。自看家人摘，寻常触露行。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "长安春兴 其四",
+   "author": "李良柱",
+   "dynasty": "明",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "十年通藉侍神尧，汉署怀香几赐貂。银鹘不传清朔漠，金泥屡出宠嫖姚。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "汪进之通判重庆堂次李西涯韵",
+   "author": "谢迁",
+   "dynasty": "明",
+   "year": null,
+   "place": "重庆",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "乡评推世德，家庆擅华名。桂籍方钟秀，兰阶剩茁萌。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题金陵杂兴诗后 其七",
+   "author": "李琏",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "孙帝陵傍水最悲，蒋侯庙下月来迟。夜深客子心惊恐，猿挂南朝枫树枝。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "自巴陵略平江临湘入通城无日不雨至黄龙奉谒",
+   "author": "黄庭坚",
+   "dynasty": "宋",
+   "year": null,
+   "place": "临湘",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "山行十日雨沾衣，幕阜峰前对落晖。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "孙及归吴兴",
+   "author": "杨亿",
+   "dynasty": "宋",
+   "year": null,
+   "place": "吴兴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "家在霅溪傍，汀蘋绕舍香。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "和宣州钱判官使院厅前石楠树",
+   "author": "孟郊",
+   "dynasty": "唐",
+   "year": null,
+   "place": "宣州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "大朴既一剖，众材争万殊。懿兹南海华，来与北壤俱。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "秋过济南与舍弟子校同游大明湖越五日而别 其一",
+   "author": "吴衡照",
+   "dynasty": "清",
+   "year": null,
+   "place": "济南",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "秋柳题痕二百年，祇今湖水碧于烟。诗人一代斜阳外，间煞亭西弄笛船。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "许克大分教桐城道过余家留诗见柬赋以谢之",
+   "author": "史鉴",
+   "dynasty": "明",
+   "year": null,
+   "place": "桐城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "翰墨论交岁月赊，朱颜今已鬓成华。两回经见曾因客，三度相过不在家。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "荣庆堂为大理作",
+   "author": "庄昶",
+   "dynasty": "明",
+   "year": null,
+   "place": "大理",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "万古明良分付定，早从尧禹到如今。小臣肝胆天堪照，圣世恩波海未深。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "乌鲁木齐",
+   "author": "褚廷璋",
+   "dynasty": "清",
+   "year": null,
+   "place": "乌鲁木齐",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "额鲁公孙此建瓴，天戈万里下风霆。山围蒲类分西谷，云护沙陀拱北庭。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "以渔洋精华录寄琥唐山春榆侍郎有诗见述率赋奉答",
+   "author": "严复",
+   "dynasty": "清",
+   "year": null,
+   "place": "唐山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "九陌风鸣尘堀堁，南郭隐几今丧我。长安作梦垂十年，梦想阳崎山一逻。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "汉宫春·会稽秋风亭观雨",
+   "author": "辛弃疾",
+   "dynasty": "宋",
+   "year": null,
+   "place": "会稽",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "亭上秋风，记去年袅袅，曾到吾庐。山河举目虽异，风景非殊。功成者去，觉团扇、便与人",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "绍兴以后时享二十五首 僖祖室酌献用《基命》。",
+   "author": "郊庙朝会歌辞",
+   "dynasty": "宋",
+   "year": null,
+   "place": "绍兴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "于穆文献，自天发祥。肇基明命，锡羡无疆。子孙千亿，宗社灵长。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "成都府鹿鸣宴",
+   "author": "袁说友",
+   "dynasty": "宋",
+   "year": null,
+   "place": "成都",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "大启文明会胜流，同升更合上西楼。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "正月初一归自临湘记青坡景",
+   "author": "卢青山",
+   "dynasty": "当代",
+   "year": null,
+   "place": "临湘",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "吹面风来已不寒，太阳光暖似能燃。山阳雪尽山阴白，正得冬春两并看。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "声声慢（赋红木犀·余儿时尝入京师禁中凝碧池，因书当时所见）",
+   "author": "辛弃疾",
+   "dynasty": "宋",
+   "year": null,
+   "place": "京师",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "开元盛日，天上栽花，月殿桂影重重。十里芬芳，一枝金粟玲珑。管弦凝碧池上，记当时、",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "洛阳剑客歌为程景阳作",
+   "author": "赵汸",
+   "dynasty": "元",
+   "year": null,
+   "place": "洛阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "洛阳古称豪杰窟，奇材剑客尤超忽。汉家三十六将军，剧孟归来如敌国。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "寄许玉林",
+   "author": "杨慎",
+   "dynasty": "明",
+   "year": null,
+   "place": "玉林",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "吾怜许玉林，道气夙龄深。悬车未华发，解佩晏清襟。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送钱子虚抚干往洪州赴新任二首 其一",
+   "author": "吕本中",
+   "dynasty": "宋",
+   "year": null,
+   "place": "洪州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "君不求时用，居然如病夫。经过阅岁月，相伴走江湖。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "洛阳诗帖 其二",
+   "author": "蔡襄",
+   "dynasty": "宋",
+   "year": null,
+   "place": "洛阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "洛阳风景实堪珍，到此经今三纪春。无限欢娱荣乐事，一时回施少年人。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "晓过淮阴",
+   "author": "张羽",
+   "dynasty": "明",
+   "year": null,
+   "place": "淮阴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "军城铁锁晓开关，使节星驰未敢闲。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "戊辰长安感述七首 其六",
+   "author": "黎遂球",
+   "dynasty": "明",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "燕市谁言侠烈多，绿杨桥畔只鸣珂。曾闻莽室群称颂，不见屠门醉和歌。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "湖州天宁寺饮王生二首 其二",
+   "author": "孙觌",
+   "dynasty": "宋",
+   "year": null,
+   "place": "湖州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "诸家迹便扫，得此一老兵。江东醉司马，酒中尚求名。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "呈湖州赵再可舍人二首",
+   "author": "张嵲",
+   "dynasty": "宋",
+   "year": null,
+   "place": "湖州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "五云螭陛旧仙翁，来往琉璃一色宫。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送王奏差调福州",
+   "author": "泰不华",
+   "dynasty": "元",
+   "year": null,
+   "place": "福州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "春水溶溶满鉴湖，兰舟长护锦屠苏。可怜走马闽山道，榕叶阴中听鹧鸪。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "江门舟夜",
+   "author": "何孟伦",
+   "dynasty": "明",
+   "year": null,
+   "place": "江门",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "前村烟树落微茫，待月听潮夜未央。沽酒人家在何处，竹灯明灭隔沧浪。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "浣溪沙 江南秋暑特盛，冥想闽中山居景物，赋寄王筱婧明溪",
+   "author": "龙榆生",
+   "dynasty": "近代",
+   "year": null,
+   "place": "中山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "龙眼累累倚夕曛。樵风乍起暮蝉闻。黄云绣垄待尝新。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "和南安余宰题翠阴亭致爽轩二首 其二",
+   "author": "黄公度",
+   "dynasty": "宋",
+   "year": null,
+   "place": "南安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "面势揖孤峙，交柯藏伯劳。日临公馆寂，人与此轩高。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "宿郑州",
+   "author": "王维",
+   "dynasty": "唐",
+   "year": null,
+   "place": "郑州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "朝与周人辞，暮投郑人宿。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题凤翔赵太守红梅图",
+   "author": "朱诚泳",
+   "dynasty": "明",
+   "year": null,
+   "place": "凤翔",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "凤翔太守非凡夫，见我手执红梅图。猩红万点照人眼，恍疑击碎新珊瑚。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "大梁 其一",
+   "author": "范天烈",
+   "dynasty": "近代",
+   "year": null,
+   "place": "大梁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "倥偬风尘出大梁，曦轮翻苦夏初长。曾经坐卧拳双膝，孰说醇醪有别肠。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赠天津吕昂挥使",
+   "author": "程敏政",
+   "dynasty": "明",
+   "year": null,
+   "place": "天津",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "百雉高城虎豹屯，将军初识吕虔孙。帆樯影匝河边路，刁斗声连海上村。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "将赴京师，留题孙处士山居二首",
+   "author": "许浑",
+   "dynasty": "唐",
+   "year": null,
+   "place": "京师",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "草堂近西郭，遥对敬亭开。枕腻海云起，簟凉山雨来。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "夜泊宣城界（一题作旅行欲泊宣州界）",
+   "author": "孟浩然",
+   "dynasty": "唐",
+   "year": null,
+   "place": "宣城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "西塞沿江岛，南陵问驿楼。湖平津济阔，风止客帆收。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "洛阳城外望龙门作",
+   "author": "殷奎",
+   "dynasty": "明",
+   "year": null,
+   "place": "洛阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "行至洛城下，豁然见龙门。连山亘千里，辟当南崖根。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "出为豫章郡途次庐山东岩下",
+   "author": "张九龄",
+   "dynasty": "唐",
+   "year": null,
+   "place": "豫章",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "兹山镇何所，乃在澄湖阴。下有蛟螭伏，上与虹蜺寻。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "嘉兴道中怀昨游有作先寄文瑞仍约访宗孝御史",
+   "author": "顾清",
+   "dynasty": "明",
+   "year": null,
+   "place": "嘉兴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "楼船徐度鼓逄逄，忆别追游俯碧窗。几日壶觞并残岁，连宵风雨卧空江。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赠黄山人说仲二首 其二",
+   "author": "胡应麟",
+   "dynasty": "明",
+   "year": null,
+   "place": "黄山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "幕府翩翩旧孟嘉，居然长揖傍高牙。携将江夏波千顷，共汎山阴雪万家。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "林伯仪自金陵还莆过访话别",
+   "author": "徐熥",
+   "dynasty": "明",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "为客经淮楚，归途访索居。云山一骑远，烟柳六朝疏。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "扬州即事四首 其二",
+   "author": "金武祥",
+   "dynasty": "清",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "炉香茗椀称清游，稳泛轻航狎鹭鸥。一片残荷两行柳，虹桥西去好寻秋。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "章衡阳省丈赴谪罗定州道文江宿小斋 其一",
+   "author": "邹元标",
+   "dynasty": "明",
+   "year": null,
+   "place": "衡阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "十载知名久，初看是梦中。坐来人似玉，谭去气成虹。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "平定州",
+   "author": "玄烨",
+   "dynasty": "清",
+   "year": null,
+   "place": "定州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "劳农岂惮元英节，寒景风沙透体来。志有鹊山无觅处，目前常见冻云回。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "游黄山",
+   "author": "恽代英",
+   "dynasty": "近代",
+   "year": null,
+   "place": "黄山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "久闻人说黄山好，今日欣登始信峰；列嶂有心争峻秀，古松无语兀龙钟；置身霄汉星辰近，",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "过上海寨昔人于此潴水以限北方",
+   "author": "项安世",
+   "dynasty": "宋",
+   "year": null,
+   "place": "上海",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "原田漫漫不知津，春寨清明思杀人。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送友人还广州 其二",
+   "author": "王藻",
+   "dynasty": "清",
+   "year": null,
+   "place": "广州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "闻道天南路，山川秀且清。花田刘鋹墓，珠海赵佗城。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "将归黄山留别诸同学",
+   "author": "孙默",
+   "dynasty": "清",
+   "year": null,
+   "place": "黄山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "伯皋应下谢朝春，回首淮南遍夕烽。客到空城余蔓草，身随孤剑冷芙蓉。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赠从弟南平太守之遥二首",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "南平",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "少年不得意，落拓无安居。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "路逢徽州送牡丹入都",
+   "author": "洪咨夔",
+   "dynasty": "宋",
+   "year": null,
+   "place": "徽州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "飞絮游弄霁中华，出门芳草渺天涯。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵杂兴二百首",
+   "author": "苏泂",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "赏心亭前白鹭洲，淮水东畔水东流。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "复闻京师得雨志喜",
+   "author": "弘历",
+   "dynasty": "清",
+   "year": null,
+   "place": "京师",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "二月三寸雨，北地曾希闻。谁谓未十日，尺泽重沾均。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赤壁",
+   "author": "岳珂",
+   "dynasty": "宋",
+   "year": null,
+   "place": "赤壁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "周郎二十四年少，盖世功名随一燎。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "大行人沈子高赍敕并镪币到太平府赐缜因赠",
+   "author": "王缜",
+   "dynasty": "明",
+   "year": null,
+   "place": "太平府",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "云间沈才子，英英脱尘俗。衔命来太平，长揖谦以牧。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "阿那曲",
+   "author": "黄咏雩",
+   "dynasty": "近代",
+   "year": null,
+   "place": "那曲",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "强欲过河呼不起。英雄祗合闲中死。骑驴归去又何人，一枕清凉春睡美。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "豫章舟中夜坐自遣",
+   "author": "曾丰",
+   "dynasty": "宋",
+   "year": null,
+   "place": "豫章",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "初月多情出，西山故意遮。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "永嘉卢仲脩永年袖文见访酬以短句",
+   "author": "王十朋",
+   "dynasty": "宋",
+   "year": null,
+   "place": "永嘉",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "地僻原名左，天寒岁欲徂。遥遥屈佳客，得得访潜夫。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "五月十三日过东冈看新竹时杨梅正熟红绿掩映甚可观也诗因及之",
+   "author": "王鏊",
+   "dynasty": "明",
+   "year": null,
+   "place": "新竹",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "新竹娟娟旧竹斑，东西俨立万琅玕。彊鞭迸占青松地，清荫浓添白石坛。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "忆扬州天宁寺竹",
+   "author": "玄烨",
+   "dynasty": "清",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "久别金焦十一年，依稀寒暑递推迁。此君有意虚心待，叹我徒劳幽思牵。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "投曾秀州逢四首 其一",
+   "author": "赵蕃",
+   "dynasty": "宋",
+   "year": null,
+   "place": "秀州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "我向茶山得屡行，至今人说老先生。九原不作吾安仰，宗武宗文贤弟兄。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "舟泊岳州城下登岳阳楼晚眺",
+   "author": "唐群英",
+   "dynasty": "近代",
+   "year": null,
+   "place": "岳州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "君山突起水萦回，山色湖光照眼开。不访纯阳大仙吕，何当共我醉三回。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送郑尚书守建安十首 其八",
+   "author": "彭龟年",
+   "dynasty": "宋",
+   "year": null,
+   "place": "建安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "从此褰帷去帝乡，闾阎辛苦足平章。皂囊若有新丰奏，才过龙团第一纲。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "湖州 其一",
+   "author": "戴表元",
+   "dynasty": "宋",
+   "year": null,
+   "place": "湖州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "山从天目成群出，水傍太湖分港流。行遍江南清丽地，人生只合住湖州。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "桂林岁晚忆钟尚书",
+   "author": "乐雷发",
+   "dynasty": "宋",
+   "year": null,
+   "place": "桂林",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "尘满湘翁薜荔衣，江湖岁晚鬓成丝。桂州杨五今何处，雪片梅花枉费诗。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送殷孝章之咸阳教谕",
+   "author": "秦约",
+   "dynasty": "明",
+   "year": null,
+   "place": "咸阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "西上长安跋涉劳，三千里外朔风号。地连渭水秦川近，山接终南泰华高。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "越王楼送高梓州入朝",
+   "author": "薛逢",
+   "dynasty": "唐",
+   "year": null,
+   "place": "梓州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "乘递初登建外州，倾心喜事富人侯。让当游艺依仁日， ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赋得吴王送女潮歌，送李判官之河中府",
+   "author": "皎然",
+   "dynasty": "唐",
+   "year": null,
+   "place": "河中府",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "见说吴王送女时，行宫直到荆溪口。溪上千年送女潮， ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "乌鲁木齐杂诗之风土 其二",
+   "author": "纪昀",
+   "dynasty": "清",
+   "year": null,
+   "place": "乌鲁木齐",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "万家烟火暖云蒸，销尽天山太古冰。腊雪清晨题牍背，红丝砚水不曾凝。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "泉州北藏院见初荷华",
+   "author": "蔡襄",
+   "dynasty": "宋",
+   "year": null,
+   "place": "泉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "初华才过小荷身，晓露沾红点点匀。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送傅越石都官归越州待阙",
+   "author": "梅尧臣",
+   "dynasty": "宋",
+   "year": null,
+   "place": "越州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "越客舟从真定至，夜夜镜湖生梦寐。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送谢从义知杭州分题岳王坟",
+   "author": "陈汝言",
+   "dynasty": "明",
+   "year": null,
+   "place": "杭州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "荒坟秋树影萧萧，只有孤僧伴寂寥。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "和李端叔大夫从参寥子游许昌 其八",
+   "author": "李廌",
+   "dynasty": "宋",
+   "year": null,
+   "place": "许昌",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "梦为蝴蝶恣飞飞，飞入花丛处处迷。不是提壶强呼起，尚应栩栩展江西。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "登万寿阁望华山",
+   "author": "王熊伯",
+   "dynasty": "清",
+   "year": null,
+   "place": "华山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "巍峨西岳镇西京，杰阁朝凭爽气清。五里雾披三辅晓，半空云卷万峰晴。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "荆州公馈酒 其一",
+   "author": "宋登春",
+   "dynasty": "明",
+   "year": null,
+   "place": "荆州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "菱叶青青水荇齐，绕篱黄蝶菜苗肥。夕阳谁送山人醉，坐看儿童跨犊归。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送杭州使君苏内相先生某用先生旧诗方丈仙人出渺茫高情犹爱水云乡为韵作古诗十四首 其七",
+   "author": "李廌",
+   "dynasty": "宋",
+   "year": null,
+   "place": "杭州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "周公非汲汲，仲尼岂皇皇。吾道无若人，孰能相维纲。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "十一月朔与钱国辅江门观涨",
+   "author": "陆深",
+   "dynasty": "明",
+   "year": null,
+   "place": "江门",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "水槛漂垂钓，江门不掩风。望穷东海若，身拟烂银宫。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "喜z6公自武陵至",
+   "author": "齐己",
+   "dynasty": "唐",
+   "year": null,
+   "place": "武陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "已尽沧浪兴，还思相楚行。鬓全无旧黑，诗别有新清。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "寄婺州周知录",
+   "author": "林季仲",
+   "dynasty": "宋",
+   "year": null,
+   "place": "婺州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "不到东阳六七年，干戈身世两依然。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "清泉兄将赴营口高就葆国兄为其饯行予与士海先生作陪限押京字",
+   "author": "吴金水",
+   "dynasty": "当代",
+   "year": null,
+   "place": "营口",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "别后烟波接北冥，年年六月海潮生。扶摇九万知他日，潋滟千杯尽此情。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "甘州•舍弟仲由于役幽燕，道经上海，信宿而别",
+   "author": "陈匪石",
+   "dynasty": "清",
+   "year": null,
+   "place": "上海",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "正潇潇、暮雨作新秋，西风动江城。对当窗明烛，匡床碎语，浊醑深擎。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "次韵胡彦明同年羇旅京师寄李子飞三章一章道",
+   "author": "黄庭坚",
+   "dynasty": "宋",
+   "year": null,
+   "place": "京师",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "看除日月坐中铨，一岁应无官九迁。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "八月七日被命上会稽沿途所历拙于省记为韵语以记之舟中马上随得随书不复叙次 其九",
+   "author": "魏了翁",
+   "dynasty": "宋",
+   "year": null,
+   "place": "会稽",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "一位肴羞酒一卮，祠官熏灌祝陈词。降升六拜焚词罢，六日精神用一时。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "某顷知黄州墨卿为州司录今八年矣邂逅临川送别二首 其二",
+   "author": "韩驹",
+   "dynasty": "宋",
+   "year": null,
+   "place": "黄州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "盗贼犹如此，苍生困未苏。今年起安石，不用哭包胥。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "游长安诸寺联句。崇义坊招福院。赠诸上人联句",
+   "author": "段成式",
+   "dynasty": "唐",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "翻了西天偈，烧馀梵宇香。撚眉愁俗客，支颊背残阳。 ——段成式 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "明卿自楚驰信相问云秋后当访我金陵以一诗贺儿骐豋第以六诗苦旱答之",
+   "author": "王世贞",
+   "dynasty": "明",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "楚波如黛泻潺湲，美有双鱼尾更殷。中散已申秋后驾，巨卿从破别时颜。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "到南昌呈宋愿父伯仲黄子鲁诸丈",
+   "author": "戴复古",
+   "dynasty": "宋",
+   "year": null,
+   "place": "南昌",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "一秋无便寄平安，新雁声声报早寒。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "和张少卿丈再到洛阳",
+   "author": "邵雍",
+   "dynasty": "宋",
+   "year": null,
+   "place": "洛阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "当年曾任青春客，今日重来白雪翁。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "朝阳穿破衲赞",
+   "author": "释慧开",
+   "dynasty": "宋",
+   "year": null,
+   "place": "朝阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "冷时急用之物，趁暖著些针线。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "和韦开州盛山十二首 茶岭",
+   "author": "张籍",
+   "dynasty": "唐",
+   "year": null,
+   "place": "开州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "紫芽连白蕊，初向岭头生。自看家人摘，寻常触露行。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "登九江长江决口处新堤",
+   "author": "傅义",
+   "dynasty": "当代",
+   "year": null,
+   "place": "九江",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "谁使狂蛟舞爪牙，生灵巨万倏倾家。而今纵是金汤固，莫忘曾为豆腐渣。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "石屏歌为商丘先生作",
+   "author": "吴士玉",
+   "dynasty": "清",
+   "year": null,
+   "place": "商丘",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "群峰奔云涌座隅，下有烟艇浮江湖。是何淋漓足元气，得非米家海岳图。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "西藏杂诗之将赴西藏宿成都",
+   "author": "王引",
+   "dynasty": "当代",
+   "year": null,
+   "place": "成都",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "舆图新入藏，驿路锦官城。山想岷峨外，湖连星宿平。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "庚戌下第就沈阳陈监掣洪绪聘出山海关用杜少陵秋兴八首韵 其八",
+   "author": "安吉",
+   "dynasty": "清",
+   "year": null,
+   "place": "山海关",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "奉天城廓自逶迤，荡荡平平远险陂。圣寿八旬调玉烛，欢呼万岁半金枝。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "宣城劝农",
+   "author": "吴泳",
+   "dynasty": "宋",
+   "year": null,
+   "place": "宣城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "一分东作五分春，相汝耕夫更在勤。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "遇风出陆金陵道中次程及甫韵",
+   "author": "洪咨夔",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "留滞周南命使然，莫疑上水逆风船。乡山故故随人后，客月依依堕我前。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵三首",
+   "author": "梅尧臣",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "恃险不能久，六朝今已亡。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送苏召叟秀才入蜀效宛陵先生体",
+   "author": "陆游",
+   "dynasty": "宋",
+   "year": null,
+   "place": "宛陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "士勇赴知己，义重身固轻。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赠林仰之迁南京国子监丞",
+   "author": "林光",
+   "dynasty": "明",
+   "year": null,
+   "place": "南京",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "叉手东风月一更，我来君去最关情。天机转弼南都教，人事难逃月旦评。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "嘉州舟行至渝",
+   "author": "顾光旭",
+   "dynasty": "清",
+   "year": null,
+   "place": "嘉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "纤月上青衣，迢迢春水肥。如何万里道，不借一帆归。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "洪州矮张歌",
+   "author": "杨维桢",
+   "dynasty": "元",
+   "year": null,
+   "place": "洪州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "洪州矮张如矮瓠，大帛深衣没双屦。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "汴之水三章送淮南提刑李舍人",
+   "author": "梅尧臣",
+   "dynasty": "宋",
+   "year": null,
+   "place": "淮南",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "汴之水，入于泗，",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送汪进士以虚宰金华",
+   "author": "欧大任",
+   "dynasty": "明",
+   "year": null,
+   "place": "金华",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "汪子少年才莫匹，奉对丹墀期第一。试令俄从通籍年，理人初遇分符日。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "通州雨夜寄孙中叔",
+   "author": "郑獬",
+   "dynasty": "宋",
+   "year": null,
+   "place": "通州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "黑雨喷薄阴云驱，昏林号风秋声粗。海气熏煮怒不泄，彭彭十月推雷车。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "用李廷琼寓中都口号韵三首 其二",
+   "author": "郑真",
+   "dynasty": "明",
+   "year": null,
+   "place": "中都",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "锦绣河山绕帝京，南来为客最多情。芸编慢忆三千牍，桂籍空惭第一名。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "得董汉苍北京信诗以答之",
+   "author": "杜关",
+   "dynasty": "近代",
+   "year": null,
+   "place": "北京",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "十年书恨寄柴扉，怅望天涯泪欲挥。一样流离之子在，等閒肝胆故人非。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "台中",
+   "author": "释函可",
+   "dynasty": "明",
+   "year": null,
+   "place": "台中",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "无聊长寄一枝筇，悔不同君四百峰。旧榻尽容狞虎待，半铛常煮野云供。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "王至卿借骑入长安赋谢",
+   "author": "胡应麟",
+   "dynasty": "明",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "未遘中涓访，犹勤上驷来。壮心悬伏枥，逸足借登台。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "乙未正月初二大连客舍临孔子庙堂碑至解黻去佩书烬儒坑八字慨然有作",
+   "author": "程滨",
+   "dynasty": "当代",
+   "year": null,
+   "place": "大连",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "但有昏灯对一檠，当窗焰火动心兵。他乡临帖消长夜，末世裁诗了此生。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送杨司谏之南京",
+   "author": "徐溥",
+   "dynasty": "明",
+   "year": null,
+   "place": "南京",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "同云漫漫未成雪，故人握手都门别。马蹄蹴裂沙河冰，雁声叫落淮阴月。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "水龙吟 夜雨，晨霁，过宋家埂南桥，作此以寄贵阳熊建中，八叠前韵",
+   "author": "单人耘",
+   "dynasty": "近代",
+   "year": null,
+   "place": "贵阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "陂塘新绿初稠，泡桐花落经行处。粉云朱日，楼台倒影，天光融聚。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "登岳阳楼 其二",
+   "author": "卢青山",
+   "dynasty": "当代",
+   "year": null,
+   "place": "岳阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "轻鸥追帆影，长雾横空蒙。苍茫天穷处，天穷水未穷。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "李沔阳自大梁经裕州因赠三首 其一",
+   "author": "王廷陈",
+   "dynasty": "明",
+   "year": null,
+   "place": "大梁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "雪夜梁王宴，霜秋宋玉愁。回瞻嵩岳峙，去逐楚江流。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "除夕李伯襄陈集生崔芝林过余守岁拈银烛朝天紫陌长用四平声 其一",
+   "author": "何吾驺",
+   "dynasty": "明",
+   "year": null,
+   "place": "四平",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "河光寒影渐生新，更傍今宵酌故人。梦去还疑居木石，望来宁复辨金银。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送太平路同知王庭珍",
+   "author": "陶安",
+   "dynasty": "明",
+   "year": null,
+   "place": "太平路",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "隔江尘起动边声，采石波涛夜不惊。台鼎调元延世赏，倅车佐守厚民生。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "来青轩和玉溪韵",
+   "author": "陆深",
+   "dynasty": "明",
+   "year": null,
+   "place": "玉溪",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "磴转峰回年复年，古藤乔木暗流泉。西天正在西窗外，一片青青落照前。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送陈天卿兄弟归豫章",
+   "author": "卢龙云",
+   "dynasty": "明",
+   "year": null,
+   "place": "豫章",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "千里冲寒访旧劳，片帆南望趁江涛。雌雄斗下皆龙气，颉颃云间总凤毛。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "哭黄后峰大理次伍松月韵四首 其二",
+   "author": "王缜",
+   "dynasty": "明",
+   "year": null,
+   "place": "大理",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "希声高举似鸣岐，棘寺平反未几时。忽尔庄鹏成羽化，伤哉贾鵩促神思。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "阿克苏",
+   "author": "王曾翼",
+   "dynasty": "清",
+   "year": null,
+   "place": "阿克苏",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "锁钥两城连，佳哉望郁然。岩疆望乌什，间道走和田。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "扬州慢 萤苑怀古",
+   "author": "黄燮清",
+   "dynasty": "清",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "疏柳摇愁，夕阳催暝，可怜梦里芜城。自琼花谢后，早粉黛飘零。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "怀文衡山待诏二首 其二",
+   "author": "卢宁",
+   "dynasty": "明",
+   "year": null,
+   "place": "衡山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "自尔姑苏胤，机坊无锦章。人皆矜墨妙，吾独爱圭芳。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题金陵杂兴诗后八首 其二",
+   "author": "薛师董",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "刘郎之后更苏郎，不枉随人入建康。秦水钟山几相识，前年忽识好文章。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "淮阴叹",
+   "author": "李东阳",
+   "dynasty": "明",
+   "year": null,
+   "place": "淮阴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "营门昼开齐犬吠，蒯生相人先相背。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "薛卿教长行歌（时量移湖州别驾）",
+   "author": "皎然",
+   "dynasty": "唐",
+   "year": null,
+   "place": "湖州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "桂阳仙柳道家说，昔传苏君今是薛。聊将握槊偶时人， ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "宜春再访芳公言公幽斋写怀叙事，因赋长言",
+   "author": "郑谷",
+   "dynasty": "唐",
+   "year": null,
+   "place": "宜春",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "入门长恐先师在，香印纱灯似昔年，涧路萦回斋处远， ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "丁酉新正访疏影渝州并与喜英先生饮于楼船次无欲斋元玉",
+   "author": "邱登成",
+   "dynasty": "当代",
+   "year": null,
+   "place": "渝州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "筵开画船上，恰过月初三。杯酒催诗兴，江风助茗谈。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "植灵寿木",
+   "author": "柳宗元",
+   "dynasty": "唐",
+   "year": null,
+   "place": "灵寿",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "白华鉴寒水，怡我适野情。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "绍兴祀太社太稷十七首 太社位酌献用《嘉安》。春社太稷、土正、后稷通用。",
+   "author": "郊庙朝会歌辞",
+   "dynasty": "宋",
+   "year": null,
+   "place": "绍兴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "封土崇祀，有烈在民。千载不昧，福此人群。洗爵奠斝，有酒其芬。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "重赴京师留别山中亲友",
+   "author": "李英",
+   "dynasty": "明",
+   "year": null,
+   "place": "京师",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "结束事行役，扁舟欲问津。祇因游侠去，不为住山贫。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "盛别驾还自叙州",
+   "author": "邵宝",
+   "dynasty": "明",
+   "year": null,
+   "place": "叙州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "蜀道归与鬓未皤，叙州功比汉州多。金鱼初拜明廷赐，彤管还收野老歌。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "旅次朔方 / 渡桑干",
+   "author": "刘皂",
+   "dynasty": "唐",
+   "year": null,
+   "place": "朔方",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "客舍并州已十霜，归心日夜忆咸阳。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "别赵子（赵子名德，潮州人）",
+   "author": "韩愈",
+   "dynasty": "唐",
+   "year": null,
+   "place": "潮州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "我迁于揭阳，君先揭阳居。揭阳去京华，其里万有馀。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "阎太守复任西安",
+   "author": "顾清",
+   "dynasty": "明",
+   "year": null,
+   "place": "西安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "好去西安守，还乘五马车。封疆参井旧，民物汉唐馀。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "梅州喜晤梁辑五光禄 其三",
+   "author": "丘逢甲",
+   "dynasty": "清",
+   "year": null,
+   "place": "梅州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "一笑全输此局棋，神州苍莽欲何之？虬髯红拂无消息，身愧三原李药师。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "过武昌",
+   "author": "李敬",
+   "dynasty": "清",
+   "year": null,
+   "place": "武昌",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "四时常不极，一棹况无涯。击汰天疑路，停桡水是家。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "越州歌",
+   "author": "汪元量",
+   "dynasty": "宋",
+   "year": null,
+   "place": "越州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "师相平章误我朝，千秋万古恨难消。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "襄阳二首 其一",
+   "author": "陈造",
+   "dynasty": "宋",
+   "year": null,
+   "place": "襄阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "自怜薄宦走红尘，相见山灵厌俗氛。咫尺岘山无计到，祇应飞雨是移文。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "为刘君符赋乐山诗",
+   "author": "陆文圭",
+   "dynasty": "宋",
+   "year": null,
+   "place": "乐山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "山体本至静，仁体亦如之。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送严十五郎之长安",
+   "author": "戎昱",
+   "dynasty": "唐",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "送客身为客，思家怆别家。暂收双眼泪，遥想五陵花。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送李致美之任云中",
+   "author": "王寂",
+   "dynasty": "金",
+   "year": null,
+   "place": "云中",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "宸衷简在付陪京，摩拊疲氓藉老成。金阙共瞻卿月出，野人相庆福星明。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "和陕州参军李通微首夏书怀呈同寮张裳段群二先辈",
+   "author": "姚鹄",
+   "dynasty": "唐",
+   "year": null,
+   "place": "陕州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "公门何事更相牵，邵伯优贤任养闲。满院落花从覆地， ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "次韵玉溪生春雨以应两圈诗会",
+   "author": "陈忠平",
+   "dynasty": "当代",
+   "year": null,
+   "place": "玉溪",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "春丝密密织纤衣，念汝衣单梦久违。偶尔帘开清影动，原来燕啄紫泥归。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "又答林镇江",
+   "author": "邵宝",
+   "dynasty": "明",
+   "year": null,
+   "place": "镇江",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "麻姑山下石矶边，舣棹逢君是此年。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题嘉州嘉望亭",
+   "author": "韩琦",
+   "dynasty": "宋",
+   "year": null,
+   "place": "嘉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "欲知藩境得嘉名，试策筇枝上此亭。江色照城平似练，岚光堆槛活如屏。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "舟发长沙四首 其二",
+   "author": "薛瑄",
+   "dynasty": "明",
+   "year": null,
+   "place": "长沙",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "已觉长沙北，犹瞻岳麓西。天浮湘水阔，树入楚山低。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵道中",
+   "author": "郑獬",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "六国相排一局棋，岸头百草野烟微。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "留别芜湖旧友",
+   "author": "黄辂",
+   "dynasty": "清",
+   "year": null,
+   "place": "芜湖",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "于湖久住忽思家，胜侣分飞雁影斜。惜别一尊将进酒，含情两朵未开花。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "出嘉峪关感赋",
+   "author": "林则徐",
+   "dynasty": "清",
+   "year": null,
+   "place": "嘉峪关",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "严关百尺界天西，",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "南康元夕二首 其二",
+   "author": "李梦阳",
+   "dynasty": "明",
+   "year": null,
+   "place": "南康",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "嘈嘈市鼓动，松月静吾门。灯火思今夜，风光满故园。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "秀州夜泊",
+   "author": "胡奎",
+   "dynasty": "明",
+   "year": null,
+   "place": "秀州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "回舻泊晚渚，暂息嘉树阴。清飙散狂澜，纤月生远岑。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "以螃蟹寄高紫微践约侑以雪醅时犹在黄冈",
+   "author": "岳珂",
+   "dynasty": "宋",
+   "year": null,
+   "place": "黄冈",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "前朝无蟹惟有诗，亦复无酒供一郗。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "南康邂逅江西吴运判 其二",
+   "author": "刘过",
+   "dynasty": "宋",
+   "year": null,
+   "place": "南康",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "万里西征一叶舟，谁怜天地此生浮。初征秋浦雁飞处，又泊江南霜叶洲。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "熏蚊效宛陵先生体",
+   "author": "陆游",
+   "dynasty": "宋",
+   "year": null,
+   "place": "宛陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "泽国故多蚊，乘夜吁可怪。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "承旨乐山唐公八月十二日宴于其第以诗奉呈",
+   "author": "陈孚",
+   "dynasty": "元",
+   "year": null,
+   "place": "乐山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "圣代开皇极，恩波雨露沾。笃生嵩岳佐，载叶渭川占。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "十一月十四日有感寄江州太守李子威 其一",
+   "author": "成廷圭",
+   "dynasty": "元",
+   "year": null,
+   "place": "江州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "清朝如此盛公卿，何以摅忠答圣明。数月未收蕲水贼，一时谁散武昌兵。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "将至桂林戒弗作诗饮酒",
+   "author": "李曾伯",
+   "dynasty": "宋",
+   "year": null,
+   "place": "桂林",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "误领元戎太乙旗，提封四履镇南篱。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "东坡赤壁图",
+   "author": "曹之谦",
+   "dynasty": "元",
+   "year": null,
+   "place": "赤壁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "先生矫矫人中龙，京尘千丈不可容。五年一梦落江海，翩然野鹤开囚笼。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "长安道三首 其一",
+   "author": "沈炼",
+   "dynasty": "明",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "来往都城道，探知朝士心。若闻身世事，定肯却黄金。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "晓登沅州北山顶",
+   "author": "薛瑄",
+   "dynasty": "明",
+   "year": null,
+   "place": "沅州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "岚霭氤氲重，溪行咫尺迷。渐登层巘上，始觉众山低。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送草伯镇知湖州",
+   "author": "司马光",
+   "dynasty": "宋",
+   "year": null,
+   "place": "湖州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "江外饶佳郡，吴兴天下稀。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "得湖州崔十八使君书喜与杭越邻郡因成长句代贺兼寄微之",
+   "author": "白居易",
+   "dynasty": "唐",
+   "year": null,
+   "place": "湖州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "三郡何因此结缘，贞元科第忝同年。故情欢喜开书后， ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "吴中大水有负郭田在常州云已漂溃作一首示公仪",
+   "author": "刘敞",
+   "dynasty": "宋",
+   "year": null,
+   "place": "常州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "百谷驰东南，三江浇吴会。积阴漏云汉，涌水翻积块。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "岳阳晚兴（四首）",
+   "author": "叶子奇",
+   "dynasty": "明",
+   "year": null,
+   "place": "岳阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "长天秋水一色，落日青山半衔。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "自吕堰趋襄阳",
+   "author": "傅应台",
+   "dynasty": "清",
+   "year": null,
+   "place": "襄阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "望望章台道，遥遥岘首亭。云生三户白，日落万山青。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "游安乐山",
+   "author": "任伋",
+   "dynasty": "宋",
+   "year": null,
+   "place": "乐山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "安乐溪上峰，万木森翠羽。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "儿子岷自维扬还至金陵得朱县尹仲文手书且云荷接引良厚二绝寄谢时仲文将调官京师假馆维扬 其一",
+   "author": "梁寅",
+   "dynasty": "元",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "木犀香里设离筵，建业西风八月天。一骑仍留大江北，双凫何日五云边。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "天津",
+   "author": "区大相",
+   "dynasty": "明",
+   "year": null,
+   "place": "天津",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "御河三百里，南下作天津。堤似饮牛畔，船如驾鹊滨。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "晓起长安道中",
+   "author": "金孝槐",
+   "dynasty": "清",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "野店杂声唱晓寒，一钩残月堕林端。红楼梦里何曾识，付与行人马上看。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "衡阳庞居士庵",
+   "author": "释智愚",
+   "dynasty": "宋",
+   "year": null,
+   "place": "衡阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "居士当年错用心，浑家不睦到如今。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "挽王柳州",
+   "author": "程珌",
+   "dynasty": "宋",
+   "year": null,
+   "place": "柳州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "才华唐令君，名胜晋参军。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "过安陆州",
+   "author": "王缜",
+   "dynasty": "明",
+   "year": null,
+   "place": "安陆",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "片帆非汉川，北风迎秋景。烟澹石城高，记得古名郢。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赠通州守张聚徵",
+   "author": "孙继皋",
+   "dynasty": "明",
+   "year": null,
+   "place": "通州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "身都千骑领东方，海国行春满路光。人自楚材来郢上，名同汉吏起渔阳。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "襄国王飞教千里岁一慰存野人无以仰酬惟祝麟趾之庆而已敬成四绝情见乎辞 其四",
+   "author": "王世贞",
+   "dynasty": "明",
+   "year": null,
+   "place": "襄国",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "老病蒙庄五亩阴，年年孤负楚王金。虽然曳尾泥涂乐，未少衔珠一片心。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "夕次寿阳驿题吴郎中诗后",
+   "author": "韩愈",
+   "dynasty": "唐",
+   "year": null,
+   "place": "寿阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "风光欲动别长安，春半城边特地寒。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵怀古 其四",
+   "author": "金天羽",
+   "dynasty": "近代",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "鸡呜山顶塌浮屠，十庙功臣俎豆无。一自洪杨开劫运，再令湘楚建雄图。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "襄阳咏史 其三十 沧浪歌",
+   "author": "李俊民",
+   "dynasty": "金",
+   "year": null,
+   "place": "襄阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "江上扬扬一棹波，众中清浊笑怀沙。不知歌后沧浪曲，却入骚人屈宋衙。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "辅上人自京师还遂如海上省觐",
+   "author": "廖大圭",
+   "dynasty": "元",
+   "year": null,
+   "place": "京师",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "万里黄金台上客，白云回首故山深。庭闱岁月催华发，包笠秋风折寸心。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "恭奉皇太后祇谒盛京祖陵礼成回銮途次纪事用平声韵 其十七",
+   "author": "弘历",
+   "dynasty": "清",
+   "year": null,
+   "place": "盛京",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "缅想戎衣烽燧销，金瓯万祀九瀛朝。折冲赳赳嫖姚霍，指示堂堂主吏萧。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "《虔州八境图》八首",
+   "author": "苏轼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "虔州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "云烟缥缈郁孤台，积翠浮空雨半开。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送子发赴江州司理",
+   "author": "吕南公",
+   "dynasty": "宋",
+   "year": null,
+   "place": "江州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "湓江湛湛照闉阇，庐岳蟠蟠荫郭郛。此地一官虽郁屈，异人当日亦踟蹰。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "奉送尊师唐先生判金华",
+   "author": "韩雍",
+   "dynasty": "明",
+   "year": null,
+   "place": "金华",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "驿亭清酒汎黄花，旧馆诸生满路遮。亲炙久期联玉笋，分违遥送判金华。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "奉酬睢阳路太守见赠之作",
+   "author": "高适",
+   "dynasty": "唐",
+   "year": null,
+   "place": "睢阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "盛才膺命代，高价动良时。帝简登藩翰，人和发咏思。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "扬州道上思念沈九娘",
+   "author": "唐寅",
+   "dynasty": "明",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "相思两地望迢迢，清泪临门落布袍。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送吴兴太守卢给事赴兵部侍郎召四首以邦家之光为韵 其四",
+   "author": "刘一止",
+   "dynasty": "宋",
+   "year": null,
+   "place": "吴兴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "西雍拜颜色，振鹭俱分行。绣衣浙江滨，再上君子堂。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送刘半千平阳簿",
+   "author": "欧阳修",
+   "dynasty": "宋",
+   "year": null,
+   "place": "平阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "岭梅归驿路迢迢，越鸟巢倾木半乔。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵三绝句 其二 阅江楼",
+   "author": "傅义",
+   "dynasty": "当代",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "空记君臣庆此楼，却供众庶享千秋。成王败寇俱何在？唯见长江滚滚流。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "奉饯外舅之襄阳",
+   "author": "邓雅",
+   "dynasty": "明",
+   "year": null,
+   "place": "襄阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "外舅襄阳去，江南草绿时。夕阳沙上酒，旧雨卷中诗。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "雷南阳郡斋夜饮",
+   "author": "欧大任",
+   "dynasty": "明",
+   "year": null,
+   "place": "南阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "淯城趋府日，召堰听歌来。出牧千年后，称诗七子才。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "杪秋登太华山绝顶 其三",
+   "author": "李攀龙",
+   "dynasty": "明",
+   "year": null,
+   "place": "华山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "太华高临万里看，中原秋色更漫漫。振衣瀑布青云湿，倚剑明星白日寒。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "代简寄扬州杨孝子锜",
+   "author": "湛若水",
+   "dynasty": "明",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "维扬过客已知名，孝子旧为族党称。便合首科逑闵冉，闭门闹市坐懵腾。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "阿那曲 舟中待友",
+   "author": "李明岳",
+   "dynasty": "明",
+   "year": null,
+   "place": "那曲",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "几回闲夜停机杼，支枕蓬窗风许许。吹尽苹香不见人，绕塘寒月痈癗语。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "又成父弟往馀干谒赵叔遂至池阳庐陵谒二周先生长句送行",
+   "author": "赵蕃",
+   "dynasty": "宋",
+   "year": null,
+   "place": "庐陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "归我山中未一年，两回题子送行篇。况今客路飞红叶，不比春风啼杜鹃。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "绍兴亲享明堂二十六首",
+   "author": "佚名",
+   "dynasty": "隋",
+   "year": null,
+   "place": "绍兴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "于穆帝临，至矣元造。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赠黄化州归莆田",
+   "author": "陈献章",
+   "dynasty": "明",
+   "year": null,
+   "place": "莆田",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "有客来何处，多年守化州。白云秋自好，碧玉自相投。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "辛卯五月送丘宗卿太博出守秀州二首 其二",
+   "author": "杨万里",
+   "dynasty": "宋",
+   "year": null,
+   "place": "秀州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "老矣渠怜我，超然我爱渠。论诗春雨夜，解手藕花初。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "别眉山余都宪陛辞回南京二首 其二",
+   "author": "黄镐",
+   "dynasty": "明",
+   "year": null,
+   "place": "南京",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "晓日辞朝出禁垣，马前专敕奉明恩。经营王赋推良吏，斟酌民情达至尊。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题会稽溪口躬师上人房",
+   "author": "施昌言",
+   "dynasty": "宋",
+   "year": null,
+   "place": "会稽",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "溪口佳山水，高人住此中。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "二月二十四夜长安母家听雨 其二",
+   "author": "卢青山",
+   "dynasty": "当代",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "茫茫春宿夜，切切雨来时。顾壁陈众杂，倒乱旧橱帷。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "望永安县诸山",
+   "author": "屈大均",
+   "dynasty": "明",
+   "year": null,
+   "place": "永安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "紫帘将白叶，双嶂隐藤萝。欲雨阴霞起，先秋暑气过。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送殿干谯公暂归莆田",
+   "author": "曹勋",
+   "dynasty": "宋",
+   "year": null,
+   "place": "莆田",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "暂辍京尘扰扰间，一鞭行色冒春寒。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵篇用李空同汉京篇韵",
+   "author": "龚鼎孳",
+   "dynasty": "明",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "六代丛金粉，千门艳绮罗。笙歌横玉阙，楼阁傍银河。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "吉林成淡堪龙沙感事诗遗墨乃易箦前所作其子属题二首 其二",
+   "author": "夏孙桐",
+   "dynasty": "清",
+   "year": null,
+   "place": "吉林",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "兴山黑水旧岩畺，翻近他人卧榻旁。谁解绸缪思未雨，伊川一叹早神伤。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "抵黄州",
+   "author": "祖之望",
+   "dynasty": "清",
+   "year": null,
+   "place": "黄州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "百八江程一日驰，蒲帆叶叶渚风吹。三年再作黄州客，千里来参玉版师。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题李文则画四首 其二 苏公赤壁",
+   "author": "张以宁",
+   "dynasty": "明",
+   "year": null,
+   "place": "赤壁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "赤壁江寒叶渐稀，黄泥坂静露斜飞。洞箫声里当时月，应照十年化鹤归。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵杂兴二百首 其八十九",
+   "author": "苏泂",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "四十之年又过一，春光回施少年人。如丝杨柳看如絮，昼锦堂中又一春。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵怀古",
+   "author": "骆成骧",
+   "dynasty": "近代",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "芦荻萧萧万古秋，金陵佳丽帝王州。江从汉口横京口，人立山头望石头。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "广州三首 其三",
+   "author": "释函是",
+   "dynasty": "明",
+   "year": null,
+   "place": "广州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "万里悲笳朔气深，故园摇落倍沾襟。登楼漫拟刘琨啸，出郭谁为梁甫吟。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送乡友之扬州",
+   "author": "卢龙云",
+   "dynasty": "明",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "木叶催寒序，他乡动客愁。君方随旅雁，我独怅鸣驺。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "钟南平祠像",
+   "author": "吕南公",
+   "dynasty": "宋",
+   "year": null,
+   "place": "南平",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "天禄空虚土运崩，匹夫徒手起欃枪。还将有限骁雄力，换得无穷跋扈名。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "齐天乐 湘潭黄君修杞以其先人忠壮公双鱼图诗遗墨徵题，填此以应",
+   "author": "刘鹏年",
+   "dynasty": "近代",
+   "year": null,
+   "place": "湘潭",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "波痕绿上潇湘岸，丝丝柳风吹鬓。巨海鞭鲸，长江饮马，生恐壮怀消尽。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "秦州杂诗二十首 其五",
+   "author": "杜甫",
+   "dynasty": "唐",
+   "year": null,
+   "place": "秦州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "南使宜天马，由来万匹强。浮云连阵没，秋草遍山长。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "呈潘潭州十首",
+   "author": "赵蕃",
+   "dynasty": "宋",
+   "year": null,
+   "place": "潭州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "梅花初出炯如冰，未许余花似我能。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "大同春吟己丑作四首 其四",
+   "author": "湛若水",
+   "dynasty": "明",
+   "year": null,
+   "place": "大同",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "天道玄同是，群分自作家。春诗拈未出，春信已开花。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "泛黄河自宁夏达包头镇舟行杂咏 其十",
+   "author": "俞明震",
+   "dynasty": "清",
+   "year": null,
+   "place": "包头",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "家似离巢燕，身如出塞云。窥天终自幸，垂老厌多闻。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "寄题刁经臣润州园亭",
+   "author": "梅尧臣",
+   "dynasty": "宋",
+   "year": null,
+   "place": "润州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "新作城边圃，陂原上下斜。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "洛阳有愚叟",
+   "author": "白居易",
+   "dynasty": "唐",
+   "year": null,
+   "place": "洛阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "洛阳有愚叟，白黑无分别。浪迹虽似狂，谋身亦不拙。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "又湖州作（四首。书寄班恕齐。试温生笔，写",
+   "author": "杨维桢",
+   "dynasty": "元",
+   "year": null,
+   "place": "湖州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "三月三日雨新晴，相邀春伴冶西城。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "王仲房游金陵却归南原茶隐赠以四诗 其三",
+   "author": "欧大任",
+   "dynasty": "明",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "燕赵齐梁一蒯缑，边关裘马五陵游。渴羌不解羔儿酒，只注茶经作隐侯。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送高记室广州幕",
+   "author": "宋祁",
+   "dynasty": "宋",
+   "year": null,
+   "place": "广州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "楚国王孙后，梁台赋客贤。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "上巳寄南康太守廖昆湖",
+   "author": "释函是",
+   "dynasty": "明",
+   "year": null,
+   "place": "南康",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "泬寥春色近何如，花落寒梢影自疏。藉草远过江浦岸，烧畬还课北山锄。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "秣陵怀古",
+   "author": "陈维崧",
+   "dynasty": "清",
+   "year": null,
+   "place": "秣陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "红板桥头，锦衣仓北，金陵从古皇州。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "黄山二首 其二",
+   "author": "郭祥正",
+   "dynasty": "宋",
+   "year": null,
+   "place": "黄山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "秋晚陟浮丘，西临古渡头。钟声沉断岸，桥影散中流。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "寄送方山人归歙州 其一",
+   "author": "李攀龙",
+   "dynasty": "明",
+   "year": null,
+   "place": "歙州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "河水悠悠雁影长，长安回首泪成行。可怜三十年前客，明日扁舟是故乡。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "沁园春·幼椿先生写示卅七年前养病青岛劳山新诗一首，嘱谱入乐府",
+   "author": "王韶生",
+   "dynasty": "近代",
+   "year": null,
+   "place": "青岛",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "门外青松，枕畔涛声，客梦夕酣。看新阳杲杲，齐烟点点，朝来观海，日落还山。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "七月二十夜临湘不寐观星作",
+   "author": "卢青山",
+   "dynasty": "当代",
+   "year": null,
+   "place": "临湘",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "馀热怏怏气未平，夏虫聒唱已消沉。窗外默梧如我立，心中哗语与谁倾？",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赠戴龙台之任惠州二守",
+   "author": "庞嵩",
+   "dynasty": "明",
+   "year": null,
+   "place": "惠州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "水月江天万里清，浣江携月送君行。遐封惠渥新沾沐，对榻经纶旧讲明。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "大梁 其二",
+   "author": "范天烈",
+   "dynasty": "近代",
+   "year": null,
+   "place": "大梁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "十日平江九确山，轮蹄几瘁尚间关。强餐麦饭求粗饱，怕到泥涂涉更艰。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "望云中塞",
+   "author": "谢榛",
+   "dynasty": "明",
+   "year": null,
+   "place": "云中",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "几年欲向塞门游，北渡桑乾重旅愁。画角悲凉孤馆夜，黄榆摇落九边秋。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送沈广文之侯官",
+   "author": "胡应麟",
+   "dynasty": "明",
+   "year": null,
+   "place": "侯官",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "日暮河梁畔，归帆趁北风。一毡初就日，双剑旧如虹。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "会稽三贤祠诗 旌忠庙",
+   "author": "王十朋",
+   "dynasty": "宋",
+   "year": null,
+   "place": "会稽",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "国家往往艰难中，搢绅节义扫地空。靖康有一忠悯公，建炎独有唐侯忠。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "寄新衡阳徐使君左司山长",
+   "author": "赵汝腾",
+   "dynasty": "宋",
+   "year": null,
+   "place": "衡阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "醉墨淋漓天地间，谁知大德不逾闲。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "彭城怀古",
+   "author": "王佐（汝学）",
+   "dynasty": "明",
+   "year": null,
+   "place": "彭城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "满目山河霸业荒，西风烟草正茫茫。沐猴人去成终古，戏马台前自夕阳。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "蝶恋花 巴陵山行",
+   "author": "顾璘",
+   "dynasty": "明",
+   "year": null,
+   "place": "巴陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "秋色那知行近远。翠竹丹榆，递换撩人眼。导骑才随山麓转。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题湖堂长春风堂",
+   "author": "陈宓",
+   "dynasty": "宋",
+   "year": null,
+   "place": "长春",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "柯翰由来元气同，要须壮岁似儿童。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "去年十一月十二日致宏如秦州仆饯之余口复到",
+   "author": "张嵲",
+   "dynasty": "宋",
+   "year": null,
+   "place": "秦州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "忆昔游河梁，对床三夜语。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "王世赏大参以途间诗六首索和次韵如左 其三 衡阳",
+   "author": "张吉",
+   "dynasty": "明",
+   "year": null,
+   "place": "衡阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "十年前事偶心忆，棹拂衡湘醉始醒。不到先生唫望日，芙蓉秋后为谁青。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "潮州喜晤温慕柳同年别后却寄三首 其一",
+   "author": "丘逢甲",
+   "dynasty": "清",
+   "year": null,
+   "place": "潮州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "故人今洞主，雄镇古瀛州。白鹿经犹讲，红羊劫未收。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "白云安尉出戍至夔州",
+   "author": "冯时行",
+   "dynasty": "宋",
+   "year": null,
+   "place": "夔州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "戍鼓黄云外，征夫白帝东。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "石州慢 蜀中红叶李沪上玉兰已放，帝乡亦日煖，而扬州地气江梅犹在",
+   "author": "石任之",
+   "dynasty": "当代",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "浅梦非真，娥绿未颦，楼外谁折。薄寒比玉堪磨，一尾鱼衔香没。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "泉州贡院举梁八咏 其七",
+   "author": "真德秀",
+   "dynasty": "宋",
+   "year": null,
+   "place": "泉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "簪橐联辉三大老，节旄相映四贤侯。作成后进须先进，引领时流作胜流。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送鲁有开中大知洺州次子瞻韵",
+   "author": "苏辙",
+   "dynasty": "宋",
+   "year": null,
+   "place": "洺州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "仲连虽不仕，而非绮与园。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "绍兴以后祀五方帝六十首",
+   "author": "佚名",
+   "dynasty": "隋",
+   "year": null,
+   "place": "绍兴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "辰牡孔硕，奉牲以告。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵杂兴二百首",
+   "author": "苏泂",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "羊车洗马好谈玄，玉立风姿一少年。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "范参政自建康得资政宫祠六诗寄呈",
+   "author": "赵蕃",
+   "dynasty": "宋",
+   "year": null,
+   "place": "建康",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "细思不是乞身难，政为贫贤不放閒。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "武昌春色",
+   "author": "韩元吉",
+   "dynasty": "宋",
+   "year": null,
+   "place": "武昌",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "樊山宫殿已成陈，烟雨阴晴到处春。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "和李端叔大夫从参寥子游许昌西湖十绝",
+   "author": "李廌",
+   "dynasty": "宋",
+   "year": null,
+   "place": "许昌",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "几处秋千愁日暮，一声鶗鴃唤春归。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送北京学生曹慈明秀才之京师",
+   "author": "晁补之",
+   "dynasty": "宋",
+   "year": null,
+   "place": "京师",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "魏武子孙今寂莫，唐来只有画将军。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "路傍堠（以下四篇并元和十四年出为潮州作）",
+   "author": "韩愈",
+   "dynasty": "唐",
+   "year": null,
+   "place": "潮州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "堆堆路傍堠，一双复一只。迎我出秦关，送我入楚泽。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题李伯时仕女图 其一 妾心不忆交河冷，手冷难裁金剪刀",
+   "author": "钱宰",
+   "dynasty": "元",
+   "year": null,
+   "place": "交河",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "海棠半拆银烛辉，春愁且莫剪春衣。下阶立得花阴没，如此月明人未归。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "到南昌呈宋愿父伯仲黄子鲁诸丈 其一",
+   "author": "戴复古",
+   "dynasty": "宋",
+   "year": null,
+   "place": "南昌",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "一秋无便寄平安，新雁声声报早寒。昨夜检衣开故箧，去年家信把来看。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "西陵 其一",
+   "author": "傅作楫",
+   "dynasty": "清",
+   "year": null,
+   "place": "西陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "怅望平原思不胜，可怜南渡竟无凭。秋深摇落冬青冷，烟雨萧萧泣六陵。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "秀州门外泊舟",
+   "author": "范成大",
+   "dynasty": "宋",
+   "year": null,
+   "place": "秀州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "拍岸清波扑岸埃，黑头霜鬓几徘徊。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "游华山四绝 其三",
+   "author": "赵秉文",
+   "dynasty": "金",
+   "year": null,
+   "place": "华山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "仙人仙去有仙掌，袖中掷下青芙蓉。遗与杨羲书一纸，暂留笙鹤驻中峰。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "西晋永嘉砖铭",
+   "author": "佚名",
+   "dynasty": "魏晋",
+   "year": null,
+   "place": "永嘉",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "永嘉世，九州荒。余广州，平且康。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "池州和同官咏梅花 其四",
+   "author": "张道洽",
+   "dynasty": "宋",
+   "year": null,
+   "place": "池州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "疏疏竹外枝，短短水边篱。南雪若相避，东风殊不知。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵杂兴二百首",
+   "author": "苏泂",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "稍经运渎过潮沟，野草闲花触处愁。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送张文潜之淮南",
+   "author": "孔武仲",
+   "dynasty": "宋",
+   "year": null,
+   "place": "淮南",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "瀛馆登仙俊，金闺引籍优。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵怀古四首 其二",
+   "author": "王安石",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "天兵南下此桥江，敌国当时指顾降。山水雄豪空复在，君王神武自难双。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "天津纪乱十二首 其六",
+   "author": "黄遵宪",
+   "dynasty": "清",
+   "year": null,
+   "place": "天津",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "广募楼罗历，夸强曳落河。摩云飞白燕，出地叫苍鹅。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "过黄州",
+   "author": "陶安",
+   "dynasty": "明",
+   "year": null,
+   "place": "黄州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "云窍日光红散缕，山根雾气白浮烟。黄州地暖如春半，不道今朝腊月天。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "发端州初入西江",
+   "author": "宋之问",
+   "dynasty": "唐",
+   "year": null,
+   "place": "端州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "问我将何去，清晨溯越溪。翠微悬宿雨，丹壑饮晴霓。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "上海",
+   "author": "赵熙",
+   "dynasty": "清",
+   "year": null,
+   "place": "上海",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "五十年前东海滨，县门荒浦吊春申。一朝曼衍鱼龙戏，碧眼胡儿胜化人。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "均州南川春日三首 其三",
+   "author": "张舜民",
+   "dynasty": "宋",
+   "year": null,
+   "place": "均州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "宦名生事日悠悠，问道参禅已白头。自笑攀缘犹未断，每逢佳处即迟留。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "台城路 春草，和玉林、咏雩",
+   "author": "黄祝蕖",
+   "dynasty": "近代",
+   "year": null,
+   "place": "玉林",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "平芜一带寒烟抹。啼螀怕闻凄咽。燕子归来，芹泥依旧，何处六朝宫阙。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赠别李子翀之金陵七首 其四",
+   "author": "刘崧",
+   "dynasty": "明",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "龙蟠梵王宅，钟阜出南东。一水天光限，诸峰雾气通。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "九日香港太平山上",
+   "author": "潘受",
+   "dynasty": "近代",
+   "year": null,
+   "place": "香港",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "独客他山逢九日，了无人共菊花杯。云争子美胸前荡，秋自安仁鬓畔来。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "泊楚州锁外六首",
+   "author": "张耒",
+   "dynasty": "宋",
+   "year": null,
+   "place": "楚州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "莫愁家住大堤边，朱阁青楼映暮川。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "读从兄南安令崇祯太平曲有感",
+   "author": "王跂",
+   "dynasty": "明",
+   "year": null,
+   "place": "南安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "洗眼乾坤正，回头日月新。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "白帝城晚眺",
+   "author": "史谨",
+   "dynasty": "明",
+   "year": null,
+   "place": "白帝城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "城郭荒凉秋气深，江山如画一登临。中原自有刘文叔，应笑公孙错用心。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "绍兴享先农十一首",
+   "author": "佚名",
+   "dynasty": "隋",
+   "year": null,
+   "place": "绍兴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "制为量币，厚意是将。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "诗（金陵黄进士梦遇台城故妓，自云今为吴神乐部）",
+   "author": "故台城妓",
+   "dynasty": "唐",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "歌罢玉楼月，舞残金缕衣。匀钿收迸节，敛黛别重闱。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "晋阳怀古 其六 怀阳谏议",
+   "author": "何乔新",
+   "dynasty": "明",
+   "year": null,
+   "place": "晋阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "晴壑凝黛色，寒溪漾澄流。眷昔阳谏议，韬光此夷犹。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "六月廿日永昌病卧",
+   "author": "杨慎",
+   "dynasty": "明",
+   "year": null,
+   "place": "永昌",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "凉风却暑换秋清，滇国星回旧有名。巳把跳虫秉炎火，又驱白鸟静雷声。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "答太原从军杨员外送别",
+   "author": "马戴",
+   "dynasty": "唐",
+   "year": null,
+   "place": "太原",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "君将海月珮，赠之光我行。见知言不浅，怀报意非轻。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "眉州燕游杂咏十首 其六 起文堂",
+   "author": "晁公溯",
+   "dynasty": "宋",
+   "year": null,
+   "place": "眉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "天地有万籁，中存韶濩音。斯文未尝废，但见古犹今。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "泉州南郭二首",
+   "author": "刘克庄",
+   "dynasty": "宋",
+   "year": null,
+   "place": "泉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "闽人务本亦知书，若不耕樵必业儒。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "舟过当涂",
+   "author": "彭汝砺",
+   "dynasty": "宋",
+   "year": null,
+   "place": "当涂",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "悠悠章江柁，复自姑孰北。此身与此水，日夜俱无息。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "临江仙·夏初，喜得方君璧香港来书",
+   "author": "龙榆生",
+   "dynasty": "近代",
+   "year": null,
+   "place": "香港",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "留得馀生惟自愧，泪痕终古长新。几人相忆见情亲。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "闻夫子将回驻西安书寄",
+   "author": "张印",
+   "dynasty": "清",
+   "year": null,
+   "place": "西安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "戎马问关未了期，一春如梦耐人思。唐陵西去吹沙暗，秦岭东回出雾迟。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "零陵寺井栏赞",
+   "author": "郭通",
+   "dynasty": "唐",
+   "year": null,
+   "place": "零陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "此是南山石，将来造井栏。流传千万代，各结佛家缘。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "阆中蒲氏园亭十咏 其八 鱼池",
+   "author": "冯山",
+   "dynasty": "宋",
+   "year": null,
+   "place": "阆中",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "活水停无滓，嘉鱼养不惊。休言濠上意，秋鲙与春羹。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "刘觐国宪副自楚入祝万寿圣节奉恩纶南归称太夫人觞即返武昌赋别",
+   "author": "邓云霄",
+   "dynasty": "明",
+   "year": null,
+   "place": "武昌",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "嵩呼环佩染天香。新捧鸾章上北堂。家庆正看誇昼锦，王程又报促轻装。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送永昌萧赞府",
+   "author": "宋之问",
+   "dynasty": "唐",
+   "year": null,
+   "place": "永昌",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "柳变曲江头，送君函谷游。弄琴宽别意，酌醴醉春愁。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "虞美人（怀金华九日寄叶丞相）",
+   "author": "韩元吉",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金华",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "登临自古骚人事。惨忄栗天涯意。金华峰顶做重阳。月地千寻风里、万枝香。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "怀桂林",
+   "author": "屈大均",
+   "dynasty": "明",
+   "year": null,
+   "place": "桂林",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "太华儿孙在桂林，参天笋石总森森。东西柱向穿山出，左右江连峤水深。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "绍兴淳熙分命馆职定撰十七首",
+   "author": "佚名",
+   "dynasty": "隋",
+   "year": null,
+   "place": "绍兴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "[黄钟为角]合宫盛礼，金商令时。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题少师建安杨先生行乐图 其一",
+   "author": "杨士奇",
+   "dynasty": "明",
+   "year": null,
+   "place": "建安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "圣明图治任忠良，正倚纯诚柱庙堂。画史但知尘外意，青山为写午桥庄。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "岳阳记游 其三",
+   "author": "彭靖",
+   "dynasty": "近代",
+   "year": null,
+   "place": "岳阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "飘泊西南天地间，洞庭秋水照苍颜。最怜老病孤舟里，戎马关山泪不乾。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "酬娄秀才将之淮南见赠之什（娄秀才，图南也）",
+   "author": "柳宗元",
+   "dynasty": "唐",
+   "year": null,
+   "place": "淮南",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "远弃甘幽独，谁云值故人。好音怜铩羽，濡沫慰穷鳞。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "九日夷陵道中",
+   "author": "苏葵",
+   "dynasty": "明",
+   "year": null,
+   "place": "夷陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "旋教篱落种黄花，恰好花时已别家。送酒不闻来水际，寻诗偏恨倚天涯。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送张教授子彝之成都",
+   "author": "解缙",
+   "dynasty": "明",
+   "year": null,
+   "place": "成都",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "之官远向锦官城，不用金牛役五丁。庠序贤才古邹鲁，献王声誉汉东平。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "次韵道辅丈荆州吟四首",
+   "author": "吴则礼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "荆州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "田园岁晚欲榛芜，短褐苍颜与世疏。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送任寿朋赴襄阳令",
+   "author": "项安世",
+   "dynasty": "宋",
+   "year": null,
+   "place": "襄阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "潭心山顶碑何在，凤翥龙翔梦亦非。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "秣陵 其一",
+   "author": "仇远",
+   "dynasty": "宋",
+   "year": null,
+   "place": "秣陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "凿山疏水出长江，王气如何可厌禳。后五百年依旧在，空教晋帝笑秦皇。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "承示会稽大资政公思归篇辄次元韵",
+   "author": "沈辽",
+   "dynasty": "宋",
+   "year": null,
+   "place": "会稽",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "进退不辱古已稀，能如二疏盖有数。中间已辞五鼎食，今年欲洁一身去。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "修褉日入金陵",
+   "author": "邓云霄",
+   "dynasty": "明",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "垂柳临清水，风光动褉辰。湖山如待客，花木总宜春。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "淮阴侯",
+   "author": "梅尧臣",
+   "dynasty": "宋",
+   "year": null,
+   "place": "淮阴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "功既高天下，身何不自防。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题合肥驿",
+   "author": "王之道",
+   "dynasty": "宋",
+   "year": null,
+   "place": "合肥",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "重来岁月恍如飞，但怪芜城壁四围。千里漫推新政善，几人能遂故园归。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "得外子南安书作此解慰",
+   "author": "杨浣芬",
+   "dynasty": "清",
+   "year": null,
+   "place": "南安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "南天睽隔盼归鸿，沈滞音书匝月中。一纸平安深慰藉，千丝情绪暂消融。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "九日自台南至打狗作 其一",
+   "author": "林朝崧",
+   "dynasty": "清",
+   "year": null,
+   "place": "台南",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "台南南去蔗园青，此路平生尚未经。聊把新诗记鸿爪，不关水秀与山明。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "蝶恋花·丁卯上元。用东坡密州上元原调并韵。东坡此词不胜今昔之感，予之所感，重足哀者",
+   "author": "魏元戴",
+   "dynasty": "清",
+   "year": null,
+   "place": "密州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "宝炬华灯城不夜。手板天街，不用严安画。光满银蟾香散麝。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送孙处士默还黄山",
+   "author": "朱彝尊",
+   "dynasty": "清",
+   "year": null,
+   "place": "黄山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "芜城客散乱乌啼，别业黄山路不迷。后夜相思秋色远，月明三十二峰西。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "从端州采砚归有作 其一",
+   "author": "屈大均",
+   "dynasty": "明",
+   "year": null,
+   "place": "端州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "风帆朝别七星冈，路自羚羊向五羊。二水合为三水大，西江流比北江长。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题译学张提举乃尊开封府尹张彦亨所藏郭熙盘",
+   "author": "方回",
+   "dynasty": "宋",
+   "year": null,
+   "place": "开封府",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "车轣辘，牛觳觫。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "读故许昌薛尚书诗集",
+   "author": "郑谷",
+   "dynasty": "唐",
+   "year": null,
+   "place": "许昌",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "篇篇高且真，真为国风陈。澹薄虽师古，纵横得意新。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵社集诗",
+   "author": "曹学佺",
+   "dynasty": "明",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "法曹清杀大堤傍，路入荷花不觉长。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "汎昆明池至近华浦大观楼",
+   "author": "郑珍",
+   "dynasty": "清",
+   "year": null,
+   "place": "昆明",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "云南正月半，杨柳青满湖。浮舟出郡郭，逌然如画图。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "赠西平侯沐英",
+   "author": "解缙",
+   "dynasty": "明",
+   "year": null,
+   "place": "西平",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "彩凤有遗雏，喤喤泣载途。神龙亲哺育，跃马赞皇图。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送何济川为庞公使庆阳席上探得冬字",
+   "author": "司马光",
+   "dynasty": "宋",
+   "year": null,
+   "place": "庆阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "幕府遥三舍，传车乘一封。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "好事近 赋朱庵台桂，桂为明季一老尼手植，枝柯四周蟉结，累八九层，如浮屠状，庵在秀州南堰",
+   "author": "朱祖谋",
+   "dynasty": "清",
+   "year": null,
+   "place": "秀州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "遗世广寒仙，香界别开蟾户。一例恒沙劫换，比月盘松古。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "一箩金 题扬州女子静怜月底修箫谱障子",
+   "author": "郑文焯",
+   "dynasty": "清",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "镜里愁妆熏麝苦。细玉参差，却替花魂语。人瘦于花花尚妒。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "牧大同原杨林坑即事",
+   "author": "吴与弼",
+   "dynasty": "明",
+   "year": null,
+   "place": "大同",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "既辍黄岚游，却入同原嬉。三阳时向交，暖律回春晖。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "酒泉子",
+   "author": "温庭筠",
+   "dynasty": "唐",
+   "year": null,
+   "place": "酒泉",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "花映柳条，闲向绿萍池上。凭栏干，窥细浪，雨萧萧¤ ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵杂兴二百首 其七十四",
+   "author": "苏泂",
+   "dynasty": "宋",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "缚屋牵牛旋旋归，淮边绿野尽耕犁。弓刀武备何曾识，只是当初田舍儿。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送吴辩叔知巩县",
+   "author": "梅尧臣",
+   "dynasty": "宋",
+   "year": null,
+   "place": "巩县",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "言为西邑宰，本是洛阳人。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "庐陵乐府十首 其二",
+   "author": "郭祥正",
+   "dynasty": "宋",
+   "year": null,
+   "place": "庐陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "鸿雁殊未来，思君一弹琴。泠泠别鹤语，折尽幽兰心。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "鹧鸪天 晋城道中二阕 其一",
+   "author": "傅义",
+   "dynasty": "当代",
+   "year": null,
+   "place": "晋城",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "不畏风尘白发侵，飞车横野复扪参。纵穿地脉几无间，才见天光忽又阴。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "均州乐二首",
+   "author": "器封",
+   "dynasty": "明",
+   "year": null,
+   "place": "均州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "临江贾人黄篾船，涴涴青油篙刺天。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "自高梁桥泛舟过万寿寺至昆明湖之作",
+   "author": "弘历",
+   "dynasty": "清",
+   "year": null,
+   "place": "昆明",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "夹岸轻笼绿柳阴，进舟川路霁烟沈。有时送响新蝉急，无碍沿洄涨水深。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "清明陪祀西陵二首 其二",
+   "author": "程敏政",
+   "dynasty": "明",
+   "year": null,
+   "place": "西陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "已将微雨湿尘缨，更息寒风待礼成。万口共誇天气好，四山惟见月华明。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "临江仙 其十二 同纫兰四妹作，即呈雪兰大姊、蘅芳、蓉岑两妹，并怀顾羽素表妹，无锡王畹兰五妹",
+   "author": "杨芸",
+   "dynasty": "清",
+   "year": null,
+   "place": "无锡",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "记得酿寒过二月，更阑石叶香焦。闲将韵字带愁挑。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "使粤道出益阳雨后口占 其三",
+   "author": "黎民衷",
+   "dynasty": "明",
+   "year": null,
+   "place": "益阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "久客萧然万虑轻，殊方遥指使星明。山头杜宇声何急，翻动江南行乐情。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "宿迁道中 其二",
+   "author": "张穆",
+   "dynasty": "明",
+   "year": null,
+   "place": "宿迁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "小雨霏微野更青，湖田界出亩从横。馌耕健妇仍蓑笠，喜直朝晴又晚晴。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送曾继先赴山阴路钤",
+   "author": "陈傅良",
+   "dynasty": "宋",
+   "year": null,
+   "place": "山阴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "胡髯白尽犹强饭，髀肉添多未跨鞍。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送襄阳成统制移建康",
+   "author": "项安世",
+   "dynasty": "宋",
+   "year": null,
+   "place": "襄阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "日日梦长干，真成下碧湍。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "送顾台州",
+   "author": "邵宝",
+   "dynasty": "明",
+   "year": null,
+   "place": "台州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "君从西南来，复向东南去。会稽望九疑，愁云蔽江渚。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "中秋十四日夜对月上南平主人",
+   "author": "齐己",
+   "dynasty": "唐",
+   "year": null,
+   "place": "南平",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "今宵前夕皆堪玩，何必圆时始竭才。空说轮中有天子， ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "宿淮阴南楼酬常伯能",
+   "author": "皇甫冉",
+   "dynasty": "唐",
+   "year": null,
+   "place": "淮阴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "淮阴日落上南楼，乔木荒城古渡头。浦外野风初入户， ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "台城路 庚寅上巳丰城雅集，时玉树方闻震警",
+   "author": "王蛰堪",
+   "dynasty": "当代",
+   "year": null,
+   "place": "玉树",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "一天花雨催春暮，魂销剑池诗酒。座上陈蕃，樽前孺子，神接兰亭时候。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "江陵送僧还蜀",
+   "author": "宋登春",
+   "dynasty": "明",
+   "year": null,
+   "place": "江陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "烟树寒云楚水西，残瓢破衲独行迟。心无一事即相见，千里何须叹别离。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "过建宁县",
+   "author": "卢琦",
+   "dynasty": "元",
+   "year": null,
+   "place": "建宁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "蓝舆度林杪，还向此中过。县古人家少，山深秋意多。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "扬州三首",
+   "author": "杜牧",
+   "dynasty": "唐",
+   "year": null,
+   "place": "扬州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "炀帝雷塘土，迷藏有旧楼。谁家唱水调，明月满扬州。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "莫君楚生以吾家绣谷老人药园诗稿见示用族祖瓯亭翁于京师重获瓶花斋旧藏丁卯集得长律三首韵酬之 其三",
+   "author": "吴昌绶",
+   "dynasty": "清",
+   "year": null,
+   "place": "京师",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "掇拾丛残慰寂寥，短檠无寐倚寒宵。亡书积岁犹心恋，煮字长年笑腹枵。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "《足荣杯》评审事毕偕诸公赴雷州颁奖车中有作",
+   "author": "熊东遨",
+   "dynasty": "当代",
+   "year": null,
+   "place": "雷州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "少借鸥盟意，同车向海行。诗多经眼录，水梦出山清。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "湖州道中四首 其二 横山堂",
+   "author": "孙觌",
+   "dynasty": "宋",
+   "year": null,
+   "place": "湖州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "苍云千亩荫平宽，露叶风枝绕舍寒。莫遣先生赋归去，且令小吏报平安。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "嘉兴九日寄丹阳亲故",
+   "author": "权德舆",
+   "dynasty": "唐",
+   "year": null,
+   "place": "嘉兴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "穷年路岐客，西望思茫茫。积水曾南渡，浮云失旧乡。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "黄州周二选部居忧作此寄之君故以星变言事忤贵人见谪 其二",
+   "author": "王世贞",
+   "dynasty": "明",
+   "year": null,
+   "place": "黄州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "占星疏草胜君房，匡鼎揶揄石显忙。今日中天蒙气尽，可能无意向明光。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "瓜州阻风忆贾丈汉庭 其二",
+   "author": "缪公恩",
+   "dynasty": "清",
+   "year": null,
+   "place": "瓜州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "二十年前访荜门，春风携我锦春园。只今宿草无人问，何处冬青锁断魂。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "惠州西湖九咏苏堤 其一",
+   "author": "陈永正",
+   "dynasty": "当代",
+   "year": null,
+   "place": "惠州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "苏堤柳色界天青，丰乐桥边眼自明。最爱碧桃三月浪，轻烟如梦惠州城。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "梧州归至龙门驿寄诸同志",
+   "author": "蓝智",
+   "dynasty": "元",
+   "year": null,
+   "place": "梧州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "江转龙门一擢轻，归心不为杜鹃声。斜风细雨催离别，剩水残山管送迎。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "南墅十二诗 其九 山阴溪曲",
+   "author": "廖大圭",
+   "dynasty": "元",
+   "year": null,
+   "place": "山阴",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "清溪流绕碧㠝岏，便作山阴一样看。今日戴公何处在，满船风雪不知寒。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "金陵其二",
+   "author": "李白",
+   "dynasty": "唐",
+   "year": null,
+   "place": "金陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "地拥金陵势。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "谷雨江右诗社周年萍乡小石源雅集 其四 游孽龙洞有感其更名为义龙洞用进退格",
+   "author": "陈忠平",
+   "dynasty": "当代",
+   "year": null,
+   "place": "萍乡",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "一洞幽深鱼贯行，眼前顽石幻奇形。或为虾鳖依崖立，曾佐龙蛇倒海惊。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "己亥腊月朔自匡庐之九江",
+   "author": "祁顺",
+   "dynasty": "明",
+   "year": null,
+   "place": "九江",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "彭蠡通南北，开篷见万艘。雪消山翠重，水落石痕高。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "林均州招饮沧浪亭席上口占同席王杨两孝廉余门人东官黄于广",
+   "author": "叶春及",
+   "dynasty": "明",
+   "year": null,
+   "place": "均州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "路迷江汉百愁生，亭入沧浪一棹轻。鼓枻偶闻渔父唱，濯缨宁比使君清。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "次韵弟观过黄山",
+   "author": "陈",
+   "dynasty": "宋",
+   "year": null,
+   "place": "黄山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "晓雨才收数点轻，江云未放十分晴。舟行曲港难为纤，峰有佳山莫问程。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "留别江陵王少府",
+   "author": "张籍",
+   "dynasty": "唐",
+   "year": null,
+   "place": "江陵",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "迢迢山上路，病客独行迟。况此分手处，当君失意时。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "过济宁怀李白",
+   "author": "谢廷柱",
+   "dynasty": "明",
+   "year": null,
+   "place": "济宁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "清风楼上客，独忆谪仙人。海岳元无恙，文章自有神。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "蝶恋花·碧落秋风吹玉树",
+   "author": "晏几道",
+   "dynasty": "宋",
+   "year": null,
+   "place": "玉树",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "碧落秋风吹玉树，",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "崧高诗为九江赵使君寿",
+   "author": "杨冠卿",
+   "dynasty": "宋",
+   "year": null,
+   "place": "九江",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "柔惠且直，小心翼翼。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "鹧鸪天（番禺齐安郡王席上赠故人）",
+   "author": "向子𬤇",
+   "dynasty": "宋",
+   "year": null,
+   "place": "番禺",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "台埭初逢两妙年。瑶林玉树倚风前。疏梅影里春同醉，红芰香中月一船。 ",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "长安杂诗十首 其七",
+   "author": "王祎",
+   "dynasty": "元",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "群经载圣道，昭揭如日星。秦火一何烈，烧燔灭其形。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "乙巳邵武建宁夜坐书呈诸公",
+   "author": "陈普",
+   "dynasty": "宋",
+   "year": null,
+   "place": "建宁",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "敬身天不宽曾子，白眼人当杀嗣宗。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "临江门夜泊",
+   "author": "邱云霄",
+   "dynasty": "明",
+   "year": null,
+   "place": "江门",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "城抱江流急，沙回浪势安。烟云归树暝，风雪酿梅寒。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题豫章宋德父游湘诗卷",
+   "author": "乐雷发",
+   "dynasty": "宋",
+   "year": null,
+   "place": "豫章",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "醉呼仙叟共浮湘，稛载风烟满锦囊，",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "浣溪沙十首 其七 成都和友人",
+   "author": "唐圭璋",
+   "dynasty": "近代",
+   "year": null,
+   "place": "成都",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "消尽芸香写尽词。日长人懒似游丝。一襟幽怨只天知。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题清远峡飞来寺",
+   "author": "汪广洋",
+   "dynasty": "明",
+   "year": null,
+   "place": "清远",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "峡里金银佛寺开，老僧传是昔飞来。菩提子落云间石，薝卜香飘月下台。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "春夜过银锭桥在禁城外北海子",
+   "author": "胡直",
+   "dynasty": "明",
+   "year": null,
+   "place": "北海",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "都城佳丽地，春夜喜重经。巨浸通银汉，长桥挂碧汀。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "寄华山司空图二首 其二",
+   "author": "虚中",
+   "dynasty": "唐",
+   "year": null,
+   "place": "华山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "逍遥短褐成，一剑动精灵。白昼梦仙岛，清晨礼道经。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "洛阳桥",
+   "author": "林朝崧",
+   "dynasty": "清",
+   "year": null,
+   "place": "洛阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "横天渴虹长万尺，下饮沧江化为石。鞭之叱之成此桥，桐城太守莆中客。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "黄州快哉亭记",
+   "author": "苏辙",
+   "dynasty": "宋",
+   "year": null,
+   "place": "黄州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "　　江出西陵，始得平地，其流奔放肆大。南合沅、湘 ，北合汉沔，其势益张。至于赤壁",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "隆中遇雨",
+   "author": "林光",
+   "dynasty": "明",
+   "year": null,
+   "place": "隆中",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "隆中留胜迹，冒雨我能来。树洗层层翠，溪喧滚滚雷。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "与群公分地赋诗得京口",
+   "author": "郑经",
+   "dynasty": "明",
+   "year": null,
+   "place": "京口",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "京口瓜州指顾间，春风几度到钟山。迷离绿遍江南地，千里怀人去不还。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "重过泰山 其一",
+   "author": "葛昕",
+   "dynasty": "明",
+   "year": null,
+   "place": "泰山",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "几年今复过名山，石磴苔深鸟道宽。万壑行云千里树，尘寰俯瞰倚危栏。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "阆州",
+   "author": "汪元量",
+   "dynasty": "宋",
+   "year": null,
+   "place": "阆州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "阆州城南海棠溪，客子不可无新诗。正嫌风搅浪花碎，更被雨冲云叶垂。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "凉州词二首 其一",
+   "author": "邓云霄",
+   "dynasty": "明",
+   "year": null,
+   "place": "凉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "城高楼角近旄头，边月胡风早送秋。不信凉州多猛将，还听稚子说封侯。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "桂州 其四",
+   "author": "陶弼",
+   "dynasty": "宋",
+   "year": null,
+   "place": "桂州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "旧策扫开浪泊雾，新诗装就桂林春。相离水色秋前老，独秀岚光霁后匀。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "宝应朱公曾乞蒲团于僧润归榇江州润乃买舟赴葬挂树而去",
+   "author": "盛时泰",
+   "dynasty": "明",
+   "year": null,
+   "place": "江州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "生前曾与结幽期，身后冥交独有师。为挂蒲团思往日，因弹锡杖忆当时。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "京口阻雨",
+   "author": "林寿图",
+   "dynasty": "清",
+   "year": null,
+   "place": "京口",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "苍然寒色暮烟横，跕跕飞鸢与水平。三日塔铃呼断渡，一江帆叶贴依城。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "八月二十二日嘉州大阅",
+   "author": "陆游",
+   "dynasty": "宋",
+   "year": null,
+   "place": "嘉州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "陌上弓刀拥寓公，水边旌旆卷秋风。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "酬纪伯紫即送其之晋阳",
+   "author": "杨思圣",
+   "dynasty": "明",
+   "year": null,
+   "place": "晋阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "大江势浩浩，南北错舆舱。往往异人出，结交在一言。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "涿郡览古 其五",
+   "author": "弘历",
+   "dynasty": "清",
+   "year": null,
+   "place": "涿郡",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "琼楼边洞乘云去，璧水琴高跨鲤来。此事今胡艰目睹，列仙传记果真哉。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "自安仁至豫章途中杂兴十九首 其三",
+   "author": "赵蕃",
+   "dynasty": "宋",
+   "year": null,
+   "place": "豫章",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "极目荒陂十里馀，坏塍依约旧犁锄。问言业薄无牛力，更说州家催积租。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "题信州半月岩",
+   "author": "程公许",
+   "dynasty": "宋",
+   "year": null,
+   "place": "信州",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "岩际半轮月，神工幻怪奇。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "十月九日与客饮忽记去年此时自锦屏归山南道",
+   "author": "陆游",
+   "dynasty": "宋",
+   "year": null,
+   "place": "山南",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "去年纵猎韩坛侧，玉鞭自探南山雪。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "南阳春日十首 其四",
+   "author": "陈舜俞",
+   "dynasty": "宋",
+   "year": null,
+   "place": "南阳",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "花前惆怅转难平，屈指光阴已半生。犹把此身尝患难，不知何日得功名。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "过天津访万中丞伯修四首 其四",
+   "author": "胡应麟",
+   "dynasty": "明",
+   "year": null,
+   "place": "天津",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "玉帐梅花照叵罗，南楼吹笛夜如何。中丞节钺行三辅，大将楼船出九河。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "满江红·题淩云《长沙妓》传奇",
+   "author": "黄之隽",
+   "dynasty": "清",
+   "year": null,
+   "place": "长沙",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "似我缘悭，浑不信、当年淮海。人老去、尚招烟月，粉恩香爱。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "发长安堰",
+   "author": "叶绍翁",
+   "dynasty": "宋",
+   "year": null,
+   "place": "长安",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "夏老虫声切，晨兴草气香。",
+   "reason": "有地名、无核定系年"
+  },
+  {
+   "title": "济源上枉舒员外两篇因酬六韵",
+   "author": "白居易",
+   "dynasty": "唐",
+   "year": null,
+   "place": "济源",
+   "placeKind": "mentioned",
+   "conf": null,
+   "firstLine": "歇手不判案，举头仍见山。",
+   "reason": "有地名、无核定系年"
+  }
+ ]
+}
