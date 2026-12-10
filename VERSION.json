@@ -1,6 +1,6 @@
 {
   "name": "jiangshan-map",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "upstream": "DeanChensj/jiangshan-map",
   "note": "本仓库在上游基础上接入诗词模块。version 为本仓库版本，与上游版本不通用；改动前请先看 CHANGELOG.md。",
   "poetry": {

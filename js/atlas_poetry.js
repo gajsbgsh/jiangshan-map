@@ -578,8 +578,12 @@
         const shown = books.slice(0, 3).join('》《');
         return '《' + shown + '》' + (books.length > 3 ? ' 等' : '');
       }
+      /* 没有书名号时，取第一个分句做摘要。整段照抄会与下方「全文」重复，
+       * 截断在「，」之后也更像一句提要而不是被切断的半句。 */
       const flat = basis.replace(/[。；]$/, '');
-      return flat.slice(0, 30) + (flat.length > 30 ? '…' : '');
+      const clause = flat.split(/[。；]/)[0] || flat;
+      const cut = clause.length > 24 ? clause.slice(0, 24) + '…' : clause;
+      return cut;
     }
 
     _bindPoemGeo(row) {
