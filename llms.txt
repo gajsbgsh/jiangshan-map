@@ -116,7 +116,7 @@ For browser agents, Playwright scripts, WebMCP browsers, or desktop MCP clients 
   其中 `place = [古地名, lng, lat, 今地名, "composed"|"mentioned"]`，
   `meta = { conf: "exact"|"circa"|"disputed", basis, note, route? }`。
   `year` 与 `composed` 地名以 `data/poetry/chronology.json`（人工核订表）为准；
-  `mentioned` 仅表示诗题里出现了该地名，**不是写作地**。55 首有核订系年（exact 43 / circa 7 / disputed 5），其余标「创作时地待考」。
+  `mentioned` 仅表示诗题里出现了该地名，**不是写作地**。72 首有核订系年（exact 55 / circa 10 / disputed 7），其余标「创作时地待考」。
 - 诗人聚合：输入诗人名（如 `李白`）会出现 `kind: "poem_author"` 条目，`window.atlasApp.openPoetWorks(authorName)` 列出其全部作品。
 - 边界：诗库只提供文本与作者。**没有写作年份，也没有写作地点**，因此本站不提供「某年某地写了哪首诗」的查询；
   诗人与人物行迹的关联仅在其姓名或别名与 `PERSON_PROFILES` 精确匹配时建立。

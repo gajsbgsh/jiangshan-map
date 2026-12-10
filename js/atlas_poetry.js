@@ -523,11 +523,16 @@
         const name = place[0];
         const modern = place[3] || '';
         const suffix = modern && modern !== name ? ' · ' + modern : '';
+        /* 带上坐标：同名异地不能只按名字定位。唐「江州」在九江，而站点地名表里的
+         * 「江州」是重庆江北；「南京」在北宋是商丘。有坐标时 locate() 优先用坐标。 */
+        const lng = Number.isFinite(place[1]) ? place[1] : '';
+        const lat = Number.isFinite(place[2]) ? place[2] : '';
         parts.push(
           `<button type="button" class="poem-geo" data-geo-name="${esc(name)}" data-geo-year="${
             year || ''
-          }" title="${esc(this.locale === 'en' ? 'Open in the atlas' : this._zh('在舆图中打开'))}">` +
-            `${esc(name + suffix)}</button>`
+          }" data-geo-lng="${lng}" data-geo-lat="${lat}" title="${esc(
+            this.locale === 'en' ? 'Open in the atlas' : this._zh('在舆图中打开')
+          )}">` + `${esc(name + suffix)}</button>`
         );
       }
 
@@ -592,16 +597,18 @@
       btn.addEventListener('click', (e) => {
         e.preventDefault();
         const y = btn.dataset.geoYear ? Number(btn.dataset.geoYear) : this.year;
-        this._locatePoemPlace(btn.dataset.geoName, y);
+        const lng = btn.dataset.geoLng === '' ? undefined : Number(btn.dataset.geoLng);
+        const lat = btn.dataset.geoLat === '' ? undefined : Number(btn.dataset.geoLat);
+        this._locatePoemPlace(btn.dataset.geoName, y, lng, lat);
       });
     }
 
     /* 数据里已校验过的地名，直接用坐标接口定位，不再走一次 resolvePlace */
-    _locatePoemPlace(name, year) {
+    _locatePoemPlace(name, year, lng, lat) {
       const run = () => {
         const api = window.atlasAPI;
         if (!api || typeof api.locate !== 'function') return;
-        api.locate({ year, place: name });
+        api.locate({ year, place: name, lng, lat });
       };
       if (window.atlasAPI && window.atlasAPI.locate) {
         run();

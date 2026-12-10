@@ -3,15 +3,15 @@
  "built": "2026-12-10",
  "note": "年代→地点→诗人→诗词。只收同时具备核定年份与核定地点的诗；缺任一项的进 pending，不按朝代或生卒年硬凑。conf 与 basis 逐条保留，便于回溯。",
  "stats": {
-  "chained": 55,
-  "pending": 589,
-  "pendingNoPlace": 9356,
-  "eras": 2,
-  "places": 34,
+  "chained": 71,
+  "pending": 583,
+  "pendingNoPlace": 9346,
+  "eras": 5,
+  "places": 46,
   "conf": {
-   "exact": 43,
-   "circa": 7,
-   "disputed": 5
+   "exact": 54,
+   "circa": 10,
+   "disputed": 7
   }
  },
  "eras": [
@@ -258,6 +258,50 @@
          "basis": "乾元二年（759）遇赦东归，与从弟李之遥相遇于江夏，别后赠此。《全唐诗》题下自注「时因饮酒过度贬武陵，后诗故赠」。",
          "routeStop": null,
          "line": "少年不得意，落拓无安居。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "洛阳",
+     "modern": "河南洛阳",
+     "coord": [
+      112.451,
+      34.621
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "春夜洛城闻笛 / 春夜洛阳城闻笛",
+         "year": 744,
+         "conf": "circa",
+         "basis": "约天宝三载（744）客居洛阳时作。另有系于开元二十三年（735）者，两说并存，故标 circa；地点洛阳无异议。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 744,
+          "stopPlace": "洛阳"
+         },
+         "line": "谁家玉笛暗飞声，散入春风满洛城。 ",
+         "placeKind": "composed"
+        }
+       ]
+      },
+      {
+       "name": "白居易",
+       "personKey": "baijuyi",
+       "poems": [
+        {
+         "title": "忆江南三首",
+         "year": 837,
+         "conf": "exact",
+         "basis": "约开成二年（837）初夏作于洛阳。白居易晚年定居洛阳，追忆杭、苏旧游而成。诗库另收《忆江南·江南好》《忆江南词三首》为同组异题，暂未重复入表。",
+         "routeStop": null,
+         "line": "江南好，风景旧曾谙；日出江花红胜火，春来江水绿如蓝。能不忆江南？",
          "placeKind": "composed"
         }
        ]
@@ -531,6 +575,31 @@
      ]
     },
     {
+     "name": "杭州",
+     "modern": "杭州",
+     "coord": [
+      120.151,
+      30.271
+     ],
+     "poets": [
+      {
+       "name": "白居易",
+       "personKey": "baijuyi",
+       "poems": [
+        {
+         "title": "钱塘湖春行",
+         "year": 823,
+         "conf": "circa",
+         "basis": "长庆二年（822）十月白居易到杭州刺史任，诗写西湖初春，当作于次年（823）春。年份据仕履推定，非诗题自证。",
+         "routeStop": null,
+         "line": "孤山寺北贾亭西，水面初平云脚低。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "name": "梓州",
      "modern": "四川绵阳三台",
      "coord": [
@@ -560,6 +629,31 @@
      ]
     },
     {
+     "name": "江州",
+     "modern": "九江",
+     "coord": [
+      115.99,
+      29.71
+     ],
+     "poets": [
+      {
+       "name": "白居易",
+       "personKey": "baijuyi",
+       "poems": [
+        {
+         "title": "琵琶行 / 琵琶引",
+         "year": 816,
+         "conf": "exact",
+         "basis": "序自记「元和十年，予左迁九江郡司马。明年秋，送客湓浦口」，元和十一年即 816 年秋。按表内「江州」另有重庆江北之别，此处取唐江州治浔阳（今九江）。",
+         "routeStop": null,
+         "line": "元和十年，予左迁九江郡司马。明年秋，送客湓浦口，闻舟中夜弹琵琶者，听其音，铮铮然",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "name": "泰山",
      "modern": "山东泰安",
      "coord": [
@@ -582,35 +676,6 @@
           "stopPlace": "泰山"
          },
          "line": "岱宗夫如何？齐鲁青未了。",
-         "placeKind": "composed"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "name": "洛阳",
-     "modern": "河南洛阳",
-     "coord": [
-      112.451,
-      34.621
-     ],
-     "poets": [
-      {
-       "name": "李白",
-       "personKey": "libai",
-       "poems": [
-        {
-         "title": "春夜洛城闻笛 / 春夜洛阳城闻笛",
-         "year": 744,
-         "conf": "circa",
-         "basis": "约天宝三载（744）客居洛阳时作。另有系于开元二十三年（735）者，两说并存，故标 circa；地点洛阳无异议。",
-         "routeStop": {
-          "key": "libai",
-          "stopYear": 744,
-          "stopPlace": "洛阳"
-         },
-         "line": "谁家玉笛暗飞声，散入春风满洛城。 ",
          "placeKind": "composed"
         }
        ]
@@ -669,6 +734,31 @@
           "stopPlace": "白帝城"
          },
          "line": "朝辞白帝彩云间，千里江陵一日还。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "盩厔",
+     "modern": "西安·周至",
+     "coord": [
+      108.22,
+      34.16
+     ],
+     "poets": [
+      {
+       "name": "白居易",
+       "personKey": "baijuyi",
+       "poems": [
+        {
+         "title": "长恨歌",
+         "year": 806,
+         "conf": "exact",
+         "basis": "元和元年（806）十二月，白居易任盩厔县尉，与陈鸿、王质夫同游仙游寺，话及玄宗杨妃事而作。陈鸿《长恨歌传》记其始末。",
+         "routeStop": null,
+         "line": "汉皇重色思倾国，御宇多年求不得。",
          "placeKind": "composed"
         }
        ]
@@ -1203,33 +1293,293 @@
        ]
       }
      ]
+    },
+    {
+     "name": "邓州",
+     "modern": "南阳·邓州",
+     "coord": [
+      112.09,
+      32.69
+     ],
+     "poets": [
+      {
+       "name": "范仲淹",
+       "personKey": "fanzhongyan",
+       "poems": [
+        {
+         "title": "岳阳楼记",
+         "year": 1046,
+         "conf": "exact",
+         "basis": "庆历六年（1046）九月十五日作于邓州花洲书院。范仲淹未曾亲至岳阳，据滕子京所寄《洞庭秋晚图》与《求记书》成文——题中地名是所记之地，不是写作地。",
+         "routeStop": null,
+         "line": "　　庆历四年春，滕子京谪守巴陵郡。越明年，政通人和，百废具兴。乃重修岳阳楼，增其",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "nansong",
+   "label": "南宋",
+   "from": 1127,
+   "to": 1279,
+   "places": [
+    {
+     "name": "京口",
+     "modern": "镇江",
+     "coord": [
+      119.451,
+      32.201
+     ],
+     "poets": [
+      {
+       "name": "辛弃疾",
+       "personKey": "xinqiji",
+       "poems": [
+        {
+         "title": "南乡子·登京口北固亭有怀",
+         "year": 1204,
+         "conf": "disputed",
+         "basis": "约作于嘉泰四年（1204）或开禧元年（1205）知镇江府时，两说并存。取 1204。",
+         "routeStop": null,
+         "line": "何处望神州？满眼风光北固楼。千古兴亡多少事？悠悠。不尽长江滚滚流。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "永遇乐·京口北固亭怀古",
+         "year": 1205,
+         "conf": "exact",
+         "basis": "开禧元年（1205），辛弃疾六十六岁知镇江府，登北固亭作。词中「四十三年」自 1162 年南归数起，至 1205 年正合，可与仕履互证。",
+         "routeStop": null,
+         "line": "千古江山，英雄无觅，孙仲谋处。舞榭歌台，风流总被雨打风吹去。斜阳草树，寻常巷陌，",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "建康",
+     "modern": "南京",
+     "coord": [
+      118.801,
+      32.061
+     ],
+     "poets": [
+      {
+       "name": "辛弃疾",
+       "personKey": "xinqiji",
+       "poems": [
+        {
+         "title": "水龙吟·登建康赏心亭",
+         "year": 1174,
+         "conf": "circa",
+         "basis": "淳熙元年（1174）在建康任江东安抚司参议官时作，是年秋后离建康赴临安。具体月份不可考，故标「约」。",
+         "routeStop": null,
+         "line": "楚天千里清秋，水随天去秋无际。遥岑远目，献愁供恨，玉簪螺髻。落日楼头，断鸿声里，",
+         "placeKind": "composed"
+        },
+        {
+         "title": "太常引·建康中秋夜为吕叔潜赋",
+         "year": 1174,
+         "conf": "circa",
+         "basis": "词题「建康中秋」自述其地与节令；辛弃疾 1174 年在建康，故系于本年中秋。",
+         "routeStop": null,
+         "line": "一轮秋影转金波，飞镜又重磨。把酒问姮娥：被白发、欺人奈何？",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "鄂州",
+     "modern": "武汉·武昌",
+     "coord": [
+      114.31,
+      30.55
+     ],
+     "poets": [
+      {
+       "name": "岳飞",
+       "personKey": "yuefei",
+       "poems": [
+        {
+         "title": "满江红·写怀",
+         "year": 1134,
+         "conf": "disputed",
+         "basis": "作者与系年皆有争议：余嘉锡、夏承焘疑为明人拟托（宋元载籍不见，始见于明景泰间）；邓广铭、王曾瑜力主岳飞所作，王曾瑜系于绍兴四年（1134）克复襄汉、升节度使之后。此处从王说取 1134 与鄂州，然两说未决，标存疑。",
+         "routeStop": null,
+         "line": "怒发冲冠，凭栏处、潇潇雨歇。抬望眼，仰天长啸，壮怀激烈。三十功名尘与土，八千里路",
+         "placeKind": "composed"
+        }
+       ]
+      },
+      {
+       "name": "辛弃疾",
+       "personKey": "xinqiji",
+       "poems": [
+        {
+         "title": "摸鱼儿·更能消几番风雨",
+         "year": 1179,
+         "conf": "exact",
+         "basis": "词序自记「淳熙己亥，自湖北漕移湖南，同官王正之置酒小山亭，为赋」。淳熙己亥即 1179 年，时在湖北转运副使任上，治所鄂州。",
+         "routeStop": null,
+         "line": "淳熙己亥，自湖北漕移湖南，同官王正之置酒小山亭，为赋。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yuan",
+   "label": "元",
+   "from": 1279,
+   "to": 1368,
+   "places": [
+    {
+     "name": "大都",
+     "modern": "北京",
+     "coord": [
+      116.401,
+      39.901
+     ],
+     "poets": [
+      {
+       "name": "文天祥",
+       "personKey": "wentianxiang",
+       "poems": [
+        {
+         "title": "正气歌",
+         "year": 1281,
+         "conf": "exact",
+         "basis": "至元十八年（1281）夏，囚于大都狱中二年，援孟子「浩然之气」自励而作。诗序自述土室环境。",
+         "routeStop": null,
+         "line": "余囚北庭，坐一土室。室广八尺，深可四寻。单扉低小，白间短窄，污下而幽暗。当此夏日",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "零丁洋",
+     "modern": "珠江口·伶仃洋",
+     "coord": [
+      113.75,
+      22.35
+     ],
+     "poets": [
+      {
+       "name": "文天祥",
+       "personKey": "wentianxiang",
+       "poems": [
+        {
+         "title": "过零丁洋",
+         "year": 1279,
+         "conf": "exact",
+         "basis": "祥兴二年（1279）正月，文天祥被俘后押解北上，过零丁洋（今珠江口伶仃洋）时作。元军逼其招降张世杰，遂书此诗以明志。",
+         "routeStop": null,
+         "line": "辛苦遭逢起一经，干戈寥落四周星。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "roc",
+   "label": "民国",
+   "from": 1912,
+   "to": 1949,
+   "places": [
+    {
+     "name": "娄山关",
+     "modern": "遵义·娄山关",
+     "coord": [
+      106.83,
+      27.98
+     ],
+     "poets": [
+      {
+       "name": "毛泽东",
+       "personKey": "maozedong",
+       "poems": [
+        {
+         "title": "忆秦娥·娄山关",
+         "year": 1935,
+         "conf": "exact",
+         "basis": "1935 年 2 月，红军二渡赤水再取娄山关后作。",
+         "routeStop": null,
+         "line": "西风烈，长空雁叫霜晨月。霜晨月，马蹄声碎，喇叭声咽。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "延长",
+     "modern": "延安·延长",
+     "coord": [
+      110.13,
+      36.58
+     ],
+     "poets": [
+      {
+       "name": "毛泽东",
+       "personKey": "maozedong",
+       "poems": [
+        {
+         "title": "沁园春·雪",
+         "year": 1936,
+         "conf": "exact",
+         "basis": "1936 年 2 月，率红军东征至陕北延长，准备东渡黄河时遇大雪而作。",
+         "routeStop": null,
+         "line": "北国风光，千里冰封，万里雪飘。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "长沙",
+     "modern": "长沙",
+     "coord": [
+      112.941,
+      28.231
+     ],
+     "poets": [
+      {
+       "name": "毛泽东",
+       "personKey": "maozedong",
+       "poems": [
+        {
+         "title": "沁园春·长沙",
+         "year": 1925,
+         "conf": "exact",
+         "basis": "1925 年晚秋，毛泽东自韶山赴广州主持农民运动讲习所，途经长沙重游橘子洲而作。",
+         "routeStop": null,
+         "line": "独立寒秋，湘江北去，橘子洲头。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
     }
    ]
   }
  ],
  "pending": [
-  {
-   "title": "岳阳楼记",
-   "author": "范仲淹",
-   "dynasty": "宋",
-   "year": null,
-   "place": "岳阳",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "　　庆历四年春，滕子京谪守巴陵郡。越明年，政通人和，百废具兴。乃重修岳阳楼，增其",
-   "reason": "有地名、无核定系年"
-  },
-  {
-   "title": "沁园春·长沙",
-   "author": "毛泽东",
-   "dynasty": "现代",
-   "year": null,
-   "place": "长沙",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "独立寒秋，湘江北去，橘子洲头。",
-   "reason": "有地名、无核定系年"
-  },
   {
    "title": "酬乐天扬州初逢席上见赠",
    "author": "刘禹锡",
@@ -1239,28 +1589,6 @@
    "placeKind": "mentioned",
    "conf": null,
    "firstLine": "巴山楚水凄凉地，二十三年弃置身。",
-   "reason": "有地名、无核定系年"
-  },
-  {
-   "title": "南乡子·登京口北固亭有怀",
-   "author": "辛弃疾",
-   "dynasty": "宋",
-   "year": null,
-   "place": "京口",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "何处望神州？满眼风光北固楼。千古兴亡多少事？悠悠。不尽长江滚滚流。",
-   "reason": "有地名、无核定系年"
-  },
-  {
-   "title": "永遇乐·京口北固亭怀古",
-   "author": "辛弃疾",
-   "dynasty": "宋",
-   "year": null,
-   "place": "京口",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "千古江山，英雄无觅，孙仲谋处。舞榭歌台，风流总被雨打风吹去。斜阳草树，寻常巷陌，",
    "reason": "有地名、无核定系年"
   },
   {
@@ -1327,17 +1655,6 @@
    "placeKind": "mentioned",
    "conf": null,
    "firstLine": "山外青山楼外楼，西湖歌舞几时休？",
-   "reason": "有地名、无核定系年"
-  },
-  {
-   "title": "水龙吟·登建康赏心亭",
-   "author": "辛弃疾",
-   "dynasty": "宋",
-   "year": null,
-   "place": "建康",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "楚天千里清秋，水随天去秋无际。遥岑远目，献愁供恨，玉簪螺髻。落日楼头，断鸿声里，",
    "reason": "有地名、无核定系年"
   },
   {
@@ -1492,17 +1809,6 @@
    "placeKind": "mentioned",
    "conf": null,
    "firstLine": "登临送目，正故国晚秋，天气初肃。千里澄江似练，翠峰如簇。归帆去棹残阳里，背西风，",
-   "reason": "有地名、无核定系年"
-  },
-  {
-   "title": "太常引·建康中秋夜为吕叔潜赋",
-   "author": "辛弃疾",
-   "dynasty": "宋",
-   "year": null,
-   "place": "建康",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "一轮秋影转金波，飞镜又重磨。把酒问姮娥：被白发、欺人奈何？",
    "reason": "有地名、无核定系年"
   },
   {
