@@ -67,8 +67,12 @@ function build() {
     const year = row[6];
     const place = row[7];
     const meta = row[8] || null;
+    /* 只到年代的诗没有具体年份，但给了区间。归组与排序用区间中值，
+     * 对外仍写 year: null + span，不把中值当成作诗年。 */
+    const span = meta && Array.isArray(meta.span) ? meta.span : null;
+    const anchorYear = year != null ? year : span ? Math.round((span[0] + span[1]) / 2) : null;
 
-    if (year == null || !place) {
+    if (anchorYear == null || !place) {
       // 不硬凑：缺年份或缺地点就进待核。
       // 无地名的近万首原因完全一致，只计数不逐条列，否则文件膨胀到 1.8MB 且没有可读性。
       if (!place) {
@@ -84,13 +88,13 @@ function build() {
         placeKind: place[4] || 'mentioned',
         conf: meta && meta.conf ? meta.conf : null,
         firstLine,
-        reason: year == null ? '有地名、无核定系年' : '有年、无核定地点',
+        reason: anchorYear == null ? '有地名、无核定系年' : '有年、无核定地点',
       });
       continue;
     }
 
     withBoth += 1;
-    const d = eraOf(year);
+    const d = eraOf(anchorYear);
     const eraKey = d ? d.key : 'unknown';
     const eraLabel = d ? d.badge || d.title : '年代待考';
     if (!eras.has(eraKey)) {
@@ -126,6 +130,8 @@ function build() {
     poetNode.poems.push({
       title,
       year,
+      span: span || null,
+      eraLabel: meta && meta.eraLabel ? meta.eraLabel : null,
       conf: meta ? meta.conf : 'exact',
       basis: meta ? meta.basis || '' : '',
       routeStop: meta && meta.route ? meta.route : null,
@@ -156,7 +162,7 @@ function build() {
     }))
     .sort((a, b) => (a.from == null ? 1 : b.from == null ? -1 : a.from - b.from));
 
-  const confCount = { exact: 0, circa: 0, disputed: 0 };
+  const confCount = { exact: 0, circa: 0, disputed: 0, era: 0 };
   for (const e of eraList) {
     for (const pl of e.places) {
       for (const po of pl.poets) {
@@ -193,7 +199,7 @@ function build() {
   console.log('  入链 ' + withBoth + ' 首 · 待核 ' + pending.length + ' 首');
   console.log('  年代 ' + eraList.length + ' 个 · 地点 ' + out.stats.places + ' 处');
   console.log('  置信度 exact ' + confCount.exact + ' / circa ' + confCount.circa +
-    ' / disputed ' + confCount.disputed);
+    ' / disputed ' + confCount.disputed + ' / era ' + confCount.era);
 }
 
 function check() {

@@ -12,9 +12,13 @@
 | `data/poetry/place-chain.json` | 生成物：年代 → 地点 → 诗人 → 诗词 |
 | `data/poetry/audit-report.json` | 生成物：核对报告（待核清单 + 校验结果） |
 | `js/atlas_poetry.js` | 前端混入：检索、诗卡、地图联动 |
+| `js/atlas_poem_detail.js` | 前端混入：诗文详情页（注释/译文/赏析），懒加载 |
 | `js/poetry_index.js` | 生成物：检索索引（约 2.6 MB，懒加载） |
-| `js/poetry_lines.js` | 生成物：正文（约 2.5 MB，打开诗卡才加载） |
+| `js/poetry_lines.js` | 生成物：正文（约 848 KB，打开诗卡才加载） |
+| `js/poetry_notes_index.js` | 生成物：注疏清单（62 KB，首次开诗卡才加载） |
+| `js/notes/nN-<hash>.js` | 生成物：注疏分块（14 块 / 7.6 MB，按块加载） |
 | `scripts/build_poetry.js` | 构建器：诗库 → 索引 + 正文 |
+| `scripts/build_poetry_notes.js` | 构建器：诗库 → 注疏清单 + 分块（注释/译文/赏析） |
 | `scripts/build_place_chain.js` | 构建器：索引 + 系年表 → 地点链 |
 | `scripts/audit_poetry_chronology.js` | 核对器：校验已核条目、输出待核清单 |
 | `docs/poetry.md` | 设计说明、字段格式、性能与限制 |
@@ -28,7 +32,9 @@
 poem-solo 数据集
    │  build_poetry.js（读 config.json 的 source/output）
    ├─→ js/poetry_index.js   诗 + 诗人 + 名句（含 year/place/meta）
-   └─→ js/poetry_lines.js   正文
+   ├─→ js/poetry_lines.js   正文
+   └─→ build_poetry_notes.js ─→ js/poetry_notes_index.js + js/notes/nN-<hash>.js
+          （remark / translation / shangxi，按作者分块，供详情页按需取）
             │
             ├─ build_place_chain.js ─→ data/poetry/place-chain.json
             │      （只收同时有核定年与核定地点的诗；缺一项进 pending）
@@ -76,6 +82,7 @@ node scripts/audit_poetry_chronology.js --strict
 
 # 4. 重建与出链
 node scripts/build_poetry.js
+node scripts/build_poetry_notes.js      # 注疏清单 + 分块（改了源诗库才需要）
 node scripts/build_place_chain.js
 node scripts/sync_version.js
 ```
@@ -89,7 +96,7 @@ node scripts/sync_version.js
 | +2 | 已有 `composed` 地点 |
 | +1 | 人物档案有生卒（可做上下界校验） |
 
-当前：高可核 6 首（均因系年无定论暂缓）、中可核 288 首、其余 9,604 首仅能按朝代归类。
+当前：高可核 6 首（均因系年无定论暂缓）、中可核 258 首、其余 9,604 首仅能按朝代归类。
 
 ## 修改守则
 

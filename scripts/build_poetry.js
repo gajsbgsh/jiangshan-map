@@ -271,6 +271,7 @@ function build(fromDir) {
   let exactCount = 0;
   let circaCount = 0;
   let disputedCount = 0;
+  let eraCount = 0;
   let placeCount = 0;
   let mentionedCount = 0;
   let routeCount = 0;
@@ -286,9 +287,16 @@ function build(fromDir) {
 
     const c = chrono.get(title + '\u0000' + author);
     if (c) {
-      year = Number.isFinite(c.year) ? c.year : null;
+      /* 三种精度：
+       *   exact/circa/disputed  有具体年份，写进 year
+       *   era                   只到时期（如「天宝初年」），year 留空、给 span 区间
+       * 只到年代的诗不能填一个年份冒充精确——卡片显示「天宝初年（742—744）」，
+       * 地图跳转时才取区间中值。 */
+      const hasSpan = c.conf === 'era' && Array.isArray(c.span) && c.span.length === 2;
+      year = hasSpan ? null : Number.isFinite(c.year) ? c.year : null;
       if (c.conf === 'exact') exactCount += 1;
       else if (c.conf === 'disputed') disputedCount += 1;
+      else if (c.conf === 'era') eraCount += 1;
       else circaCount += 1;
 
       const coord = Array.isArray(c.coord) ? c.coord : (placeTable.get(c.place) || {}).coord;
@@ -297,6 +305,10 @@ function build(fromDir) {
         placeCount += 1;
       }
       meta = { conf: c.conf || 'circa', basis: c.basis || '' };
+      if (hasSpan) {
+        meta.span = [c.span[0], c.span[1]];
+        if (c.eraLabel) meta.eraLabel = c.eraLabel;
+      }
       if (c.year_note) meta.note = c.year_note;
 
       // 该诗是否落在作者本人的行迹节点上（用于「与某站同一地」的对应关系）
@@ -371,6 +383,8 @@ function build(fromDir) {
   console.log('  诗人可连人物行迹 ' + linked + ' 位（精确匹配 PERSON_PROFILES）');
   console.log('  核定编年 ' + (exactCount + circaCount + disputedCount) + ' 首（exact ' +
     exactCount + ' / circa ' + circaCount + ' / disputed ' + disputedCount + '）');
+  console.log('  仅到年代 ' + eraCount + ' 首（给区间与时期名，不填具体年份）');
+  console.log('  注疏 另见 js/poetry_notes_index.js（不占首屏，见 docs/poetry.md §11）');
   console.log('  有地点 ' + placeCount + ' 首（作于此地 ' + (placeCount - mentionedCount) +
     ' / 诗中提及 ' + mentionedCount + '）· 落在行迹节点上 ' + routeCount + ' 首');
   console.log('  ' + path.relative(ROOT, OUT_INDEX) + '  ' + kb(index.length));

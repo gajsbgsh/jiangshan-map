@@ -186,8 +186,12 @@
       const row = data.poems[hit.i];
       /* 不显示体裁：诗库的 type 是启发式推断，抽样 20 首错 16 首
        * （《将进酒》标词、《绝句》标五律）。作者、朝代、编年是可靠的，只显示这些。 */
-      const conf = row[8] && row[8].conf;
-      const tail = row[6]
+      const meta = row[8] || null;
+      const conf = meta && meta.conf;
+      const span = meta && Array.isArray(meta.span) ? meta.span : null;
+      const tail = span && meta.eraLabel
+        ? meta.eraLabel + '（' + span[0] + '—' + span[1] + '）'
+        : row[6]
         ? (conf === 'circa' ? '约 ' : '') + row[6] + ' 年' + (conf === 'disputed' ? '（存疑）' : '')
         : '';
       const parts = [row[2]];
@@ -439,6 +443,26 @@
       }
       body.scrollTop = 0;
       this._paintPoemPlaces(row);
+
+      /* 从搜索结果点开后，快搜层其实还挂着，要等下一次点击才真正收起；
+       * 收起时底部「史志」横条出现、地图高度变化，诗卡随之上移，
+       * 于是「打开诗卡后的第一次点击」总是落空（既有按钮同样受影响）。
+       * 在开卡时就把它收掉：布局一次落定，用户点哪儿都算数。 */
+      if (typeof this._closeQuickSearch === 'function') this._closeQuickSearch();
+
+      // 详情页模块不写 <script>：只在真的要用时取，不占首屏同步脚本预算
+      this.__lastPoemIndex = poemIndex;
+      this._ensurePoemDetailModule();
+    }
+
+    /* 详情页（注释/译文/赏析）按需加载。模块装好后自己会把入口补到卡片上，
+     * 所以第一次开卡时按钮会晚几十毫秒出现，不影响正文。 */
+    _ensurePoemDetailModule() {
+      if (this.__pdModulePromise) return this.__pdModulePromise;
+      this.__pdModulePromise = this._loadScriptOnce(
+        this._poetryUrl('js/atlas_poem_detail.js', 'vPoemDetail')
+      );
+      return this.__pdModulePromise;
     }
 
     /* 正文按句读切行：句号/问号/叹号断行，逗号留在行内 */
@@ -506,10 +530,26 @@
       const conf = meta && meta.conf;
       const parts = [];
 
-      if (year) {
+      const span = meta && Array.isArray(meta.span) ? meta.span : null;
+      if (span && meta.eraLabel) {
+        // 只到年代的诗：写「天宝初年（742—744）」，不给一个具体年冒充精确
+        parts.push(
+          `<span class="poem-year poem-year--era">${esc(
+            meta.eraLabel + '（' + span[0] + '—' + span[1] + '）'
+          )}</span>`
+        );
+      } else if (year) {
         const label = (conf === 'circa' ? '约 ' : '') + year + ' 年' +
           (conf === 'disputed' ? '（存疑）' : '');
         parts.push(`<span class="poem-year">${esc(label)}</span>`);
+      } else if (conf === 'disputed') {
+        // 连年份都定不下来（如《将进酒》734/736/752 三说）：说存疑，不说待考——
+        // 待考是「没人查过」，存疑是「查过，说法不一」，两件事不一样
+        parts.push(
+          `<span class="poem-year poem-year--soft">${esc(
+            this.locale === 'en' ? 'Date disputed' : this._zh('作年存疑')
+          )}</span>`
+        );
       } else {
         // 没有可靠系年时明说待考，不用朝代或生卒年凑一个看起来精确的数字
         parts.push(
@@ -529,7 +569,7 @@
         const lat = Number.isFinite(place[2]) ? place[2] : '';
         parts.push(
           `<button type="button" class="poem-geo" data-geo-name="${esc(name)}" data-geo-year="${
-            year || ''
+            year || (span ? Math.round((span[0] + span[1]) / 2) : '')
           }" data-geo-lng="${lng}" data-geo-lat="${lat}" title="${esc(
             this.locale === 'en' ? 'Open in the atlas' : this._zh('在舆图中打开')
           )}">` + `${esc(name + suffix)}</button>`
@@ -540,8 +580,9 @@
       if (meta && meta.route) {
         const r = meta.route;
         // 同地不同时：诗作于 767 年，路线节点记的是 766 年夔州，两者要分开说
-        note =
-          r.stopYear === year
+        note = span
+          ? `行迹 ${r.stopYear} 年曾驻 ${r.stopPlace}`
+          : r.stopYear === year
             ? `与行迹「${r.stopYear} 年 ${r.stopPlace}」同站`
             : `行迹 ${r.stopYear} 年曾驻 ${r.stopPlace}`;
       }
@@ -785,6 +826,33 @@
       Ctrl.prototype.__poetryBaseSelect = Ctrl.prototype._selectSearchResult;
     }
     Ctrl._extendPrototype(AtlasPoetryMixin);
+
+    /* ?view=poem&poem=<索引> 深链接：详情模块是懒加载的，恢复查询参数时它还没到，
+     * 所以这里先记下索引，等模块装好再开。 */
+    const proto = Ctrl.prototype;
+    if (!proto.__poetryBaseRestore) {
+      proto.__poetryBaseRestore = proto._restoreFromQuery;
+      proto._restoreFromQuery = function (opts) {
+        const out = proto.__poetryBaseRestore.call(this, opts);
+        try {
+          const q = new URLSearchParams(location.search);
+          if (q.get('view') === 'poem' && q.get('poem') != null) {
+            const i = Number(q.get('poem'));
+            if (Number.isInteger(i) && i >= 0) {
+              // 先确保诗库索引就位：深链接可能在索引下载完之前就恢复
+              Promise.resolve(typeof this._ensurePoetry === 'function' ? this._ensurePoetry() : null)
+                .then(() => this._ensurePoemDetailModule())
+                .then(() => {
+                  if (typeof this.openPoemDetail === 'function') {
+                    this.openPoemDetail(i, { silent: true });
+                  }
+                });
+            }
+          }
+        } catch (_) {}
+        return out;
+      };
+    }
 
     if (typeof document !== 'undefined') {
       // 卡片按钮绑定要等 app 实例建好

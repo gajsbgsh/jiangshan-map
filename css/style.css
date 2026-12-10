@@ -8174,3 +8174,338 @@ body.cs-locked {
     font-size: 18px;
   }
 }
+
+/* ---------------------------------------------------------------- 诗文详情
+   读一首诗需要连续的行宽与留白，浮在地图上的卡片给不了。
+   这里是「一篇文章」：宣纸底、单栏、衬线正文，标题区沿用编年总览的节奏。
+   与 chronicle-sheet 同一套全屏纸面语言，两处可以互相参照。 */
+
+.pd-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 76;
+  display: flex;
+  justify-content: center;
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(255, 253, 247, 0.97), rgba(243, 238, 228, 0.985)),
+    var(--bg-parchment);
+  overflow: hidden;
+}
+
+.pd-sheet.is-hidden {
+  display: none;
+}
+
+body.pd-locked {
+  overflow: hidden;
+}
+
+.pd-frame {
+  width: min(880px, 100%);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(16px, 3vh, 30px) clamp(18px, 5vw, 46px) 0;
+  animation: pdSheetIn 0.24s ease-out both;
+}
+
+@keyframes pdSheetIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---- 页头 ---- */
+
+.pd-head {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.pd-head-text {
+  min-width: 0;
+}
+
+.pd-kicker {
+  display: inline-block;
+  margin-bottom: 6px;
+  font-size: 10.5px;
+  letter-spacing: 0.3em;
+  color: var(--vermilion);
+}
+
+.pd-title {
+  margin: 0;
+  font-family: var(--serif-stack);
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  line-height: 1.34;
+  color: var(--text-main);
+}
+
+.pd-sub {
+  margin-top: 6px;
+  font-size: 12.5px;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.pd-close {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+  background: rgba(255, 252, 246, 0.9);
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.18s ease, color 0.18s ease, background 0.18s ease;
+}
+
+.pd-close:hover {
+  color: var(--vermilion);
+  border-color: rgba(181, 69, 47, 0.4);
+  background: rgba(255, 250, 244, 1);
+}
+
+.pd-close-mark {
+  font-size: 10px;
+  opacity: 0.65;
+}
+
+/* ---- 正文区 ---- */
+
+.pd-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 18px 2px 28px;
+}
+
+.pd-meta {
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px dashed var(--hairline);
+}
+
+/* 详情页里的依据与注释排得更松，读起来不像附件 */
+.pd-meta .poem-meta {
+  margin-bottom: 8px;
+}
+
+.pd-sec {
+  margin-bottom: 26px;
+}
+
+.pd-sec.is-hidden {
+  display: none;
+}
+
+.pd-sec-h {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  font-family: var(--serif-stack);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: var(--text-secondary);
+}
+
+.pd-sec-h::before {
+  content: '';
+  width: 3px;
+  height: 13px;
+  border-radius: 1px;
+  background: var(--vermilion);
+  opacity: 0.75;
+}
+
+/* 正文：比卡片里大一号、行距更开，一行一句 */
+.pd-text {
+  font-family: var(--serif-stack);
+  font-size: clamp(16px, 1.5vw, 18px);
+  line-height: 2.05;
+  letter-spacing: 0.04em;
+  color: var(--text-main);
+}
+
+.pd-line {
+  margin: 0 0 2px;
+}
+
+.pd-loading {
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+/* 注释：词头 + 释文的双栏，宽屏像词典，窄屏自动塌成一栏 */
+.pd-note {
+  margin: 0;
+  display: grid;
+  grid-template-columns: minmax(72px, 132px) 1fr;
+  gap: 7px 14px;
+  align-items: baseline;
+}
+
+.pd-note-term {
+  margin: 0;
+  font-family: var(--serif-stack);
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-main);
+  text-align: right;
+  word-break: break-all;
+}
+
+.pd-note-body {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--text-secondary);
+}
+
+.pd-note-body--plain {
+  grid-column: 1 / -1;
+}
+
+/* 译文与赏析：退一格的行文，首行缩进 */
+.pd-prose {
+  font-size: 14px;
+  line-height: 1.95;
+  color: var(--text-secondary);
+}
+
+.pd-prose > p {
+  margin: 0 0 10px;
+  text-indent: 2em;
+}
+
+.pd-prose > p:last-child {
+  margin-bottom: 0;
+}
+
+.pd-empty {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.pd-empty.is-hidden {
+  display: none;
+}
+
+/* ---- 页脚 ---- */
+
+.pd-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 0 14px;
+  border-top: 1px solid var(--hairline);
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.pd-back {
+  flex: 0 0 auto;
+  padding: 4px 0;
+  font: inherit;
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  transition: color 0.16s ease;
+}
+
+.pd-back:hover {
+  color: var(--vermilion);
+}
+
+/* ---- 窄屏 ---- */
+
+@media (max-width: 720px) {
+  .pd-frame {
+    padding: clamp(12px, 2.4vh, 18px) 15px 0;
+  }
+
+  .pd-head {
+    display: block;
+    padding-right: 92px;
+  }
+
+  .pd-close {
+    position: absolute;
+    top: 2px;
+    right: 0;
+    padding: 4px 10px;
+    font-size: 11px;
+  }
+
+  .pd-title {
+    font-size: 20px;
+  }
+
+  .pd-body {
+    padding: 14px 0 20px;
+  }
+
+  .pd-note {
+    grid-template-columns: 1fr;
+    gap: 2px;
+    padding-left: 2px;
+  }
+
+  .pd-note-term {
+    text-align: left;
+    margin-top: 6px;
+  }
+
+  .pd-note-term + .pd-note-body {
+    margin-bottom: 4px;
+  }
+
+  .pd-prose {
+    font-size: 13.5px;
+  }
+
+  .pd-foot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    font-size: 10.5px;
+  }
+}
+
+/* 正文中的校勘异文（「一作」「通」）：小一号、灰一档，留在原处但不抢读 */
+.pd-var {
+  font-size: 0.72em;
+  letter-spacing: 0;
+  color: var(--text-muted);
+  opacity: 0.85;
+}

@@ -94,8 +94,24 @@ for (const e of chrono.entries || []) {
   if (CFG.chronology.requireBasis && (!e.basis || e.basis.length < 8)) {
     errors.push(tag + '：basis 缺失或过短');
   }
-  if (!Number.isFinite(e.year)) {
-    errors.push(tag + '：year 不是数字');
+  if (e.conf === 'era') {
+    // 只到年代的条目：不填 year，必须给区间与时期名，否则前端无法显示
+    if (!Array.isArray(e.span) || e.span.length !== 2 || !e.span.every(Number.isFinite)) {
+      errors.push(tag + '：era 档必须给 span: [起, 止]');
+    } else if (!e.eraLabel) {
+      errors.push(tag + '：era 档必须给 eraLabel（如「天宝初年」）');
+    } else {
+      const prof = profiles.get(e.author);
+      if (prof && Array.isArray(prof.span)) {
+        const [birth, death] = prof.span;
+        if (birth && e.span[0] < birth) errors.push(tag + '：区间起点早于作者生年 ' + birth);
+        if (death && e.span[1] > death) errors.push(tag + '：区间终点晚于作者卒年 ' + death);
+      }
+    }
+  } else if (!Number.isFinite(e.year)) {
+    // 争议到连年份都无法取定（如《将进酒》734/736/752 三说）：允许只记争议，不填 year
+    if (e.conf === 'disputed') warnings.push(tag + '：未定年，仅记录年份争议');
+    else errors.push(tag + '：year 不是数字');
   } else {
     const prof = profiles.get(e.author);
     if (prof && Array.isArray(prof.span)) {

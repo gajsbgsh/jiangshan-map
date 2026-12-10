@@ -3,15 +3,16 @@
  "built": "2026-12-10",
  "note": "年代→地点→诗人→诗词。只收同时具备核定年份与核定地点的诗；缺任一项的进 pending，不按朝代或生卒年硬凑。conf 与 basis 逐条保留，便于回溯。",
  "stats": {
-  "chained": 100,
+  "chained": 128,
   "pending": 583,
-  "pendingNoPlace": 9317,
+  "pendingNoPlace": 9289,
   "eras": 5,
-  "places": 51,
+  "places": 58,
   "conf": {
-   "exact": 77,
-   "circa": 15,
-   "disputed": 8
+   "exact": 82,
+   "circa": 30,
+   "disputed": 13,
+   "era": 3
   }
  },
  "eras": [
@@ -21,6 +22,420 @@
    "from": 618,
    "to": 907,
    "places": [
+    {
+     "name": "长安",
+     "modern": "陕西西安",
+     "coord": [
+      108.941,
+      34.341
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "行路难·其一",
+         "year": 744,
+         "span": null,
+         "eraLabel": null,
+         "conf": "disputed",
+         "basis": "《唐宋诗醇》以为三首皆天宝三载（744）离长安时作，詹锳《李白诗文系年》、裴斐《太白乐府举隅》从之；郁贤皓《李白集》以为前两首作于开元十九年（731）前后初入长安无成而归之时。取 744 并标存疑。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "金樽清酒斗十千，玉盘珍羞直万钱。(羞 通：馐；直 通：值)",
+         "placeKind": "composed"
+        },
+        {
+         "title": "蜀道难",
+         "year": 743,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "詹锳《李白诗文系年》考王炎入蜀事，定为天宝二载（743）春在长安送友人王炎入蜀而作；另有一说系天宝元年（742）初见贺知章时。诗最早见《河岳英灵集》（753 编成），下限可定，具体年仍取 743 而标「约」。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "噫吁嚱，危乎高哉！蜀道之难，难于上青天！",
+         "placeKind": "composed"
+        },
+        {
+         "title": "月下独酌四首·其一",
+         "year": null,
+         "span": [
+          742,
+          744
+         ],
+         "eraLabel": "天宝初年供奉翰林时",
+         "conf": "era",
+         "basis": "题下宋本、缪本俱注「长安」，作于供奉翰林期间（742—744），具体年不可考。诗中「花间一壶酒，独酌无相亲」与在长安「不得亲」的处境相合；学界多称「约作于天宝三载」而无确证，故只给年代区间。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "花间一壶酒，独酌无相亲。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "子夜吴歌·秋歌",
+         "year": null,
+         "span": [
+          742,
+          744
+         ],
+         "eraLabel": "天宝初年",
+         "conf": "era",
+         "basis": "安旗《李白全集编年注释》系于天宝元年（742）秋在长安时；郁贤皓《李白选集》疑四首非一时所作，仅谓「或作于长安」。两组意见只交集在「天宝初年、长安」，故给区间不给定年。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "长安一片月，万户捣衣声。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "清平调·其一",
+         "year": 743,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "天宝二年（743）春，玄宗与杨贵妃赏牡丹于兴庆宫沉香亭，召李白进新乐章，宿酲未解而援笔立成三首。《全唐诗》题注引《松窗杂录》记其事；一说作于天宝三载（744）春，故标「约」。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "云想衣裳花想容，春风拂槛露华浓。 ",
+         "placeKind": "composed"
+        },
+        {
+         "title": "行路难三首",
+         "year": 744,
+         "span": null,
+         "eraLabel": null,
+         "conf": "disputed",
+         "basis": "三首总题。《唐宋诗醇》、詹锳《李白诗文系年》系天宝三载（744）离长安时作；郁贤皓《李白集》以 731 年前后为说，且谓第三首作年不详。取 744 并标存疑。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "金樽清酒斗十千，玉盘珍羞直万钱。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "南陵别儿童入京",
+         "year": 742,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "天宝元年（742）奉诏入京，自南陵别家而作。通行系年，与《旧唐书·李白传》天宝初待诏翰林相合。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "白酒新熟山中归，黄鸡啄黍秋正肥。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "月下独酌四首",
+         "year": null,
+         "span": [
+          742,
+          744
+         ],
+         "eraLabel": "天宝初年供奉翰林时",
+         "conf": "era",
+         "basis": "四首同组，题下宋本注「长安」，作于供奉翰林期间（742—744）。第三首「三月咸阳城」写明时令与地点，可证在长安，但年份仍无确证。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "花间一壶酒，独酌无相亲。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "行路难·其二",
+         "year": 744,
+         "span": null,
+         "eraLabel": null,
+         "conf": "disputed",
+         "basis": "与《行路难·其一》同组。「大道如青天，我独不得出」写求仕无门，《唐宋诗醇》系 744 年离长安时；郁贤皓系 731 年初入长安失意时，两说并存。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "大道如青天，我独不得出。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "清平调·其二",
+         "year": 743,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "与《清平调·其一》同席所作，见《全唐诗》题注所引《松窗杂录》。年份 743，一说 744。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "一枝红艳露凝香，云雨巫山枉断肠。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "行路难·其三",
+         "year": 744,
+         "span": null,
+         "eraLabel": null,
+         "conf": "disputed",
+         "basis": "组诗第三首。詹锳系 744 年；郁贤皓谓「第三首作年不详」。取 744 并标存疑。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "有耳莫洗颍川水，有口莫食首阳蕨。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "清平调·名花倾国两相欢",
+         "year": 743,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "即《清平调》第三首的另题（首句「名花倾国两相欢」）。与组诗同时，743 年沉香亭赏牡丹时作。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "名花倾国两相欢，常得君王带笑看。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "清平调·其三",
+         "year": 743,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "组诗第三首，收束于「沉香亭北倚阑干」，与前二首同时作。年份 743，一说 744。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "名花倾国两相欢，长得君王带笑看。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "送友人入蜀",
+         "year": 743,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "与《蜀道难》同为送王炎入蜀之作。詹锳考王炎天宝二载（743）入蜀，李白在长安赋《剑阁赋》《送友人入蜀》《蜀道难》相赠；诗末用严君平典，劝其顺其自然。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 742,
+          "stopPlace": "长安"
+         },
+         "line": "见说蚕丛路，崎岖不易行。",
+         "placeKind": "composed"
+        }
+       ]
+      },
+      {
+       "name": "杜甫",
+       "personKey": "dufu",
+       "poems": [
+        {
+         "title": "春望",
+         "year": 757,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "至德二载（757）春，陷居长安时作。通行系年，与「国破山河在」的安史之乱背景相合。",
+         "routeStop": {
+          "key": "dufu",
+          "stopYear": 746,
+          "stopPlace": "长安"
+         },
+         "line": "国破山河在，城春草木深。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "江夏",
+     "modern": "湖北武汉武昌",
+     "coord": [
+      114.31,
+      30.55
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "黄鹤楼送孟浩然之广陵",
+         "year": 730,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "开元十八年（730）三月，送孟浩然东下广陵，作于江夏黄鹤楼。湖北省文明网、襄阳市文旅局、新民晚报等均据此说；此前 727 年李白方寓居安陆，本诗不作于安陆。",
+         "routeStop": null,
+         "line": "故人西辞黄鹤楼，烟花三月下扬州。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "与史郎中钦听黄鹤楼上吹笛 / 题北榭碑",
+         "year": 758,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "乾元元年（758）李白因永王事长流夜郎，路经江夏，与史钦同游黄鹤楼闻笛而作。一说作于乾元二年（759）遇赦归来时，故标「约」；「一为迁客去长沙」与流放身份相合。",
+         "routeStop": null,
+         "line": "一为迁客去长沙，西望长安不见家。 ",
+         "placeKind": "composed"
+        },
+        {
+         "title": "经乱离后天恩流夜郎忆旧游书怀赠江夏韦太守良宰",
+         "year": 759,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "乾元二年（759）遇赦东归至江夏，赠江夏太守韦良宰。诗题「经乱离后天恩流夜郎」即自述流放与获赦，「一忝青云客，三登黄鹤楼」亦自记行迹。",
+         "routeStop": null,
+         "line": "天上白玉京，十二楼五城。仙人抚我顶，结发受长生。 ",
+         "placeKind": "composed"
+        },
+        {
+         "title": "赠从弟南平太守之遥二首",
+         "year": 759,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "乾元二年（759）遇赦东归，与从弟李之遥相遇于江夏，别后赠此。《全唐诗》题下自注「时因饮酒过度贬武陵，后诗故赠」。",
+         "routeStop": null,
+         "line": "少年不得意，落拓无安居。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "宣城",
+     "modern": "安徽宣城",
+     "coord": [
+      118.759,
+      30.94
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "独坐敬亭山",
+         "year": 753,
+         "span": null,
+         "eraLabel": null,
+         "conf": "disputed",
+         "basis": "系年两说：宣城市政府、安徽网称天宝十二载（753）李白初至宣城、首登敬亭山时作；另有主张作于上元二年（761）晚年最后一次来宣城时。地点（宣城敬亭山）无异议，年份取 753 并标存疑。",
+         "routeStop": null,
+         "line": "众鸟高飞尽，孤云独去闲。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "秋登宣城谢脁北楼",
+         "year": 753,
+         "span": null,
+         "eraLabel": null,
+         "conf": "disputed",
+         "basis": "天宝十二载（753）与十三载（754）秋，李白两度至宣城，此诗作于其中一年中秋后。具体年份不能定于一，取 753。",
+         "routeStop": null,
+         "line": "江城如画里，山晚望晴空。(山'晚', 一作：晓)",
+         "placeKind": "composed"
+        },
+        {
+         "title": "宣城见杜鹃花 / 子规",
+         "year": 755,
+         "span": null,
+         "eraLabel": null,
+         "conf": "disputed",
+         "basis": "裴斐《李白年谱简编》系天宝十四载（755）春在宣城作；薛天纬主张作于流放遇赦归来之后（约 761—762）。两说相隔六年，取裴说并标存疑。",
+         "routeStop": null,
+         "line": "蜀国曾闻子规鸟，宣城还见杜鹃花。 ",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "庐山",
+     "modern": "江西九江",
+     "coord": [
+      115.98,
+      29.55
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "望庐山瀑布",
+         "year": 725,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "一般认为开元十三年（725）前后初游庐山时作。吴小如疑二首非一时之作；詹锳据任华《杂言寄李白》以第一首为入长安前所作。年份取 725，标「约」。",
+         "routeStop": null,
+         "line": "日照香炉生紫烟，遥看瀑布挂前川。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "庐山谣寄卢侍御虚舟",
+         "year": 760,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "上元元年（760），李白遇赦后自江夏往浔阳、重游庐山时作，寄卢虚舟。诗首「手持绿玉杖，朝别黄鹤楼」自述行程；光明网、《中国作家网》并系本年。",
+         "routeStop": null,
+         "line": "我本楚狂人，凤歌笑孔丘。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "望庐山瀑布水二首",
+         "year": 725,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "与《望庐山瀑布》同组。通行系于开元十三年（725）出蜀游庐山时；吴小如认为二首体裁不一、内容部分重复，疑非一时之作，故只标「约」。",
+         "routeStop": null,
+         "line": "西登香炉峰，南见瀑布水。挂流三百丈，喷壑数十里。 ",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
     {
      "name": "秦州",
      "modern": "甘肃天水",
@@ -36,6 +451,8 @@
         {
          "title": "月夜忆舍弟",
          "year": 759,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "乾元二年（759）秋，弃官西行寓居秦州时作，时安史之乱未平、兄弟离散。通行系年。",
          "routeStop": {
@@ -49,6 +466,8 @@
         {
          "title": "秦州杂诗二十首 其三",
          "year": 759,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "乾元二年（759）秋，杜甫弃华州司功参军携家西行至秦州，寓居三月，成《秦州杂诗二十首》。组诗以诗代简，第三、第五首均作于秦州期间，具体月日不可考。",
          "routeStop": {
@@ -62,6 +481,8 @@
         {
          "title": "秦州杂诗二十首 其五",
          "year": 759,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "乾元二年（759）秋，杜甫弃华州司功参军携家西行至秦州，寓居三月，成《秦州杂诗二十首》。组诗以诗代简，第三、第五首均作于秦州期间，具体月日不可考。",
          "routeStop": {
@@ -70,6 +491,93 @@
           "stopPlace": "秦州"
          },
          "line": "南使宜天马，由来万匹强。浮云连阵没，秋草遍山长。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "襄阳",
+     "modern": "湖北襄阳",
+     "coord": [
+      112.121,
+      32.011
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "赠孟浩然",
+         "year": 738,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "《李白年表》系开元二十六年（738）游襄阳时作。孟浩然隐居鹿门山，诗称「吾爱孟夫子，风流天下闻」。另有系于开元十八年（730）或二十七年（739）者，故标「约」。",
+         "routeStop": null,
+         "line": "吾爱孟夫子，风流天下闻。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "与韩荆州书",
+         "year": 734,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "开元二十二年（734），李白于襄阳谒荆州长史兼襄州刺史韩朝宗，上此书求荐。文首「白闻天下谈士相聚而言曰」云云，是其干谒之作。",
+         "routeStop": null,
+         "line": "　　白闻天下谈士相聚而言曰：“生不用封万户侯，但愿一识韩荆州。”何令人之景慕，一",
+         "placeKind": "composed"
+        },
+        {
+         "title": "襄阳歌",
+         "year": 734,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "约开元二十二年（734），韩朝宗以荆州长史兼襄州刺史，李白往谒不遂，作此诗抒愤。另有系于开元十八年（730）者，两说并存，故标「约」。",
+         "routeStop": null,
+         "line": "落日欲没岘山西，倒著接蓠花下迷。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "东鲁",
+     "modern": "山东济宁·兖州",
+     "coord": [
+      116.78,
+      35.55
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "梦游天姥吟留别 / 梦游天姥山别东鲁诸公",
+         "year": 745,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "天宝三载（744）赐金放还后返东鲁，次年将南下吴越，别东鲁诸公而作。作年有 745（天宝四载）与 746（天宝五载）两说：河南大学文学院、百度百科取 745，陈才智《李白年表》系 746。取 745 并标「约」。",
+         "routeStop": null,
+         "line": "海客谈瀛洲，烟涛微茫信难求；",
+         "placeKind": "composed"
+        },
+        {
+         "title": "沙丘城下寄杜甫",
+         "year": 746,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "天宝五载（746）秋，李白卧病东鲁，怀念杜甫而作。陈才智《李白年表》系本年秋；沙丘城即兖州，李白寓家之地。",
+         "routeStop": null,
+         "line": "我来竟何事，高卧沙丘城。",
          "placeKind": "composed"
         }
        ]
@@ -91,6 +599,8 @@
         {
          "title": "嘲王历阳不肯饮酒",
          "year": 753,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "詹锳《李白诗文系年》系天宝十二载（753）初冬，李白南下宣城途经历阳，县令王某设宴而不饮，作此嘲之。安旗、薛天纬《李白年谱》同。",
          "routeStop": null,
@@ -100,44 +610,12 @@
         {
          "title": "赠历阳褚司马 时此公为稚子舞故作是诗",
          "year": 761,
+         "span": null,
+         "eraLabel": null,
          "conf": "circa",
          "basis": "约上元二年（761）冬，李白自当涂过江至历阳，雪后赴褚司马为父母所设寿宴，席上褚氏与幼子起舞，作此诗。年份据其行踪推定，非诗题自证，故标「约」。",
          "routeStop": null,
          "line": "北堂千万寿，侍奉有光辉。先同稚子舞，更著老莱衣。",
-         "placeKind": "composed"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "name": "宣城",
-     "modern": "宣城",
-     "coord": [
-      118.759,
-      30.94
-     ],
-     "poets": [
-      {
-       "name": "李白",
-       "personKey": "libai",
-       "poems": [
-        {
-         "title": "秋登宣城谢脁北楼",
-         "year": 753,
-         "conf": "disputed",
-         "basis": "天宝十二载（753）与十三载（754）秋，李白两度至宣城，此诗作于其中一年中秋后。具体年份不能定于一，取 753。",
-         "routeStop": null,
-         "line": "江城如画里，山晚望晴空。(山'晚', 一作：晓)",
-         "placeKind": "composed"
-        },
-        {
-         "title": "宣城见杜鹃花 / 子规",
-         "year": 755,
-         "conf": "disputed",
-         "basis": "裴斐《李白年谱简编》系天宝十四载（755）春在宣城作；薛天纬主张作于流放遇赦归来之后（约 761—762）。两说相隔六年，取裴说并标存疑。",
-         "routeStop": null,
-         "line": "蜀国曾闻子规鸟，宣城还见杜鹃花。 ",
          "placeKind": "composed"
         }
        ]
@@ -159,6 +637,8 @@
         {
          "title": "登岳阳楼",
          "year": 768,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "大历三年（768）冬，漂泊至岳州登楼作。通行系年，为杜甫晚年代表作。",
          "routeStop": {
@@ -178,6 +658,8 @@
         {
          "title": "与夏十二登岳阳楼",
          "year": 759,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "乾元二年（759）秋，流放夜郎途中遇赦东归，南游岳阳，与友人夏十二登楼作。岳阳市人民政府、岳阳日报、古文岛、百度百科并同。此诗是「岳阳楼」之名现存最早、最明确的诗题出处，与杜甫 768 年《登岳阳楼》相隔九年。",
          "routeStop": null,
@@ -203,6 +685,8 @@
         {
          "title": "茅屋为秋风所破歌",
          "year": 761,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "上元二年（761）八月，成都浣花溪草堂为秋风所破而作。古诗文网创作背景、四川省情网、中国新闻网、中国孔子网并同；草堂建于 760 年春，诗作于次年秋。",
          "routeStop": {
@@ -216,6 +700,8 @@
         {
          "title": "蜀相",
          "year": 760,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "上元元年（760）春，初至成都游武侯祠作。四川省情网等明确系于成都；注意本诗虽咏诸葛亮，作者为杜甫，不可系于诸葛亮行迹。",
          "routeStop": {
@@ -224,40 +710,6 @@
           "stopPlace": "成都"
          },
          "line": "丞相祠堂何处寻，锦官城外柏森森。",
-         "placeKind": "composed"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "name": "江夏",
-     "modern": "湖北武汉武昌",
-     "coord": [
-      114.31,
-      30.55
-     ],
-     "poets": [
-      {
-       "name": "李白",
-       "personKey": "libai",
-       "poems": [
-        {
-         "title": "黄鹤楼送孟浩然之广陵",
-         "year": 730,
-         "conf": "exact",
-         "basis": "开元十八年（730）三月，送孟浩然东下广陵，作于江夏黄鹤楼。湖北省文明网、襄阳市文旅局、新民晚报等均据此说；此前 727 年李白方寓居安陆，本诗不作于安陆。",
-         "routeStop": null,
-         "line": "故人西辞黄鹤楼，烟花三月下扬州。",
-         "placeKind": "composed"
-        },
-        {
-         "title": "赠从弟南平太守之遥二首",
-         "year": 759,
-         "conf": "exact",
-         "basis": "乾元二年（759）遇赦东归，与从弟李之遥相遇于江夏，别后赠此。《全唐诗》题下自注「时因饮酒过度贬武陵，后诗故赠」。",
-         "routeStop": null,
-         "line": "少年不得意，落拓无安居。",
          "placeKind": "composed"
         }
        ]
@@ -279,6 +731,8 @@
         {
          "title": "春夜洛城闻笛 / 春夜洛阳城闻笛",
          "year": 744,
+         "span": null,
+         "eraLabel": null,
          "conf": "circa",
          "basis": "约天宝三载（744）客居洛阳时作。另有系于开元二十三年（735）者，两说并存，故标 circa；地点洛阳无异议。",
          "routeStop": {
@@ -298,10 +752,50 @@
         {
          "title": "忆江南三首",
          "year": 837,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "约开成二年（837）初夏作于洛阳。白居易晚年定居洛阳，追忆杭、苏旧游而成。诗库另收《忆江南·江南好》《忆江南词三首》为同组异题，暂未重复入表。",
          "routeStop": null,
          "line": "江南好，风景旧曾谙；日出江花红胜火，春来江水绿如蓝。能不忆江南？",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "秋浦",
+     "modern": "安徽池州·贵池",
+     "coord": [
+      117.491,
+      30.665
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "秋浦歌十七首·其十四",
+         "year": 754,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "「白发三千丈，缘愁似个长」一首，属《秋浦歌十七首》组诗，与组诗同时作于 754 年秋浦。",
+         "routeStop": null,
+         "line": "炉火照天地，红星乱紫烟。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "秋浦歌十七首",
+         "year": 754,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "天宝十三载（754）游秋浦作，组诗十七首写秋浦山川风物与客愁。题中「秋浦」即唐池州秋浦县（今贵池），李白多次往来，具体月份不可考，标「约」。",
+         "routeStop": null,
+         "line": "秋浦长似秋，萧条使人愁。",
          "placeKind": "composed"
         }
        ]
@@ -323,6 +817,8 @@
         {
          "title": "渡荆门送别",
          "year": 725,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "开元十三年（725）出蜀至荆门山外，楚地初游时作，与《峨眉山月歌》同一次出蜀行程。通行系年。",
          "routeStop": {
@@ -336,6 +832,8 @@
         {
          "title": "秋下荆门",
          "year": 725,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "开元十三年（725）秋，李白初出蜀，舟过荆门山作。裴斐《李白年谱简编》系于本年。",
          "routeStop": {
@@ -344,40 +842,6 @@
           "stopPlace": "荆门"
          },
          "line": "霜落荆门江树空，布帆无恙挂秋风。",
-         "placeKind": "composed"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "name": "襄阳",
-     "modern": "襄阳",
-     "coord": [
-      112.121,
-      32.011
-     ],
-     "poets": [
-      {
-       "name": "李白",
-       "personKey": "libai",
-       "poems": [
-        {
-         "title": "与韩荆州书",
-         "year": 734,
-         "conf": "exact",
-         "basis": "开元二十二年（734），李白于襄阳谒荆州长史兼襄州刺史韩朝宗，上此书求荐。文首「白闻天下谈士相聚而言曰」云云，是其干谒之作。",
-         "routeStop": null,
-         "line": "　　白闻天下谈士相聚而言曰：“生不用封万户侯，但愿一识韩荆州。”何令人之景慕，一",
-         "placeKind": "composed"
-        },
-        {
-         "title": "襄阳歌",
-         "year": 734,
-         "conf": "circa",
-         "basis": "约开元二十二年（734），韩朝宗以荆州长史兼襄州刺史，李白往谒不遂，作此诗抒愤。另有系于开元十八年（730）者，两说并存，故标「约」。",
-         "routeStop": null,
-         "line": "落日欲没岘山西，倒著接蓠花下迷。",
          "placeKind": "composed"
         }
        ]
@@ -399,6 +863,8 @@
         {
          "title": "登金陵凤凰台",
          "year": 747,
+         "span": null,
+         "eraLabel": null,
          "conf": "disputed",
          "basis": "系年有三说：天宝六载（747）赐金还山后南游金陵、天宝十三载（754）、流放夜郎遇赦后。通行取 747，然异说未能排除，故标存疑。",
          "routeStop": null,
@@ -408,58 +874,12 @@
         {
          "title": "金陵酒肆留别",
          "year": 726,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "开元十四年（726）春，李白自金陵将赴扬州，友人饯行于酒肆，作此留别。《李白年谱》与南京地方志并同。",
          "routeStop": null,
          "line": "风吹柳花满店香，吴姬压酒唤客尝。(劝客 一作：唤客)",
-         "placeKind": "composed"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "name": "长安",
-     "modern": "陕西西安",
-     "coord": [
-      108.941,
-      34.341
-     ],
-     "poets": [
-      {
-       "name": "杜甫",
-       "personKey": "dufu",
-       "poems": [
-        {
-         "title": "春望",
-         "year": 757,
-         "conf": "exact",
-         "basis": "至德二载（757）春，陷居长安时作。通行系年，与「国破山河在」的安史之乱背景相合。",
-         "routeStop": {
-          "key": "dufu",
-          "stopYear": 746,
-          "stopPlace": "长安"
-         },
-         "line": "国破山河在，城春草木深。",
-         "placeKind": "composed"
-        }
-       ]
-      },
-      {
-       "name": "李白",
-       "personKey": "libai",
-       "poems": [
-        {
-         "title": "南陵别儿童入京",
-         "year": 742,
-         "conf": "exact",
-         "basis": "天宝元年（742）奉诏入京，自南陵别家而作。通行系年，与《旧唐书·李白传》天宝初待诏翰林相合。",
-         "routeStop": {
-          "key": "libai",
-          "stopYear": 742,
-          "stopPlace": "长安"
-         },
-         "line": "白酒新熟山中归，黄鸡啄黍秋正肥。",
          "placeKind": "composed"
         }
        ]
@@ -481,6 +901,8 @@
         {
          "title": "登高",
          "year": 767,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "大历二年（767）秋夔州作。仇兆鳌《杜诗详注》系于夔州；朱东润《中国历代文学作品选》、顾青《唐诗三百首》、邓魁英聂石樵《杜甫选集》并同。作于重阳节当日之说有争议（杨秋荣等主张深秋而非重九），年份无异议。",
          "routeStop": {
@@ -510,10 +932,43 @@
         {
          "title": "太原早秋",
          "year": 735,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "开元二十三年（735）五月，李白与元演越太行游太原；七月秋风起，作此诗。陈才智《李白年表》系于本年，并及《秋日于太原南栅饯……序》。",
          "routeStop": null,
          "line": "岁落众芳歇，时当大火流。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "安陆",
+     "modern": "湖北安陆",
+     "coord": [
+      113.69,
+      31.26
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "春夜宴桃李园序 / 春夜宴从弟桃花园序",
+         "year": 737,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "《李白年表》系于开元二十五年（737）闲居安陆时，「或作于此年」。文中「会桃花之芳园，序天伦之乐事」写春夜宴集，年份据行迹推定，标「约」。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 727,
+          "stopPlace": "安陆"
+         },
+         "line": "　　夫天地者，万物之逆旅也；光阴者，百代之过客也。而浮生若梦，为欢几何？古人秉烛",
          "placeKind": "composed"
         }
        ]
@@ -535,10 +990,70 @@
         {
          "title": "宣州谢脁楼饯别校书叔云",
          "year": 753,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "天宝十二载（753）秋游宣城，与李云（一说李华）登谢朓楼宴别作。宣城市委党史地方志室、香港教育局中国语文教材、百度百科并系于 753 年秋。送别对象有李云/李华两说（此诗一作《陪侍御叔华登楼歌》），年份与地点无异议。题中「脁」为「朓」的异体写法，诗库沿用源数据字形。",
          "routeStop": null,
          "line": "弃我去者，昨日之日不可留；",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "幽州",
+     "modern": "北京",
+     "coord": [
+      116.401,
+      39.901
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "北风行",
+         "year": 752,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "天宝十一载（752）冬李白北上幽州，欲立功边塞，见边地征战之苦而作。《李白年表》系本年十月抵幽州，此诗为幽州时期作品；具体月日无自证，标「约」。",
+         "routeStop": null,
+         "line": "烛龙栖寒门，光曜犹旦开。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "当涂",
+     "modern": "安徽马鞍山·当涂",
+     "coord": [
+      118.49,
+      31.55
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "望天门山",
+         "year": 725,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "开元十三年（725）春夏之交，李白初出巴蜀、乘舟赴江东，过天门山时作。安旗《李白全集编年注释》、郁贤皓《李白选集》并系于本年；天门山在当涂与和县之间，诗题即自述其地。",
+         "routeStop": {
+          "key": "libai",
+          "stopYear": 762,
+          "stopPlace": "当涂"
+         },
+         "line": "天门中断楚江开，碧水东流至此回。",
          "placeKind": "composed"
         }
        ]
@@ -560,6 +1075,8 @@
         {
          "title": "闻王昌龄左迁龙标遥有此寄",
          "year": 749,
+         "span": null,
+         "eraLabel": null,
          "conf": "disputed",
          "basis": "王昌龄自江宁丞贬龙标尉，李白在扬州闻讯寄此。年份有天宝八载（749）与十二载（753）两说，取前说。",
          "routeStop": {
@@ -589,6 +1106,8 @@
         {
          "title": "钱塘湖春行",
          "year": 823,
+         "span": null,
+         "eraLabel": null,
          "conf": "circa",
          "basis": "长庆二年（822）十月白居易到杭州刺史任，诗写西湖初春，当作于次年（823）春。年份据仕履推定，非诗题自证。",
          "routeStop": null,
@@ -614,6 +1133,8 @@
         {
          "title": "闻官军收河南河北",
          "year": 763,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "宝应二年（763）春，流寓梓州闻安史之乱平定而作。中国新闻网《杜甫与蜀中草堂》等明确系于梓州。",
          "routeStop": {
@@ -643,6 +1164,8 @@
         {
          "title": "琵琶行 / 琵琶引",
          "year": 816,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "序自记「元和十年，予左迁九江郡司马。明年秋，送客湓浦口」，元和十一年即 816 年秋。按表内「江州」另有重庆江北之别，此处取唐江州治浔阳（今九江）。",
          "routeStop": null,
@@ -668,6 +1191,8 @@
         {
          "title": "望岳",
          "year": 736,
+         "span": null,
+         "eraLabel": null,
          "conf": "circa",
          "basis": "约开元二十四年（736）漫游齐赵时遥望泰山作，杜甫时年二十四五岁。主流系于 736（古诗文网、中国新闻网、中国侨网）；亦有系于开元二十八年（740）者，故标 circa。注意诗为「望」岳，非登顶。",
          "routeStop": {
@@ -676,6 +1201,33 @@
           "stopPlace": "泰山"
          },
          "line": "岱宗夫如何？齐鲁青未了。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "泾县",
+     "modern": "安徽宣城·泾县",
+     "coord": [
+      118.42,
+      30.69
+     ],
+     "poets": [
+      {
+       "name": "李白",
+       "personKey": "libai",
+       "poems": [
+        {
+         "title": "赠汪伦",
+         "year": 755,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "天宝十四载（755），李白自秋浦往游泾县桃花潭，临别赠汪伦。宋本《李太白文集》题下注「白游泾县桃花潭，村人汪伦常酝美酒以待白」。另有一说系于天宝十一载（752）自梁园南下宣城途中，通行仍取 755。",
+         "routeStop": null,
+         "line": "李白乘舟将欲行，忽闻岸上踏歌声。",
          "placeKind": "composed"
         }
        ]
@@ -697,6 +1249,8 @@
         {
          "title": "峨眉山月歌",
          "year": 724,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "开元十二年（724）秋，初离蜀地、舟行下渝州途中作。华龙网、中国青年作家报、中国社会科学网、南方文化并同。",
          "routeStop": {
@@ -726,6 +1280,8 @@
         {
          "title": "早发白帝城 / 白帝下江陵",
          "year": 759,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "乾元二年（759）春，流放夜郎途中遇赦，自白帝城放舟东下江陵时作。通行系年，与李白行迹「759 白帝城」节点相合。",
          "routeStop": {
@@ -755,6 +1311,8 @@
         {
          "title": "长恨歌",
          "year": 806,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元和元年（806）十二月，白居易任盩厔县尉，与陈鸿、王质夫同游仙游寺，话及玄宗杨妃事而作。陈鸿《长恨歌传》记其始末。",
          "routeStop": null,
@@ -780,6 +1338,8 @@
         {
          "title": "下终南山过斛斯山人宿置酒",
          "year": 731,
+         "span": null,
+         "eraLabel": null,
          "conf": "circa",
          "basis": "约开元十九年（731），李白下终南山、过斛斯山人隐居留宿作。陈才智《李白年表》系于本年，另有系于开元二十年者。",
          "routeStop": null,
@@ -813,6 +1373,8 @@
         {
          "title": "念奴娇·赤壁怀古",
          "year": 1082,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "傅藻《东坡纪年录》系元丰五年（1082）七月既望泛舟赤壁后作；王文诰《苏诗总案》主张元丰四年（1081）十月，今学界多从元丰五年说。年份取通行说，异说并存。",
          "routeStop": {
@@ -826,6 +1388,8 @@
         {
          "title": "记承天寺夜游 / 记承天夜游",
          "year": 1083,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "文首「元丰六年十月十二日夜」自注年月日。与张怀民步于中庭，作于黄州。",
          "routeStop": {
@@ -839,6 +1403,8 @@
         {
          "title": "定风波·莫听穿林打叶声",
          "year": 1082,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰五年（1082）三月七日，黄州沙湖道中遇雨作，词前小序自记时日。",
          "routeStop": {
@@ -852,6 +1418,8 @@
         {
          "title": "前赤壁赋",
          "year": 1082,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰五年（1082）七月既望（十六日），与客泛舟黄州赤壁之下作。赋首「壬戌之秋，七月既望」自证。",
          "routeStop": {
@@ -865,6 +1433,8 @@
         {
          "title": "卜算子·黄州定慧院寓居作",
          "year": 1080,
+         "span": null,
+         "eraLabel": null,
          "conf": "circa",
          "basis": "约元丰三年（1080）初贬黄州、寓定慧院时作。具体年份有元丰三年前后异说，故标 circa；地点黄州无异议。",
          "routeStop": {
@@ -878,6 +1448,8 @@
         {
          "title": "西江月·世事一场大梦",
          "year": 1081,
+         "span": null,
+         "eraLabel": null,
          "conf": "disputed",
          "basis": "系年三说：《苏东坡年谱》系元丰四年（1081）八月黄州；通行多系元丰六年（1083）中秋黄州；另有系绍圣四年（1097）儋州者。取年谱说，然未成定论。",
          "routeStop": {
@@ -891,6 +1463,8 @@
         {
          "title": "临江仙·夜饮东坡醒复醉",
          "year": 1083,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰六年（1083）四月作。词写夜饮东坡、三更归临皋，家童熟睡而倚杖听江声。据《苏东坡年谱》系四月。",
          "routeStop": {
@@ -904,6 +1478,8 @@
         {
          "title": "海棠",
          "year": 1080,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰三年（1080）三月作。苏轼二月到黄州寓定惠院，见定惠院东海棠而赋，「嫣然一笑竹篱间」即其地。据《苏东坡年谱》系三月。",
          "routeStop": {
@@ -917,6 +1493,8 @@
         {
          "title": "后赤壁赋",
          "year": 1082,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰五年（1082）十月之望（十五日），自雪堂步归临皋、再游赤壁后作。赋首「是岁十月之望」自证。",
          "routeStop": {
@@ -930,6 +1508,8 @@
         {
          "title": "水调歌头·黄州快哉亭赠张偓佺",
          "year": 1083,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰六年（1083），张怀民于江上筑亭，苏轼命名「快哉亭」并赋此词。月份有异说：通行作十一月，朱孝臧校《东坡乐府》引王案作「癸亥六月」。",
          "routeStop": {
@@ -943,6 +1523,8 @@
         {
          "title": "水龙吟·黄州梦过栖霞楼",
          "year": 1082,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "词序自记「元丰五年，余谪居黄。正月十七日，梦扁舟渡江……觉而异之，乃作此词」，年月日俱在序中。",
          "routeStop": {
@@ -956,6 +1538,8 @@
         {
          "title": "南乡子·重九涵辉楼呈徐君猷",
          "year": 1081,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰四年（1081）九月九日与徐君猷会于栖霞楼（涵辉楼）作，据《苏东坡年谱》系九月。",
          "routeStop": {
@@ -969,6 +1553,8 @@
         {
          "title": "少年游·端午赠黄守徐君猷",
          "year": 1081,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰四年（1081）五月端午作。徐君猷（徐大受）1080 年八月接任黄州守，词题「赠黄守」自述其地其时。",
          "routeStop": {
@@ -982,6 +1568,8 @@
         {
          "title": "五禽言五首，并叙 其二",
          "year": 1080,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰三年（1080）四月游武昌时作，据《苏东坡年谱》系四月。组诗借禽言写黄州风土。",
          "routeStop": {
@@ -1011,6 +1599,8 @@
         {
          "title": "饮湖上初晴后雨二首·其二",
          "year": 1073,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "熙宁六年（1073）通判杭州时作。前一首有「朝曦迎客艳重冈」，与此首同次西湖晴雨之游。",
          "routeStop": {
@@ -1024,6 +1614,8 @@
         {
          "title": "六月二十七日望湖楼醉书",
          "year": 1072,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "诗题自注月日。熙宁五年（1072）六月二十七日，通判杭州时游西湖、醉书于望湖楼，原五首。",
          "routeStop": {
@@ -1037,6 +1629,8 @@
         {
          "title": "赠刘景文",
          "year": 1090,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元祐五年（1090）初冬知杭州时作，赠两浙兵马都监刘季孙（字景文）。「荷尽」「菊残」「橙黄橘绿」正初冬物候。",
          "routeStop": {
@@ -1050,6 +1644,8 @@
         {
          "title": "南乡子·和杨元素时移守密州",
          "year": 1074,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "熙宁七年（1074）九月，苏轼由杭州通判移知密州，杨绘（元素）饯别于西湖，席上唱和此词。词题「时移守密州」指去向，写作地是杭州。",
          "routeStop": {
@@ -1063,6 +1659,8 @@
         {
          "title": "八声甘州·寄参寥子",
          "year": 1091,
+         "span": null,
+         "eraLabel": null,
          "conf": "circa",
          "basis": "元祐六年（1091）三月以翰林学士承旨召还，离杭州前寄参寥子（道潜）。词中「问钱塘江上」「记取西湖西畔」自述其地，月份据行迹推定。",
          "routeStop": {
@@ -1076,6 +1674,8 @@
         {
          "title": "浣溪沙·送梅庭老赴上党学官",
          "year": 1073,
+         "span": null,
+         "eraLabel": null,
          "conf": "disputed",
          "basis": "诸本多不编年（朱祖谋、龙榆生均付阙）。一说熙宁六年（1073）二月作于杭州，据「时平」与通判杭州时势；另一说元丰元年（1078），然是年苏轼在徐州，与「送于杭州」不合。年份存疑，取前说。",
          "routeStop": {
@@ -1089,6 +1689,8 @@
         {
          "title": "虞美人·有美堂赠述古",
          "year": 1074,
+         "span": null,
+         "eraLabel": null,
          "conf": "circa",
          "basis": "述古即陈襄，熙宁七年（1074）罢杭州知州，苏轼于有美堂饯别。词题「有美堂」自述其地，月份无考。",
          "routeStop": {
@@ -1102,6 +1704,8 @@
         {
          "title": "江城子·孤山竹阁送述古",
          "year": 1074,
+         "span": null,
+         "eraLabel": null,
          "conf": "circa",
          "basis": "与《虞美人·有美堂赠述古》同时，熙宁七年（1074）送陈襄离杭。孤山竹阁在西湖孤山。",
          "routeStop": {
@@ -1131,6 +1735,8 @@
         {
          "title": "浣溪沙·簌簌衣巾落枣花",
          "year": 1078,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "词序「徐门石潭谢雨，道上作五首」，此其四。元丰元年（1078）初夏，徐州旱后谢雨途中作。",
          "routeStop": null,
@@ -1140,6 +1746,8 @@
         {
          "title": "阳关曲·中秋月",
          "year": 1077,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "词题「中秋作」自述节令。熙宁十年（1077）中秋，苏辙送至徐州、同赏月华后离去，兄弟七年来首次同度中秋。",
          "routeStop": null,
@@ -1149,6 +1757,8 @@
         {
          "title": "水调歌头·安石在东海",
          "year": 1077,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "词序自记「余去岁在东武（密州），作《水调歌头》以寄子由。今年子由相从彭门百余日」，彭门即徐州，故系熙宁十年（1077）。",
          "routeStop": null,
@@ -1158,6 +1768,8 @@
         {
          "title": "东栏梨花",
          "year": 1077,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "熙宁十年（1077）春到徐州任后作，为《和孔密州五绝》之一。孔密州即接任密州的孔宗翰。",
          "routeStop": null,
@@ -1167,6 +1779,8 @@
         {
          "title": "永遇乐·彭城夜宿燕子楼",
          "year": 1078,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰元年（1078）知徐州时，夜宿燕子楼梦关盼盼而作。词题「彭城夜宿燕子楼」自述其地。",
          "routeStop": null,
@@ -1176,6 +1790,8 @@
         {
          "title": "江神子·恨别",
          "year": 1079,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "即《江城子·别徐州》。元丰二年（1079）三月罢徐州知州改知湖州，离任时作；词中「隋堤三月水溶溶」「回首彭城」与行迹、时令并合。",
          "routeStop": null,
@@ -1185,6 +1801,8 @@
         {
          "title": "《虔州八境图》八首",
          "year": 1078,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰元年（1078）二月，孔宗翰于彭城出示《虔州八境图》求题，苏轼据图作诗八首并序。绍圣元年（1094）南迁过虔州登八境台，另作《八境图后序》，后序非此组诗。题中「虔州」是图所绘之地，非写作地。",
          "routeStop": null,
@@ -1210,6 +1828,8 @@
         {
          "title": "水调歌头·明月几时有",
          "year": 1076,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "熙宁九年（1076）中秋作于密州，词前小序「丙辰中秋」自证干支。行迹节点记为 1075 年（到任之年），词不作于该年。",
          "routeStop": {
@@ -1223,6 +1843,8 @@
         {
          "title": "江城子·乙卯正月二十日夜记梦",
          "year": 1075,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "词题「乙卯」自注年份，乙卯即熙宁八年（1075）。是年正月二十日夜梦亡妻王弗，作于密州。「十年生死」与王弗卒于治平二年（1065）正合。",
          "routeStop": {
@@ -1236,6 +1858,8 @@
         {
          "title": "江城子·密州出猎",
          "year": 1075,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "熙宁八年（1075）知密州时出猎作，与行迹「1075 密州」节点相合。通行系年。",
          "routeStop": {
@@ -1249,6 +1873,8 @@
         {
          "title": "望江南·超然台作",
          "year": 1076,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "熙宁九年（1076）暮春登密州超然台作。台为熙宁八年修葺、苏辙命名，取《老子》「燕处超然」之义。词中「新火试新茶」应寒食后。",
          "routeStop": {
@@ -1262,6 +1888,8 @@
         {
          "title": "江城子·前瞻马耳九仙山",
          "year": 1075,
+         "span": null,
+         "eraLabel": null,
          "conf": "circa",
          "basis": "马耳山、九仙山皆在密州境内，词写密州出猎登览。熙宁八年（1075）秋与《江城子·密州出猎》前后作，具体月日无自证，故标「约」。",
          "routeStop": {
@@ -1291,6 +1919,8 @@
         {
          "title": "罢徐州，往南京，马上走笔寄子由五首 其三",
          "year": 1079,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰二年（1079）三月，苏轼罢徐州知州改知湖州，行经南京（应天府，今商丘），马上作此寄苏辙。组诗共五首，此其三。注意北宋「南京应天府」治今商丘，非今南京。",
          "routeStop": null,
@@ -1300,6 +1930,8 @@
         {
          "title": "南都妙峰亭",
          "year": 1085,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰八年（1085）二月自黄州赴汝州途经商丘（南京应天府），应知府王胜之邀为妙峰亭题额并赋此诗。",
          "routeStop": null,
@@ -1325,6 +1957,8 @@
         {
          "title": "浣溪沙·细雨斜风作晓寒",
          "year": 1085,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "词序「元丰七年十二月二十四日，从泗州刘倩叔游南山」自注年月日与地。",
          "routeStop": null,
@@ -1334,6 +1968,8 @@
         {
          "title": "浣溪沙·细雨斜风作晓寒",
          "year": 1085,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "词序「元丰七年十二月二十四日，从泗州刘倩叔游南山」自注年月日与地。",
          "routeStop": null,
@@ -1359,6 +1995,8 @@
         {
          "title": "六月二十日夜渡海",
          "year": 1100,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元符三年（1100）六月二十日夜渡琼州海峡北归时作。中国作家网、眉山三苏祠博物馆、湛江日报、学习强国并同；非 1097 年贬谪儋州时所作。",
          "routeStop": null,
@@ -1368,6 +2006,8 @@
         {
          "title": "六月二十日夜渡海",
          "year": 1100,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元符三年（1100）六月二十日夜渡琼州海峡北归时作。中国作家网、眉山三苏祠博物馆、湛江日报、学习强国并同；非 1097 年贬谪儋州时所作。",
          "routeStop": null,
@@ -1393,6 +2033,8 @@
         {
          "title": "浣溪沙·游蕲水清泉寺",
          "year": 1082,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰五年（1082）三月，苏轼因病至蕲水求医，游清泉寺，见兰溪水西流而作。词序自述其地。",
          "routeStop": null,
@@ -1402,6 +2044,8 @@
         {
          "title": "西江月·顷在黄州",
          "year": 1082,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "孔凡礼《苏轼年谱》系元丰五年（1082）三月。词序自述春夜行蕲水中、醉卧溪桥，题于桥柱。蕲水即今浠水，宋属蕲州，与黄州相邻。",
          "routeStop": null,
@@ -1427,6 +2071,8 @@
         {
          "title": "行香子·过七里濑",
          "year": 1073,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "熙宁六年（1073）春二月，苏轼巡查富阳、泛舟富春江过七里濑作。",
          "routeStop": null,
@@ -1452,6 +2098,8 @@
         {
          "title": "蝶恋花·京口得乡书",
          "year": 1074,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "熙宁七年（1074）春，苏轼在润州京口收到家乡来书，作此词。京口即润州治所，两地同城。",
          "routeStop": null,
@@ -1477,6 +2125,8 @@
         {
          "title": "喜雨亭记",
          "year": 1061,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "嘉祐六年（1061）任凤翔府签判时作。文体为「记」而非诗，收入诗库时沿用了源数据的分类，此处照录以便与地图上的凤翔节点对应。",
          "routeStop": {
@@ -1506,6 +2156,8 @@
         {
          "title": "自题金山画像",
          "year": 1101,
+         "span": null,
+         "eraLabel": null,
          "conf": "circa",
          "basis": "建中靖国元年（1101）北归途中过金山寺题像，同年卒于常州。题壁之年通行作 1101，具体月日有异说，故标 circa。",
          "routeStop": {
@@ -1535,6 +2187,8 @@
         {
          "title": "题西林壁",
          "year": 1084,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元丰七年（1084）由黄州量移汝州，途经庐山游西林寺题壁。通行系年。",
          "routeStop": null,
@@ -1560,6 +2214,8 @@
         {
          "title": "惠州一绝 / 食荔枝",
          "year": 1096,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "绍圣三年（1096）四月，惠州知州詹范邀苏轼至梌山太守东堂，啖陈尧佐手植「将军树」荔枝，作《食荔支》二首，此其二。诗引自述「今岁大熟」云云。",
          "routeStop": {
@@ -1589,6 +2245,8 @@
         {
          "title": "临江仙·夜到扬州席上作",
          "year": 1091,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "元祐六年（1091）四月，苏轼自杭州召还赴京，途过扬州，友人设宴，作于席上。旧说多误系熙宁七年，按其仕履与词中「衰容」不合。",
          "routeStop": null,
@@ -1614,6 +2272,8 @@
         {
          "title": "少年游·润州作",
          "year": 1074,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "熙宁七年（1074）三月底四月初，苏轼以杭州通判赈济灾民至润州，作此词寄内。孔凡礼《苏轼年谱》编为熙宁七年四月。词题「润州作」自述其地。",
          "routeStop": null,
@@ -1639,6 +2299,8 @@
         {
          "title": "和子由渑池怀旧",
          "year": 1061,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "嘉祐六年（1061）冬，苏轼赴凤翔府签判任，与苏辙别于郑州、途经渑池，和其《怀渑池寄子瞻兄》而作。诗中原注「往岁马死于二陵，骑驴至渑池」。",
          "routeStop": null,
@@ -1664,6 +2326,8 @@
         {
          "title": "石钟山记",
          "year": 1084,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "文末「元丰七年六月丁丑」自注年月日。苏轼由黄州移汝州途中送长子苏迈赴德兴尉，过湖口游石钟山而作。",
          "routeStop": null,
@@ -1689,6 +2353,8 @@
         {
          "title": "南歌子",
          "year": 1079,
+         "span": null,
+         "eraLabel": null,
          "conf": "circa",
          "basis": "元丰二年（1079）四月到湖州任后作，写湖州溪山风物。词牌下单题，无年月自证，据仕履系本年。",
          "routeStop": {
@@ -1718,6 +2384,8 @@
         {
          "title": "岳阳楼记",
          "year": 1046,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "庆历六年（1046）九月十五日作于邓州花洲书院。范仲淹未曾亲至岳阳，据滕子京所寄《洞庭秋晚图》与《求记书》成文——题中地名是所记之地，不是写作地。",
          "routeStop": null,
@@ -1751,6 +2419,8 @@
         {
          "title": "南乡子·登京口北固亭有怀",
          "year": 1204,
+         "span": null,
+         "eraLabel": null,
          "conf": "disputed",
          "basis": "约作于嘉泰四年（1204）或开禧元年（1205）知镇江府时，两说并存。取 1204。",
          "routeStop": null,
@@ -1760,6 +2430,8 @@
         {
          "title": "永遇乐·京口北固亭怀古",
          "year": 1205,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "开禧元年（1205），辛弃疾六十六岁知镇江府，登北固亭作。词中「四十三年」自 1162 年南归数起，至 1205 年正合，可与仕履互证。",
          "routeStop": null,
@@ -1785,6 +2457,8 @@
         {
          "title": "水龙吟·登建康赏心亭",
          "year": 1174,
+         "span": null,
+         "eraLabel": null,
          "conf": "circa",
          "basis": "淳熙元年（1174）在建康任江东安抚司参议官时作，是年秋后离建康赴临安。具体月份不可考，故标「约」。",
          "routeStop": null,
@@ -1794,6 +2468,8 @@
         {
          "title": "太常引·建康中秋夜为吕叔潜赋",
          "year": 1174,
+         "span": null,
+         "eraLabel": null,
          "conf": "circa",
          "basis": "词题「建康中秋」自述其地与节令；辛弃疾 1174 年在建康，故系于本年中秋。",
          "routeStop": null,
@@ -1819,6 +2495,8 @@
         {
          "title": "满江红·写怀",
          "year": 1134,
+         "span": null,
+         "eraLabel": null,
          "conf": "disputed",
          "basis": "作者与系年皆有争议：余嘉锡、夏承焘疑为明人拟托（宋元载籍不见，始见于明景泰间）；邓广铭、王曾瑜力主岳飞所作，王曾瑜系于绍兴四年（1134）克复襄汉、升节度使之后。此处从王说取 1134 与鄂州，然两说未决，标存疑。",
          "routeStop": null,
@@ -1834,6 +2512,8 @@
         {
          "title": "摸鱼儿·更能消几番风雨",
          "year": 1179,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "词序自记「淳熙己亥，自湖北漕移湖南，同官王正之置酒小山亭，为赋」。淳熙己亥即 1179 年，时在湖北转运副使任上，治所鄂州。",
          "routeStop": null,
@@ -1867,6 +2547,8 @@
         {
          "title": "正气歌",
          "year": 1281,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "至元十八年（1281）夏，囚于大都狱中二年，援孟子「浩然之气」自励而作。诗序自述土室环境。",
          "routeStop": null,
@@ -1892,6 +2574,8 @@
         {
          "title": "过零丁洋",
          "year": 1279,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "祥兴二年（1279）正月，文天祥被俘后押解北上，过零丁洋（今珠江口伶仃洋）时作。元军逼其招降张世杰，遂书此诗以明志。",
          "routeStop": null,
@@ -1925,6 +2609,8 @@
         {
          "title": "忆秦娥·娄山关",
          "year": 1935,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "1935 年 2 月，红军二渡赤水再取娄山关后作。",
          "routeStop": null,
@@ -1950,6 +2636,8 @@
         {
          "title": "沁园春·雪",
          "year": 1936,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "1936 年 2 月，率红军东征至陕北延长，准备东渡黄河时遇大雪而作。",
          "routeStop": null,
@@ -1975,6 +2663,8 @@
         {
          "title": "沁园春·长沙",
          "year": 1925,
+         "span": null,
+         "eraLabel": null,
          "conf": "exact",
          "basis": "1925 年晚秋，毛泽东自韶山赴广州主持农民运动讲习所，途经长沙重游橘子洲而作。",
          "routeStop": null,
