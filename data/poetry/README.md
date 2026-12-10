@@ -17,8 +17,13 @@
 | `js/poetry_lines.js` | 生成物：正文（约 848 KB，打开诗卡才加载） |
 | `js/poetry_notes_index.js` | 生成物：注疏清单（62 KB，首次开诗卡才加载） |
 | `js/notes/nN-<hash>.js` | 生成物：注疏分块（14 块 / 7.6 MB，按块加载） |
+| `data/poetry/prose-seed.json` | 古文策展清单（122 条；optional＝源库确无，缺失不阻断） |
+| `js/prose_index.js` | 生成物：古文目录（101 篇 / 24 KB，随诗库索引预取） |
+| `js/prose_body.js` | 生成物：古文正文与注疏（836 KB，点开某篇才取） |
 | `scripts/build_poetry.js` | 构建器：诗库 → 索引 + 正文 |
 | `scripts/build_poetry_notes.js` | 构建器：诗库 → 注疏清单 + 分块（注释/译文/赏析） |
+| `scripts/build_prose.js` | 构建器：全库 + 策展清单 → 古文目录 + 正文 |
+| `scripts/sync_poem_keys.js` | 把系年表与诗库 id 对上（poemKey 外键），缺失即报错 |
 | `scripts/build_place_chain.js` | 构建器：索引 + 系年表 → 地点链 |
 | `scripts/audit_poetry_chronology.js` | 核对器：校验已核条目、输出待核清单 |
 | `docs/poetry.md` | 设计说明、字段格式、性能与限制 |
@@ -83,6 +88,8 @@ node scripts/audit_poetry_chronology.js --strict
 # 4. 重建与出链
 node scripts/build_poetry.js
 node scripts/build_poetry_notes.js      # 注疏清单 + 分块（改了源诗库才需要）
+node scripts/build_prose.js             # 古文目录 + 正文（改了 prose-seed 才需要）
+node scripts/sync_poem_keys.js          # 系年表补 poemKey；新增条目后必跑
 node scripts/build_place_chain.js
 node scripts/sync_version.js
 ```
@@ -97,6 +104,7 @@ node scripts/sync_version.js
 | +1 | 人物档案有生卒（可做上下界校验） |
 
 当前：高可核 6 首（均因系年无定论暂缓）、中可核 258 首、其余 9,604 首仅能按朝代归类。
+古文 101 篇另有目录（`js/prose_index.js`），其中 8 篇复用本表获得编年。
 
 ## 修改守则
 

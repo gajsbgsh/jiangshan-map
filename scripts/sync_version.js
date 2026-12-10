@@ -64,6 +64,9 @@ const LAZY_ATTR_ASSETS = [
   { attr: 'data-v-poetry', datasetKey: 'vPoetry', relPath: 'js/poetry_index.js' },
   { attr: 'data-v-poetry-lines', datasetKey: 'vPoetryLines', relPath: 'js/poetry_lines.js' },
   { attr: 'data-v-poetry-notes', datasetKey: 'vPoetryNotesIndex', relPath: 'js/poetry_notes_index.js' },
+  { attr: 'data-v-poem-detail', datasetKey: 'vPoemDetail', relPath: 'js/atlas_poem_detail.js' },
+  { attr: 'data-v-prose', datasetKey: 'vProse', relPath: 'js/prose_index.js' },
+  { attr: 'data-v-prose-body', datasetKey: 'vProseBody', relPath: 'js/prose_body.js' },
 ];
 
 // Lazy bundles that index.html also preloads from an inline script (single-quoted URL).

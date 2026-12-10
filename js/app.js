@@ -10425,6 +10425,7 @@
           region: this.locale === 'en' ? 'Circuit/Prov' : '大区',
           event: this.locale === 'en' ? 'Event' : '史事',
           poem: this.locale === 'en' ? 'Poem' : '诗',
+          prose: this.locale === 'en' ? 'Prose' : '文',
         };
         if (!q) {
           const showcasePool = this._getSearchShowcasePool();

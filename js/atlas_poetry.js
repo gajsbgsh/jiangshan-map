@@ -89,6 +89,8 @@
     _warmPoetry() {
       if (this._poetryWarmed) return;
       this._poetryWarmed = true;
+      // 古文的目录只有 21KB，和诗库索引一起取；正文仍留到点开时
+      this._ensureProse();
       this._ensurePoetry().then((data) => {
         if (!data) return;
         const inp =
@@ -98,6 +100,17 @@
           inp.dispatchEvent(new Event('input', { bubbles: true }));
         }
       });
+    }
+
+    /* 从标题切出词牌名，且必须在索引的 cipai 表里 */
+    _poemCipai(title) {
+      const data = window.ATLAS_POETRY;
+      if (!data || !Array.isArray(data.cipai)) return '';
+      const at = String(title || '').indexOf('·');
+      if (at <= 0) return '';
+      const name = String(title).slice(0, at).trim();
+      const hit = data.cipai.find((x) => x[0] === name);
+      return hit ? name : '';
     }
 
     _poetryTypes() {
@@ -267,6 +280,60 @@
 
     /* app.js 的原实现由 install() 保存为 __poetryBaseQuery；这里只做追加，
      * 地名、人物、纪年的排序权重不受影响（诗歌统一排在它们之后）。 */
+    /* ---------------------------------------------------------------- 古文 */
+
+    /* 古文索引只有 21KB，和诗库索引一起取；正文（718KB）留到点开那一篇时再取。 */
+    _ensureProse() {
+      if (window.ATLAS_PROSE) return Promise.resolve(window.ATLAS_PROSE);
+      if (!this.__prosePromise) {
+        this.__prosePromise = this._loadScriptOnce(this._poetryUrl('js/prose_index.js', 'vProse'))
+          .then(() => window.ATLAS_PROSE || null)
+          .catch(() => null);
+      }
+      return this.__prosePromise;
+    }
+
+    /* 行 = [id, 题, 作者, 朝代, 首句, 字数, 诗库行号, 年, 地, 置信度] */
+    _proseMatches(rawQuery, limit) {
+      const data = window.ATLAS_PROSE;
+      const q = String(rawQuery || '').trim();
+      if (!data || !data.rows || !q) return [];
+      const out = [];
+      for (let i = 0; i < data.rows.length; i += 1) {
+        const row = data.rows[i];
+        const title = row[1];
+        const author = row[2];
+        let score = 0;
+        if (title === q) score = 100;
+        else if (title.indexOf(q) === 0) score = 92;
+        else if (title.indexOf(q) > 0) score = 84;
+        else if (author === q) score = 76;
+        else if (row[4] && row[4].indexOf(q) >= 0) score = 68;
+        if (!score) continue;
+        out.push({ i, score });
+      }
+      out.sort((a, b) => b.score - a.score || a.i - b.i);
+      return out.slice(0, limit || 4);
+    }
+
+    _proseResultItem(hit) {
+      const row = window.ATLAS_PROSE.rows[hit.i];
+      const parts = [row[2]];
+      if (row[3]) parts.push(row[3]);
+      if (row[5]) parts.push(row[5] + ' 字');
+      return {
+        kind: 'prose',
+        titleZh: row[1],
+        titleEn: row[1],
+        subZh: parts.join(' · '),
+        subEn: [row[2], row[3]].filter(Boolean).join(' · '),
+        dynasty: this._poetryDynasty(row[3]),
+        bucket: 'prose',
+        proseIndex: hit.i,
+        score: hit.score,
+      };
+    }
+
     _queryQuickSearch(rawQuery) {
       const base = this.__poetryBaseQuery.call(this, rawQuery);
       const data = window.ATLAS_POETRY;
@@ -285,7 +352,20 @@
       }
       const extra = [];
       for (const a of hit.authors) extra.push(this._poetryAuthorItem(a));
-      for (const p of hit.poems) extra.push(this._poetryResultItem(p));
+      /* 古文排在诗词之前：同一题名既是「文」又有诗库条目时，读整篇比读卡片更合适，
+       * 所以古文优先，且把重复的诗库条目剔掉（下面按题名+作者去重时一并处理）。 */
+      const proseHits = this._proseMatches(rawQuery, 4);
+      const proseKeys = new Set();
+      for (const ph of proseHits) {
+        const prow = window.ATLAS_PROSE.rows[ph.i];
+        proseKeys.add(prow[1] + '\u0000' + prow[2]);
+        extra.push(this._proseResultItem(ph));
+      }
+      for (const p of hit.poems) {
+        const row = data.poems[p.i];
+        if (row && proseKeys.has(row[1] + '\u0000' + row[2])) continue;
+        extra.push(this._poetryResultItem(p));
+      }
       for (const s of hit.sentences) {
         const item = this._poetrySentenceItem(s);
         if (item.poemIndex >= 0) extra.push(item);
@@ -306,6 +386,16 @@
     }
 
     _selectSearchResult(item) {
+      if (item && item.kind === 'prose') {
+        /* 详情模块是懒加载的：第一次点古文时它可能还没到，等它装好再开。
+         * 不这么写就会「点了没反应」—— composer 里最容易漏的一步。 */
+        const open = () => {
+          if (typeof this.openProseDetail === 'function') this.openProseDetail(item.proseIndex);
+        };
+        if (typeof this.openProseDetail === 'function') open();
+        else this._ensurePoemDetailModule().then(open);
+        return;
+      }
       if (item && item.kind === 'poem') {
         if (item.poemIndex >= 0) this.openPoemCard(item.poemIndex);
         return;
@@ -411,8 +501,12 @@
       const title = this._poemTitleEl();
       if (title) title.textContent = row[1];
       this._setText('poem-kicker', this.locale === 'en' ? 'POETRY · VERSE' : this._zh('诗库 · 名篇'));
-      // 只标作者与朝代。体裁字段来自诗库的启发式推断，准确率有限，不放在主标题行
-      this._setText('poem-sub', [row[2], row[3]].filter(Boolean).join(' · '));
+      /* 副标题：作者 · 朝代 · 词牌。词牌只在标题「牌名·题目」且牌名确在词牌表里时显示，
+       * 不做推断；体裁（五律/七绝…）仍不上主标题行。 */
+      const parts = [row[2], row[3]].filter(Boolean);
+      const cp = this._poemCipai(row[1]);
+      if (cp) parts.push(cp);
+      this._setText('poem-sub', parts.join(' · '));
 
       const body = this._poemBodyEl();
       if (!body) return;
@@ -836,6 +930,18 @@
         const out = proto.__poetryBaseRestore.call(this, opts);
         try {
           const q = new URLSearchParams(location.search);
+          if (q.get('view') === 'prose' && q.get('prose') != null) {
+            const pi = Number(q.get('prose'));
+            if (Number.isInteger(pi) && pi >= 0) {
+              this._ensureProse()
+                .then(() => this._ensurePoemDetailModule())
+                .then(() => {
+                  if (typeof this.openProseDetail === 'function') {
+                    this.openProseDetail(pi, { silent: true });
+                  }
+                });
+            }
+          }
           if (q.get('view') === 'poem' && q.get('poem') != null) {
             const i = Number(q.get('poem'));
             if (Number.isInteger(i) && i >= 0) {

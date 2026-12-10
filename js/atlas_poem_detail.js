@@ -139,6 +139,44 @@
 
     /* ------------------------------------------------------------ 开合 */
 
+    /* 古文正文 718KB，点开某篇才取；目录（21KB）由 atlas_poetry 随诗库索引一起预取 */
+    _pdEnsureProseBody() {
+      if (window.ATLAS_PROSE_BODY) return Promise.resolve(true);
+      if (!this.__pdProseBodyPromise) {
+        this.__pdProseBodyPromise = this._loadScriptOnce(
+          this._pdUrl('js/prose_body.js', 'vProseBody')
+        ).then(() => !!window.ATLAS_PROSE_BODY);
+      }
+      return this.__pdProseBodyPromise;
+    },
+
+    openProseDetail(proseIndex, opts) {
+      const sheet = this._id('poem-detail');
+      const data = window.ATLAS_PROSE;
+      if (!sheet) return;
+      if (!data || !data.rows || !data.rows[proseIndex]) {
+        if (typeof this._ensureProse === 'function') {
+          this._ensureProse().then(() => this.openProseDetail(proseIndex, opts));
+        }
+        return;
+      }
+      const o = opts || {};
+      this.__pdMode = 'prose';
+      this.__pdIndex = proseIndex;
+      this.poemDetailOpen = true;
+      sheet.classList.remove('is-hidden');
+      sheet.setAttribute('aria-hidden', 'false');
+      if (document.body && document.body.classList) document.body.classList.add('pd-locked');
+      if (typeof this.stopAutoplay === 'function') this.stopAutoplay();
+
+      this._pdRenderProse(proseIndex);
+      const body = this._id('pd-body');
+      if (body) body.scrollTop = 0;
+      const closeBtn = this._id('act-close-poem-detail');
+      if (closeBtn && closeBtn.focus) setTimeout(() => closeBtn.focus(), 30);
+      if (!o.silent && typeof this._writeUrlState === 'function') this._writeUrlState();
+    },
+
     openPoemDetail(poemIndex, opts) {
       const sheet = this._id('poem-detail');
       const data = window.ATLAS_POETRY;
@@ -174,6 +212,7 @@
       const o = opts || {};
       this.poemDetailOpen = false;
       this.__pdIndex = null;
+      this.__pdMode = null;
       sheet.classList.add('is-hidden');
       sheet.setAttribute('aria-hidden', 'true');
       if (document.body && document.body.classList) document.body.classList.remove('pd-locked');
@@ -228,6 +267,67 @@
 
       this._pdPaintText(poemIndex);
       this._pdPaintNotes(row);
+    },
+
+    /* 行 = [id, 题, 作者, 朝代, 首句, 字数, 诗库行号, 年, 地, 置信度] */
+    _pdRenderProse(proseIndex) {
+      const row = window.ATLAS_PROSE.rows[proseIndex];
+      const titleEl = this._id('pd-title');
+      const subEl = this._id('pd-sub');
+      const kickerEl = document.querySelector('#poem-detail .pd-kicker');
+      const body = this._id('pd-body');
+      if (!body) return;
+
+      if (titleEl) titleEl.textContent = row[1];
+      if (subEl) subEl.textContent = [row[2], row[3]].filter(Boolean).join(' · ');
+      if (kickerEl) kickerEl.textContent = '古文 · 注疏';
+
+      const meta = [];
+      if (row[7]) meta.push(`<span class="poem-year">${esc(row[7] + ' 年')}</span>`);
+      if (row[8]) meta.push(`<span class="poem-place-plain">${esc(row[8])}</span>`);
+      if (row[5]) meta.push(`<span class="pd-chars">${esc(row[5] + ' 字')}</span>`);
+
+      /* 有编年的古文把「依据」也带过来：与诗卡同一套写法，摘要常驻、全文折叠 */
+      let basisHtml = '';
+      if (row[10]) {
+        basisHtml =
+          '<div class="poem-source"><span class="poem-source-label">依据</span>' +
+          esc(this._poemSourceSummary(row[10])) +
+          '</div><details class="poem-basis"><summary>全文</summary><p>' +
+          esc(row[10]) +
+          '</p></details>';
+      }
+
+      body.innerHTML =
+        (meta.length
+          ? '<div class="pd-meta"><div class="poem-meta">' +
+            meta.join('<span class="poem-meta-dot">·</span>') +
+            '</div>' + basisHtml + '</div>'
+          : '') +
+        '<section class="pd-sec"><h3 class="pd-sec-h">正文</h3>' +
+        '<div id="pd-text" class="pd-prose pd-prose--main"><span class="pd-loading">正在载入全文…</span></div></section>' +
+        '<section id="pd-sec-note" class="pd-sec is-hidden"><h3 class="pd-sec-h">注释</h3>' +
+        '<dl id="pd-note" class="pd-note"></dl></section>' +
+        '<section id="pd-sec-trans" class="pd-sec is-hidden"><h3 class="pd-sec-h">译文</h3>' +
+        '<div id="pd-trans" class="pd-prose"></div></section>' +
+        '<section id="pd-sec-shangxi" class="pd-sec is-hidden"><h3 class="pd-sec-h">赏析</h3>' +
+        '<div id="pd-shangxi" class="pd-prose"></div></section>' +
+        '<p id="pd-empty" class="pd-empty is-hidden">本篇暂无注疏，仅存正文。</p>';
+
+      const fill = (ok) => {
+        const rec = ok && window.ATLAS_PROSE_BODY ? window.ATLAS_PROSE_BODY[row[0]] : null;
+        if (!rec) {
+          const box = this._id('pd-text');
+          if (box) box.innerHTML = '<span class="pd-loading">正文暂缺</span>';
+          return;
+        }
+        const textBox = this._id('pd-text');
+        if (textBox) {
+          textBox.innerHTML = (rec.p || []).map((p) => `<p>${richLine(p)}</p>`).join('');
+        }
+        this._pdFill({ r: rec.n || [], t: rec.t || [], s: rec.s || [] });
+      };
+      this._pdEnsureProseBody().then(fill).catch(() => fill(false));
     },
 
     _pdPaintText(poemIndex) {
@@ -377,8 +477,11 @@
       proto.__pdBaseUrlParams = proto._urlStateParams;
       proto._urlStateParams = function () {
         const p = proto.__pdBaseUrlParams.call(this);
-        if (this.poemDetailOpen && this.__pdIndex != null) p.set('poem', String(this.__pdIndex));
-        if (this.poemDetailOpen) p.set('view', 'poem');
+        if (this.poemDetailOpen && this.__pdIndex != null) {
+          const mode = this.__pdMode === 'prose' ? 'prose' : 'poem';
+          p.set('view', mode);
+          p.set(mode, String(this.__pdIndex));
+        }
         return p;
       };
     }

@@ -1,0 +1,540 @@
+{
+  "schema": 1,
+  "note": "古文策展清单。只收明确属于古文（记/序/表/书/赋/论/疏/传/铭/说）的篇目，不按标题后缀批量扫——源库的体裁推断会把《燕歌行》《胡笳十八拍》也判成「文」。每项 author 用于消歧（同名篇目）。build_prose.js 会在源库中逐条核验，找不到的会列出。 optional=true 表示源库当前确无此篇，缺失不阻断构建；非 optional 缺失则构建失败。",
+  "entries": [
+    {
+      "title": "郑伯克段于鄢",
+      "author": "左丘明"
+    },
+    {
+      "title": "周郑交质",
+      "author": "左丘明"
+    },
+    {
+      "title": "石碏谏宠州吁",
+      "author": "左丘明"
+    },
+    {
+      "title": "臧僖伯谏观鱼",
+      "author": "左丘明"
+    },
+    {
+      "title": "曹刿论战",
+      "author": "左丘明"
+    },
+    {
+      "title": "齐桓公伐楚",
+      "author": "左丘明"
+    },
+    {
+      "title": "宫之奇谏假道",
+      "author": "左丘明"
+    },
+    {
+      "title": "烛之武退秦师",
+      "author": "左丘明"
+    },
+    {
+      "title": "蹇叔哭师",
+      "author": "左丘明"
+    },
+    {
+      "title": "楚归晋知罃",
+      "author": "左丘明"
+    },
+    {
+      "title": "子产坏晋馆垣",
+      "author": "左丘明",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "子革对灵王",
+      "author": "左丘明",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "子产论政宽猛",
+      "author": "左丘明",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "季札观周乐",
+      "author": "左丘明"
+    },
+    {
+      "title": "召公谏厉王止谤",
+      "author": "佚名",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "叔向贺贫",
+      "author": "佚名",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "王孙圉论楚宝",
+      "author": "佚名"
+    },
+    {
+      "title": "申胥谏许越成",
+      "author": "佚名"
+    },
+    {
+      "title": "苏秦以连横说秦",
+      "author": "佚名"
+    },
+    {
+      "title": "司马错论伐蜀",
+      "author": "佚名"
+    },
+    {
+      "title": "范雎说秦王",
+      "author": "佚名"
+    },
+    {
+      "title": "邹忌讽齐王纳谏",
+      "author": "佚名"
+    },
+    {
+      "title": "颜斶说齐王",
+      "author": "佚名",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "冯谖客孟尝君",
+      "author": "佚名"
+    },
+    {
+      "title": "赵威后问齐使",
+      "author": "佚名"
+    },
+    {
+      "title": "庄辛论幸臣",
+      "author": "佚名"
+    },
+    {
+      "title": "触龙说赵太后",
+      "author": "佚名"
+    },
+    {
+      "title": "鲁仲连义不帝秦",
+      "author": "佚名"
+    },
+    {
+      "title": "唐雎不辱使命",
+      "author": "佚名",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "乐毅报燕王书",
+      "author": "佚名",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "谏逐客书",
+      "author": "李斯"
+    },
+    {
+      "title": "卜居",
+      "author": "屈原"
+    },
+    {
+      "title": "宋玉对楚王问",
+      "author": "宋玉",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "伯夷列传",
+      "author": "司马迁"
+    },
+    {
+      "title": "管晏列传",
+      "author": "司马迁"
+    },
+    {
+      "title": "屈原列传",
+      "author": "司马迁"
+    },
+    {
+      "title": "游侠列传序",
+      "author": "司马迁"
+    },
+    {
+      "title": "滑稽列传",
+      "author": "司马迁"
+    },
+    {
+      "title": "货殖列传序",
+      "author": "司马迁",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "太史公自序",
+      "author": "司马迁"
+    },
+    {
+      "title": "报任安书",
+      "author": "司马迁",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "过秦论",
+      "author": "贾谊"
+    },
+    {
+      "title": "论贵粟疏",
+      "author": "晁错"
+    },
+    {
+      "title": "狱中上梁王书",
+      "author": "邹阳",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "上书谏猎",
+      "author": "司马相如",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "答苏武书",
+      "author": "李陵"
+    },
+    {
+      "title": "前出师表",
+      "author": "诸葛亮"
+    },
+    {
+      "title": "后出师表",
+      "author": "诸葛亮"
+    },
+    {
+      "title": "陈情表",
+      "author": "李密"
+    },
+    {
+      "title": "兰亭集序",
+      "author": "王羲之"
+    },
+    {
+      "title": "归去来兮辞",
+      "author": "陶渊明"
+    },
+    {
+      "title": "桃花源记",
+      "author": "陶渊明"
+    },
+    {
+      "title": "五柳先生传",
+      "author": "陶渊明"
+    },
+    {
+      "title": "北山移文",
+      "author": "孔稚珪"
+    },
+    {
+      "title": "谏太宗十思疏",
+      "author": "魏征"
+    },
+    {
+      "title": "为徐敬业讨武曌檄",
+      "author": "骆宾王",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "滕王阁序",
+      "author": "王勃"
+    },
+    {
+      "title": "与韩荆州书",
+      "author": "李白"
+    },
+    {
+      "title": "春夜宴桃李园序",
+      "author": "李白"
+    },
+    {
+      "title": "师说",
+      "author": "韩愈"
+    },
+    {
+      "title": "进学解",
+      "author": "韩愈"
+    },
+    {
+      "title": "讳辩",
+      "author": "韩愈",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "争臣论",
+      "author": "韩愈",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "送孟东野序",
+      "author": "韩愈"
+    },
+    {
+      "title": "送李愿归盘谷序",
+      "author": "韩愈"
+    },
+    {
+      "title": "送温处士赴河阳军序",
+      "author": "韩愈"
+    },
+    {
+      "title": "祭十二郎文",
+      "author": "韩愈"
+    },
+    {
+      "title": "柳子厚墓志铭",
+      "author": "韩愈"
+    },
+    {
+      "title": "桐叶封弟辨",
+      "author": "柳宗元"
+    },
+    {
+      "title": "捕蛇者说",
+      "author": "柳宗元"
+    },
+    {
+      "title": "种树郭橐驼传",
+      "author": "柳宗元"
+    },
+    {
+      "title": "梓人传",
+      "author": "柳宗元"
+    },
+    {
+      "title": "愚溪诗序",
+      "author": "柳宗元"
+    },
+    {
+      "title": "钴鉧潭西小丘记",
+      "author": "柳宗元"
+    },
+    {
+      "title": "小石城山记",
+      "author": "柳宗元"
+    },
+    {
+      "title": "贺进士王参元失火书",
+      "author": "柳宗元"
+    },
+    {
+      "title": "待漏院记",
+      "author": "王禹偁"
+    },
+    {
+      "title": "黄冈竹楼记",
+      "author": "王禹偁"
+    },
+    {
+      "title": "书洛阳名园记后",
+      "author": "李格非"
+    },
+    {
+      "title": "严先生祠堂记",
+      "author": "范仲淹"
+    },
+    {
+      "title": "岳阳楼记",
+      "author": "范仲淹"
+    },
+    {
+      "title": "谏院题名记",
+      "author": "司马光",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "义田记",
+      "author": "钱公辅"
+    },
+    {
+      "title": "袁州州学记",
+      "author": "李觏"
+    },
+    {
+      "title": "朋党论",
+      "author": "欧阳修"
+    },
+    {
+      "title": "纵囚论",
+      "author": "欧阳修",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "醉翁亭记",
+      "author": "欧阳修"
+    },
+    {
+      "title": "丰乐亭记",
+      "author": "欧阳修"
+    },
+    {
+      "title": "五代史伶官传序",
+      "author": "欧阳修"
+    },
+    {
+      "title": "五代史宦者传论",
+      "author": "欧阳修",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "相州昼锦堂记",
+      "author": "欧阳修"
+    },
+    {
+      "title": "送杨寘序",
+      "author": "欧阳修"
+    },
+    {
+      "title": "梅圣俞诗集序",
+      "author": "欧阳修"
+    },
+    {
+      "title": "释秘演诗集序",
+      "author": "欧阳修"
+    },
+    {
+      "title": "石钟山记",
+      "author": "苏轼"
+    },
+    {
+      "title": "前赤壁赋",
+      "author": "苏轼"
+    },
+    {
+      "title": "后赤壁赋",
+      "author": "苏轼"
+    },
+    {
+      "title": "记承天寺夜游",
+      "author": "苏轼",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "超然台记",
+      "author": "苏轼"
+    },
+    {
+      "title": "喜雨亭记",
+      "author": "苏轼"
+    },
+    {
+      "title": "游褒禅山记",
+      "author": "王安石"
+    },
+    {
+      "title": "读孟尝君传",
+      "author": "王安石"
+    },
+    {
+      "title": "伤仲永",
+      "author": "王安石"
+    },
+    {
+      "title": "六国论",
+      "author": "苏洵"
+    },
+    {
+      "title": "上枢密韩太尉书",
+      "author": "苏辙"
+    },
+    {
+      "title": "黄州快哉亭记",
+      "author": "苏辙"
+    },
+    {
+      "title": "墨池记",
+      "author": "曾巩"
+    },
+    {
+      "title": "爱莲说",
+      "author": "周敦颐"
+    },
+    {
+      "title": "陋室铭",
+      "author": "刘禹锡"
+    },
+    {
+      "title": "沧浪亭记",
+      "author": "归有光"
+    },
+    {
+      "title": "项脊轩志",
+      "author": "归有光"
+    },
+    {
+      "title": "五人墓碑记",
+      "author": "张溥"
+    },
+    {
+      "title": "卖柑者言",
+      "author": "刘基"
+    },
+    {
+      "title": "送东阳马生序",
+      "author": "宋濂"
+    },
+    {
+      "title": "核舟记",
+      "author": "魏学洢"
+    },
+    {
+      "title": "口技",
+      "author": "林嗣环"
+    },
+    {
+      "title": "山市",
+      "author": "蒲松龄"
+    },
+    {
+      "title": "狼",
+      "author": "蒲松龄",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "登泰山记",
+      "author": "姚鼐"
+    },
+    {
+      "title": "病梅馆记",
+      "author": "龚自珍"
+    },
+    {
+      "title": "狱中杂记",
+      "author": "方苞",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    },
+    {
+      "title": "左忠毅公逸事",
+      "author": "方苞",
+      "optional": true,
+      "absentNote": "源库（poem_solo 46 万条）未见此篇；保留条目，将来若补入会自动收录"
+    }
+  ]
+}

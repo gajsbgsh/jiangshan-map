@@ -38,9 +38,14 @@ const OUT_INDEX = path.join(ROOT, 'js', 'poetry_index.js');
 const OUT_LINES = path.join(ROOT, 'js', 'poetry_lines.js');
 
 // 与 poem-solo 的 coreCols.type 取值一一对应，仅用于自检与文档，不写入产物
+/* 体裁码 → 名称。顺序必须与源库 tools/reindex.py 的 TYPE_NAMES 完全一致：
+ *   0 其他 / 1 五绝 / 2 七绝 / 3 五律 / 4 七律 / 5 五古 / 6 七古 /
+ *   7 绝句 / 8 古体 / 9 词 / 10 曲 / 11 文
+ * 之前这张表从「五绝」开头，整体错位一位：《将进酒》标成「词」、《桃花源记》标成「其他」，
+ * 抽样 20 首错 16 首的根因就在这里——数据没错，是标签表错位。 */
 const TYPE_NAMES = [
-  '五绝', '七绝', '五律', '七律', '五古', '七古',
-  '绝句', '古体', '词', '曲', '文', '其他',
+  '其他', '五绝', '七绝', '五律', '七律', '五古',
+  '七古', '绝句', '古体', '词', '曲', '文',
 ];
 
 function argValue(flag, fallback) {
@@ -159,6 +164,18 @@ function loadChronicles() {
  * 这是年与地的唯一权威：行迹站点的年份只说明「此人此年到此地」，不能直接当诗作年份。
  * 实测按站点取年会错 4/13（《登高》766 应为 767、《黄鹤楼送孟浩然之广陵》727 安陆应为 730 江夏、
  * 《茅屋为秋风所破歌》760 应为 761、《六月二十日夜渡海》1097 儋州应为 1100 渡海），故改为查表。 */
+/* 词牌表（源库 tools/cipai.json：{ci:[], qu:[]}）。
+ * 只有标题里「牌名·题目」的牌名在这张表里，才算词牌——`国风` 这类诗经篇名不在表内，
+ * 不会被误当成词牌。这也符合「只信源站给的集合，不用启发式硬猜」。 */
+function loadCipai(fromDir) {
+  const file = path.join(fromDir, 'tools', 'cipai.json');
+  const set = new Set();
+  if (!fs.existsSync(file)) return set;
+  const obj = JSON.parse(fs.readFileSync(file, 'utf8'));
+  for (const k of ['ci', 'qu']) for (const n of obj[k] || []) set.add(n);
+  return set;
+}
+
 function loadChronology() {
   const file = path.join(ROOT, 'data', 'poetry', 'chronology.json');
   const map = new Map();
@@ -166,7 +183,11 @@ function loadChronology() {
   const data = JSON.parse(fs.readFileSync(file, 'utf8'));
   for (const e of data.entries || []) {
     if (!e || !e.title || !e.author) continue;
+    /* poemKey 是主键（诗库自己的 id，见 scripts/sync_poem_keys.js）；
+     * 题名+作者只作兜底，兼顾还没补 key 的条目与人工增补。 */
+    if (e.poemKey) map.set(e.poemKey, e);
     map.set(e.title + '\u0000' + e.author, e);
+    for (const alias of e.aliases || []) map.set(alias + '\u0000' + e.author, e);
   }
   return map;
 }
@@ -285,7 +306,7 @@ function build(fromDir) {
     let place = null;
     let meta = null;
 
-    const c = chrono.get(title + '\u0000' + author);
+    const c = chrono.get(row[0]) || chrono.get(title + '\u0000' + author);
     if (c) {
       /* 三种精度：
        *   exact/circa/disputed  有具体年份，写进 year
@@ -342,6 +363,21 @@ function build(fromDir) {
     sentences.push([s.text, from.title, from.author, s.dynasty || '']);
   }
 
+  // ---- 词牌索引 ----
+  const cipaiSet = loadCipai(fromDir);
+  const cipaiCount = new Map();
+  for (const row of poems) {
+    const title = String(row[1] || '');
+    const at = title.indexOf('·');
+    if (at <= 0) continue;
+    const name = title.slice(0, at).trim();
+    if (!cipaiSet.has(name)) continue;
+    cipaiCount.set(name, (cipaiCount.get(name) || 0) + 1);
+  }
+  const cipai = Array.from(cipaiCount.entries())
+    .sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1))
+    .map(([name, count]) => [name, count]);
+
   // ---- 写出 ----
   const stamp = new Date().toISOString().slice(0, 10);
   const header =
@@ -363,6 +399,7 @@ function build(fromDir) {
         sentences: sentences.length,
       },
       types: TYPE_NAMES,
+      cipai,
       poets,
       poems,
       sentences,
@@ -384,6 +421,7 @@ function build(fromDir) {
   console.log('  核定编年 ' + (exactCount + circaCount + disputedCount) + ' 首（exact ' +
     exactCount + ' / circa ' + circaCount + ' / disputed ' + disputedCount + '）');
   console.log('  仅到年代 ' + eraCount + ' 首（给区间与时期名，不填具体年份）');
+  console.log('  词牌 ' + cipai.length + ' 个（按「牌名·题目」统计，只认源库词牌表内的牌名）');
   console.log('  注疏 另见 js/poetry_notes_index.js（不占首屏，见 docs/poetry.md §11）');
   console.log('  有地点 ' + placeCount + ' 首（作于此地 ' + (placeCount - mentionedCount) +
     ' / 诗中提及 ' + mentionedCount + '）· 落在行迹节点上 ' + routeCount + ' 首');

@@ -3,19 +3,54 @@
  "built": "2026-12-10",
  "note": "年代→地点→诗人→诗词。只收同时具备核定年份与核定地点的诗；缺任一项的进 pending，不按朝代或生卒年硬凑。conf 与 basis 逐条保留，便于回溯。",
  "stats": {
-  "chained": 128,
+  "chained": 131,
   "pending": 583,
-  "pendingNoPlace": 9289,
-  "eras": 5,
-  "places": 58,
+  "pendingNoPlace": 9286,
+  "eras": 6,
+  "places": 60,
   "conf": {
-   "exact": 82,
-   "circa": 30,
+   "exact": 84,
+   "circa": 31,
    "disputed": 13,
    "era": 3
   }
  },
  "eras": [
+  {
+   "key": "dongjin",
+   "label": "东晋",
+   "from": 317,
+   "to": 420,
+   "places": [
+    {
+     "name": "会稽",
+     "modern": "浙江绍兴",
+     "coord": [
+      120.58,
+      30
+     ],
+     "poets": [
+      {
+       "name": "王羲之",
+       "personKey": null,
+       "poems": [
+        {
+         "title": "兰亭集序 / 兰亭序",
+         "year": 353,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "永和九年（353）三月三日，王羲之与谢安、孙绰等四十一人会于会稽山阴之兰亭，修禊事，临流赋诗，羲之为此集作序。文中「永和九年，岁在癸丑，暮春之初」自注年月。",
+         "routeStop": null,
+         "line": "　　永和九年，岁在癸丑，暮春之初，会于会稽山阴之兰亭，修禊事也。群贤毕至，少长咸",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   {
    "key": "tang",
    "label": "唐",
@@ -272,6 +307,23 @@
           "stopPlace": "长安"
          },
          "line": "国破山河在，城春草木深。",
+         "placeKind": "composed"
+        }
+       ]
+      },
+      {
+       "name": "韩愈",
+       "personKey": null,
+       "poems": [
+        {
+         "title": "师说",
+         "year": 802,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "贞元十八年（802）韩愈任国子监四门博士时作，赠弟子李蟠。文中「李氏子蟠，年十七，好古文」与韩愈时任四门博士相合；具体年份有贞元十七、十八两说，取 802 并标「约」。",
+         "routeStop": null,
+         "line": "　　古之学者必有师。师者，所以传道受业解惑也。人非生而知之者，孰能无惑？惑而不从",
          "placeKind": "composed"
         }
        ]
@@ -1228,6 +1280,33 @@
          "basis": "天宝十四载（755），李白自秋浦往游泾县桃花潭，临别赠汪伦。宋本《李太白文集》题下注「白游泾县桃花潭，村人汪伦常酝美酒以待白」。另有一说系于天宝十一载（752）自梁园南下宣城途中，通行仍取 755。",
          "routeStop": null,
          "line": "李白乘舟将欲行，忽闻岸上踏歌声。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "洪州",
+     "modern": "江西南昌",
+     "coord": [
+      115.89,
+      28.68
+     ],
+     "poets": [
+      {
+       "name": "王勃",
+       "personKey": null,
+       "poems": [
+        {
+         "title": "滕王阁序",
+         "year": 675,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "上元二年（675）九月，王勃往交趾省父，途经洪州，都督阎伯屿新修滕王阁、宴僚属于阁上，王勃即席作此序。序中「家君作宰，路出名区；童子何知，躬逢胜饯」自述行迹。作年另有上元三年（676）说，通行取 675。",
+         "routeStop": null,
+         "line": "　　豫章故郡，洪都新府。星分翼轸，地接衡庐。襟三江而带五湖，控蛮荆而引瓯越。物华",
          "placeKind": "composed"
         }
        ]

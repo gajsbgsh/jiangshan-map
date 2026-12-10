@@ -116,7 +116,7 @@ For browser agents, Playwright scripts, WebMCP browsers, or desktop MCP clients 
   其中 `place = [古地名, lng, lat, 今地名, "composed"|"mentioned"]`，
   `meta = { conf: "exact"|"circa"|"disputed", basis, note, route? }`。
   `year` 与 `composed` 地名以 `data/poetry/chronology.json`（人工核订表）为准；
-  `mentioned` 仅表示诗题里出现了该地名，**不是写作地**。130 条核订（128 首有具体年份，exact 82 / circa 30 / disputed 15；另 3 首仅到年代 era），其余标「创作时地待考」。
+  `mentioned` 仅表示诗题里出现了该地名，**不是写作地**。133 条核订（131 首有具体年份 / 3 首仅到年代 era / 1 首仅记争议），其余标「创作时地待考」。
 - 诗人聚合：输入诗人名（如 `李白`）会出现 `kind: "poem_author"` 条目，`window.atlasApp.openPoetWorks(authorName)` 列出其全部作品。
 - 边界：诗库只提供文本与作者。**没有写作年份，也没有写作地点**，因此本站不提供「某年某地写了哪首诗」的查询；
   诗人与人物行迹的关联仅在其姓名或别名与 `PERSON_PROFILES` 精确匹配时建立。
@@ -148,3 +148,16 @@ For browser agents, Playwright scripts, WebMCP browsers, or desktop MCP clients 
 - 前端入口：`window.atlasApp.openPoemDetail(poemIndex)` / `closePoemDetail()`；
   深链接 `?view=poem&poem=<索引>`。模块 `js/atlas_poem_detail.js` 本身也是懒加载。
 - 正文里「（X 一作：Y）」为校勘异文，展示时缩为小号灰字，不删。
+
+### 古文（kind=prose）
+
+- `js/prose_index.js` → `window.ATLAS_PROSE = { count, rows }`，
+  行 = `[id, 题, 作者, 朝代, 首句, 字数, 诗库行号(-1=仅此处), 年, 地, 置信度, 依据]`。
+- `js/prose_body.js` → `window.ATLAS_PROSE_BODY[id] = { p: [段], n: [注释], t: [译文], s: [赏析] }`（836KB，点开才取）。
+- 检索结果 `kind:"prose"`，点击调 `window.atlasApp.openProseDetail(proseIndex)` 打开整篇阅读页；
+  深链接 `?view=prose&prose=<序号>`。收录 101 篇，策展清单见 `data/poetry/prose-seed.json`。
+
+### 词牌
+
+- `window.ATLAS_POETRY.cipai = [[牌名, 计数], …]`（161 个，按标题「牌名·题目」统计，只认源库词牌表内的牌名）。
+- 诗文卡副标题会显示词牌名（仅当牌名在表内）。
