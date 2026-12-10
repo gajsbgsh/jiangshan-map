@@ -3,6 +3,29 @@
 本文件记录本仓库（衍生版）的变更，格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)。
 版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)，与上游 `DeanChensj/jiangshan-map` 的版本不通用。
 
+## [2.3.0] - 2026-12-10
+
+### 新增
+- **编年总览**（`?view=chronicle`）：十八朝一屏铺开，每朝「起止 / 都城 / 梗概 / 三条代表事件」，
+  点卡片即落到该朝 `focusYear`，右侧既有史志栏展示完整年表；点某条事件直落那一年
+- 总览内置筛选：按朝代名、都城、事件标题与地点过滤，统计行切换为「命中 N 朝 · M 件大事」
+- `?view=chronicle` 深链接与 `view` 参数纳入 URL 状态（与 `year`/`person`/`terrain` 并列）
+- `js/atlas_chronicle.js`：混入模块，原生 ES6，无新增依赖
+- `docs/chronicle.md`：信息架构、数据字段映射、跳转规则、与参考仓库 CMRH-KG 的取舍
+
+### 变更
+- 从总览进入详情时临时置 `_suppressChronicleAutoScroll`，让侧栏停在朝代抬头而不是年中的事件，
+  年表从头读起；年份高亮保留
+- 窄屏落点后自动展开折叠的史志栏，否则详情不可见
+
+### 说明
+- `js/app.js` 本次改动为零；URL 与启动恢复均为包装既有方法
+- 总览不新增数据文件与网络请求，全部取自已加载的 `DYNASTY_DATA`
+
+### 修正
+- `llms.txt` 中诗歌 `year` 的来源描述已过时（写的是"行迹站点"），改为核订表 `chronology.json`，
+  并补上 `meta` 字段
+
 ## [未发布]
 
 ### 计划

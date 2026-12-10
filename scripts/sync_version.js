@@ -42,6 +42,7 @@ const STATIC_TAG_ASSETS = [
   'js/map_data.js',
   'js/lore_core.js',
   'js/atlas_poetry.js',
+  'js/atlas_chronicle.js',
   'js/atlas_track.js',
   ...SYNC_CONTROLLER_SCRIPTS,
 ];

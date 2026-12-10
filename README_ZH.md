@@ -73,6 +73,25 @@
 
 ---
 
+### 玩法二附：编年总览 —— 先读一代之梗概，再入其年表
+
+点顶部 **「编年」** 按钮（或直接访问 `?view=chronicle`），展开**十八朝大事总览**：每一朝一张卡片，
+写明起止、都城、一段百余字梗概，以及按早/中/晚挑出的**三条代表事件**——战国是「三家分晋」「屈原自沉」
+「秦取晋阳」，唐是「李渊称帝」「安史之乱」一路。上头一行统计全局：**18 朝 · 542 件大事**。
+
+- **先扫读，再深入**：卡片只给"一眼能判断"的信息，不把五百多条大事一次性倒出来；觉得哪一朝要看，
+  点卡片即**落到那一年的舆图**，右侧史志栏随即展示该朝**完整年表**（唐 63 条、明 45 条，逐年逐事）。
+- **想直接看某件事**：卡片下面三条事件本身就是入口，点「前260」那一条，地图直接回到长平之战那年。
+- **按关键词缩小范围**：输入「安史」只剩唐，且只列命中的两条（755 爆发、763 平定）；输入「长安」
+  会带出所有在长安设大事的朝代。清空即复原。
+
+> [点击直达：十八朝大事总览 →](https://deanchen.me/jiangshan-map/?view=chronicle)
+
+设计取舍见 [docs/chronicle.md](docs/chronicle.md)：为什么详情不另开页面（复用右侧常驻史志栏，不重复渲染年表），
+为什么检索降级为过滤（18 朝扫读比先输入更快），以及为什么 `js/app.js` 在这个功能里改动为零。
+
+---
+
 ### 玩法三：点人溯事 —— 搜任意帝王将相与文豪名僧，重走万里青史路
 
 点开左上角 **万能搜索框**（附单条可轮换人物示例与 `长安 / 赤壁 / 霍去病 / 李白 杜甫 高适` 快捷检索词，亦可直接输入 `曹操`、`司马迁`、`岳飞`、`郑和` 等任意历史人物），即可展开 **「点人溯事」** 生平纪事面板，在山河版图上以编号图钉标出其一生行迹：
@@ -158,6 +177,7 @@
 - **画一条自定义诗词/行军路线**：[`?year=763&place=剑外,巴峡,巫峡,襄阳,洛阳`](https://deanchen.me/jiangshan-map/?year=763&place=剑外,巴峡,巫峡,襄阳,洛阳)（杜甫《闻官军收河南河北》同年归乡路） / [`?year=1079,1080,1094,1097&place=湖州,黄州,惠州,儋州`](https://deanchen.me/jiangshan-map/?year=1079,1080,1094,1097&place=湖州,黄州,惠州,儋州)（苏轼「黄州惠州儋州」跨年贬谪路）
 - **展阅历史人物生平与行迹**：[`?person=zhangqian`](https://deanchen.me/jiangshan-map/?person=zhangqian)（张骞凿空西域） / [`?person=zhugeliang`](https://deanchen.me/jiangshan-map/?person=zhugeliang)（诸葛亮出山北伐） / [`?person=liuyu`](https://deanchen.me/jiangshan-map/?person=liuyu)（刘裕北伐建宋） / [`?person=xuanzang`](https://deanchen.me/jiangshan-map/?person=xuanzang)（玄奘西行求法） / [`?person=libai`](https://deanchen.me/jiangshan-map/?person=libai)（李白仗剑壮游） / [`?person=sushi`](https://deanchen.me/jiangshan-map/?person=sushi)（苏轼宦海贬谪） / [`?person=wangyangming`](https://deanchen.me/jiangshan-map/?person=wangyangming)（王阳明心学立功）
 - **多人同看与历史事件**：[`?person=libai,dufu`](https://deanchen.me/jiangshan-map/?person=libai,dufu)（李白与杜甫） / [`?person=caocao,liubei,sunquan`](https://deanchen.me/jiangshan-map/?person=caocao,liubei,sunquan)（曹操、刘备、孙权） / [`?event=qintongyi`](https://deanchen.me/jiangshan-map/?event=qintongyi)（秦灭六国） / [`?event=chuhan`](https://deanchen.me/jiangshan-map/?event=chuhan)（楚汉之争） / [`?event=anshi`](https://deanchen.me/jiangshan-map/?event=anshi)（安史之乱） / [`?event=jingkang`](https://deanchen.me/jiangshan-map/?event=jingkang)（靖康之变） / [`?event=changzheng`](https://deanchen.me/jiangshan-map/?event=changzheng)（红军长征）
+- **浏览十八朝梗概**：[`?view=chronicle`](https://deanchen.me/jiangshan-map/?view=chronicle)（编年总览 · 542 件大事） / [`?view=chronicle&year=618`](https://deanchen.me/jiangshan-map/?view=chronicle&year=618)（总览 + 落点唐初）
 - **直接开一局挑战**：[`?year=-121&quiz=locate`](https://deanchen.me/jiangshan-map/?year=-121&quiz=locate)（舆图寻址挑战）
 - **切换繁简与英文界面**：[`?lang=zh-tw`](https://deanchen.me/jiangshan-map/?lang=zh-tw)（繁体中文） / [`?lang=en`](https://deanchen.me/jiangshan-map/?lang=en)（英文版）
 
