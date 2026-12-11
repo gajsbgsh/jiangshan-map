@@ -1,6 +1,6 @@
 {
   "name": "jiangshan-map",
-  "version": "2.15.0",
+  "version": "2.16.0",
   "upstream": "DeanChensj/jiangshan-map",
   "note": "本仓库在上游基础上接入诗词模块。version 为本仓库版本，与上游版本不通用；改动前请先看 CHANGELOG.md。",
   "poetry": {
@@ -109,5 +109,21 @@
     "target": "js/lore_detail.js CITY_NOTES",
     "key": "dynasty:city",
     "note": "不改 remark：tier2Rank 与悬浮提示都依赖它"
+  },
+  "lifelines": {
+    "module": "js/atlas_lifelines.js",
+    "boot": "js/atlas_lifelines_boot.js",
+    "mode": "per-dynasty",
+    "people": 242,
+    "deepLink": "?view=lifelines&dyn=tang",
+    "note": "横条为生卒、竖线为该朝里程碑；spanUnknown 条端虚化"
+  },
+  "institutions": {
+    "source": "data/history/institutions.json",
+    "bundle": "js/history_extra.js",
+    "lines": 4,
+    "nodes": 48,
+    "entry": "编年总览 → 制度四线",
+    "note": "选官/赋税/兵制/地方行政，各 12 转折"
   }
 }

@@ -8747,3 +8747,363 @@ body.pd-locked {
   color: var(--vermilion);
   border-color: rgba(181, 69, 47, 0.4);
 }
+
+/* ---------- 生卒对照（人物年表） ---------- */
+
+.lf-hint {
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+}
+
+.lf-dyn-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 2px 0 12px;
+}
+
+.lf-pill {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  padding: 4px 11px;
+  font: inherit;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  background: rgba(255, 252, 246, 0.86);
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+}
+
+.lf-pill i {
+  font-style: normal;
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.lf-pill:hover {
+  color: var(--vermilion);
+  border-color: rgba(181, 69, 47, 0.4);
+}
+
+.lf-pill.is-on {
+  color: #fff;
+  background: var(--vermilion);
+  border-color: var(--vermilion);
+}
+
+.lf-pill.is-on i {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.lf-board {
+  --lf-name-w: 96px;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 4px;
+}
+
+.lf-axis {
+  display: flex;
+  align-items: flex-end;
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  padding: 2px 0 4px;
+  background: var(--paper, #fbf7ef);
+}
+
+.lf-head {
+  flex: 0 0 var(--lf-name-w);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+  padding-left: 2px;
+}
+
+.lf-ruler {
+  position: relative;
+  flex: 1 1 auto;
+  height: 26px;
+}
+
+.lf-tick {
+  position: absolute;
+  bottom: 0;
+  width: 1px;
+  height: 9px;
+  background: var(--hairline);
+}
+
+.lf-tick b {
+  position: absolute;
+  left: 0;
+  bottom: 12px;
+  transform: translateX(-50%);
+  font: inherit;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.lf-plot {
+  position: relative;
+  padding-top: 2px;
+}
+
+.lf-grid {
+  position: absolute;
+  left: var(--lf-name-w);
+  right: 0;
+  top: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.lf-grid .lf-mark {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: rgba(181, 69, 47, 0.16);
+  pointer-events: auto;
+  cursor: help;
+}
+
+.lf-grid .lf-mark:hover {
+  background: rgba(181, 69, 47, 0.5);
+}
+
+.lf-rows {
+  position: relative;
+  z-index: 1;
+}
+
+.lf-row {
+  display: flex;
+  align-items: center;
+  height: 24px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.14s ease;
+}
+
+.lf-row:hover,
+.lf-row:focus-visible {
+  background: rgba(181, 69, 47, 0.06);
+  outline: none;
+}
+
+.lf-row .lf-name {
+  flex: 0 0 var(--lf-name-w);
+  padding-right: 8px;
+  font-size: 12px;
+  line-height: 1.2;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lf-track {
+  position: relative;
+  flex: 1 1 auto;
+  height: 100%;
+}
+
+.lf-bar {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 9px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(181, 69, 47, 0.72), rgba(181, 69, 47, 0.42));
+}
+
+/* 生年 / 卒年不详：条端虚化，不假装知道确切起点 */
+.lf-bar--softleft {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 18%);
+  mask-image: linear-gradient(90deg, transparent, #000 18%);
+}
+
+.lf-bar--softright {
+  -webkit-mask-image: linear-gradient(270deg, transparent, #000 18%);
+  mask-image: linear-gradient(270deg, transparent, #000 18%);
+}
+
+.lf-bar--ghost {
+  background: linear-gradient(90deg, rgba(120, 110, 96, 0.22), rgba(120, 110, 96, 0.34));
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent);
+}
+
+.lf-years {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  margin-left: 6px;
+  font-style: normal;
+  font-size: 9px;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.14s ease;
+}
+
+.lf-row:hover .lf-years {
+  opacity: 1;
+}
+
+.lf-empty {
+  padding: 24px 4px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* ---------- 制度四线（编年总览第二页） ---------- */
+
+.cs-tabs {
+  display: flex;
+  gap: 2px;
+  margin: 0 0 12px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.cs-tab {
+  padding: 7px 15px;
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: color 0.16s ease, border-color 0.16s ease;
+}
+
+.cs-tab:hover {
+  color: var(--text-secondary);
+}
+
+.cs-tab.is-on {
+  color: var(--vermilion);
+  border-bottom-color: var(--vermilion);
+  font-weight: 600;
+}
+
+.cs-list > .inst-grid {
+  grid-column: 1 / -1;
+}
+
+.inst-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding-bottom: 6px;
+}
+
+@media (max-width: 860px) {
+  .inst-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.inst-card {
+  padding: 14px 16px 10px;
+  background: rgba(255, 252, 246, 0.86);
+  border: 1px solid var(--hairline);
+  border-radius: 10px;
+}
+
+.inst-head h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--text-primary);
+}
+
+.inst-head p {
+  margin: 3px 0 10px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.inst-nodes {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.inst-node {
+  display: flex;
+  gap: 10px;
+  padding: 7px 6px 7px 0;
+  border-top: 1px dashed var(--hairline);
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.14s ease;
+}
+
+.inst-node:first-child {
+  border-top: 0;
+}
+
+.inst-node:hover {
+  background: rgba(181, 69, 47, 0.05);
+}
+
+.inst-y {
+  flex: 0 0 52px;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--vermilion);
+  letter-spacing: 0.02em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.inst-body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.inst-body b {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--text-primary);
+}
+
+.inst-body i {
+  display: block;
+  margin-top: 2px;
+  font-style: normal;
+  font-size: 11.5px;
+  line-height: 1.72;
+  color: var(--text-secondary);
+}
+
+.cs-list > .cs-empty {
+  grid-column: 1 / -1;
+}
+
+.cs-empty {
+  padding: 28px 4px;
+  font-size: 12px;
+  color: var(--text-muted);
+}

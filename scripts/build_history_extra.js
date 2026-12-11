@@ -24,6 +24,7 @@ const OUT = path.join(ROOT, 'js', 'history_extra.js');
 const SRC_NOTES = path.join(ROOT, 'data', 'history', 'milestone-notes.json');
 const SRC_PHASES = path.join(ROOT, 'data', 'history', 'phases.json');
 const SRC_EVENTS = path.join(ROOT, 'data', 'history', 'extra-events.json');
+const SRC_INST = path.join(ROOT, 'data', 'history', 'institutions.json');
 
 function loadGlobal(relPath) {
   const file = path.join(ROOT, relPath);
@@ -45,6 +46,9 @@ for (const d of D) {
 const notesDoc = fs.existsSync(SRC_NOTES)
   ? JSON.parse(fs.readFileSync(SRC_NOTES, 'utf8'))
   : { entries: {} };
+const instDoc = fs.existsSync(SRC_INST)
+  ? JSON.parse(fs.readFileSync(SRC_INST, 'utf8'))
+  : { lines: [] };
 const phasesDoc = fs.existsSync(SRC_PHASES)
   ? JSON.parse(fs.readFileSync(SRC_PHASES, 'utf8'))
   : { entries: {} };
@@ -127,10 +131,13 @@ const payload = {
     notes: Object.keys(notes).length,
     phases: Object.keys(phases).length,
     events: events.length,
+    instLines: (instDoc.lines || []).length,
+    instNodes: (instDoc.lines || []).reduce((n, l) => n + (l.nodes || []).length, 0),
   },
   notes,
   phases,
   events,
+  institutions: instDoc.lines || [],
 };
 
 const code =
@@ -150,7 +157,7 @@ if (checkOnly) {
     console.error('✗ js/history_extra.js 落后于 data/history/*.json，请重新构建');
     process.exit(1);
   }
-  console.log('✓ 历史增补层与源数据一致：' + Object.keys(notes).length + ' 条正文 / ' + Object.keys(phases).length + ' 期说明');
+  console.log('✓ 历史增补层与源数据一致：' + Object.keys(notes).length + ' 条正文 / ' + Object.keys(phases).length + ' 期说明 / ' + (instDoc.lines || []).length + ' 条制度线');
   process.exit(0);
 }
 

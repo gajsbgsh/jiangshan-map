@@ -190,8 +190,16 @@
     _renderChronicle(query) {
       const wrap = this._id('cs-list');
       if (!wrap) return;
+      // 「制度四线」是同一张面板的第二页：年表按朝代横切，制度按脉络纵切，
+      // 两者都是「先纵览再入图」，所以共用外壳而不另开一个面板。
+      if (this._csTab === 'inst') return this._csRenderInstitutions();
       const L = this._csLabels();
       const model = this._chronicleModel();
+      /* 制度页会改写抬头，切回时要还原 */
+      const titleEl = this._id('cs-title');
+      if (titleEl) titleEl.textContent = L.title;
+      const subEl = this._id('cs-sub');
+      if (subEl) subEl.textContent = L.sub;
       const q = String(query == null ? '' : query).trim();
       this.__csQuery = q;
 
@@ -326,6 +334,18 @@
 
       const inp = this._id('cs-search');
       if (inp) inp.value = '';
+      // 每次打开都从「朝代总览」开始：制度四线是深读，不该成为默认首页
+      this._csTab = 'era';
+      const tabBox = sheet.querySelector('.cs-tabs');
+      if (tabBox) {
+        tabBox.querySelectorAll('.cs-tab').forEach((n) => {
+          const on = n.getAttribute('data-cs-tab') === 'era';
+          n.classList.toggle('is-on', on);
+          n.setAttribute('aria-selected', on ? 'true' : 'false');
+        });
+      }
+      const filter = sheet.querySelector('.cs-filter');
+      if (filter) filter.classList.remove('is-hidden');
       this._renderChronicle('');
 
       // 深链接 ?view=chronicle&era=tang：滚到那一朝
@@ -366,6 +386,60 @@
     toggleChronicle() {
       if (this.chronicleSheetOpen) this.closeChronicle();
       else this.openChronicle();
+    },
+
+    /* 制度四线：选官 / 赋税 / 兵制 / 地方行政。
+     * 年表按朝代横切，制度按脉络纵切——同一张面板的第二页，不另开外壳。
+     * 数据在 js/history_extra.js（懒加载），未就绪时先取一次再画。 */
+    _csRenderInstitutions() {
+      const wrap = this._id('cs-list');
+      if (!wrap) return;
+      const stats = this._id('cs-stats');
+      const t = this._id('cs-title');
+      const s = this._id('cs-sub');
+      if (t) t.textContent = '制度四线 · 选官 赋税 兵制 地方行政';
+      if (s) s.textContent = '四条脉络各十二个转折：制度怎么变，为什么要变。';
+
+      const paint = () => {
+        const X = typeof window !== 'undefined' && window.ATLAS_HISTORY_EXTRA;
+        const lines = (X && X.institutions) || [];
+        if (!lines.length) {
+          wrap.innerHTML = '<p class="cs-empty">制度数据未载入，请稍后再打开。</p>';
+          return;
+        }
+        const total = lines.reduce((n, l) => n + (l.nodes || []).length, 0);
+        wrap.innerHTML =
+          '<div class="inst-grid">' +
+          lines
+            .map(
+              (l) =>
+                '<section class="inst-card">' +
+                `<header class="inst-head"><h3>${esc(l.title)}</h3><p>${esc(l.sub || '')}</p></header>` +
+                '<ol class="inst-nodes">' +
+                (l.nodes || [])
+                  .map(
+                    (n) =>
+                      `<li class="inst-node" data-inst-year="${esc(n.y)}" title="跳到 ${fmtYear(n.y)} 年">` +
+                      `<span class="inst-y">${fmtYear(n.y)}</span>` +
+                      `<span class="inst-body"><b>${esc(n.name)}</b><i>${esc(n.desc)}</i></span>` +
+                      '</li>'
+                  )
+                  .join('') +
+                '</ol></section>'
+            )
+            .join('') +
+          '</div>';
+        if (stats) stats.textContent = `${lines.length} 条主线 · ${total} 个节点 · 点节点跳到那年`;
+      };
+
+      if (typeof window !== 'undefined' && window.ATLAS_HISTORY_EXTRA) {
+        paint();
+      } else if (typeof this._hxEnsure === 'function') {
+        wrap.innerHTML = '<p class="cs-empty">正在载入制度脉络…</p>';
+        Promise.resolve(this._hxEnsure()).then(paint, paint);
+      } else {
+        paint();
+      }
     },
 
     /* 从总览落到地图：year 给了就跳该年，否则跳该朝 focusYear */
@@ -460,6 +534,30 @@
           this.toggleChronicle();
         });
       }
+
+      // 两页：朝代年表 / 制度四线。切页只换列表，外壳与关闭逻辑共用。
+      const tabBox = sheet.querySelector('.cs-tabs');
+      if (tabBox) {
+        tabBox.addEventListener('click', (e) => {
+          const btn = e.target && e.target.closest && e.target.closest('[data-cs-tab]');
+          if (!btn) return;
+          const tab = btn.getAttribute('data-cs-tab');
+          if (tab === (this._csTab || 'era')) return;
+          this._csTab = tab;
+          tabBox.querySelectorAll('.cs-tab').forEach((n) => {
+            const on = n === btn;
+            n.classList.toggle('is-on', on);
+            n.setAttribute('aria-selected', on ? 'true' : 'false');
+          });
+          const filter = sheet.querySelector('.cs-filter');
+          if (filter) filter.classList.toggle('is-hidden', tab === 'inst');
+          const search = this._id('cs-search');
+          if (search && tab === 'inst') search.value = '';
+          this._renderChronicle('');
+          const list = this._id('cs-list');
+          if (list) list.scrollTop = 0;
+        });
+      }
       if (closeBtn) {
         closeBtn.addEventListener('click', () => this.closeChronicle());
       }
@@ -468,6 +566,17 @@
       sheet.addEventListener('click', (e) => {
         const t = e.target;
         if (!t || !t.closest) return;
+        // 制度节点：只有年份，没有朝代，直接跳年
+        const inst = t.closest('[data-inst-year]');
+        if (inst) {
+          e.preventDefault();
+          const y = Number(inst.getAttribute('data-inst-year'));
+          if (Number.isFinite(y)) {
+            this.closeChronicle({ silent: true });
+            this.jumpToYear(y);
+          }
+          return;
+        }
         const ev = t.closest('[data-cs-year]');
         if (ev) {
           e.preventDefault();
