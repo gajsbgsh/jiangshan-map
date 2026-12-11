@@ -81,6 +81,61 @@
 
     /* ------------------------------------------------------------ 模型 */
 
+    /* 分期名称在增补层（js/history_extra.js，44KB），编年经常是第一次用它的地方，
+     * 所以这里自己取一次：拿不到就只显示年份区间，不阻塞面板打开。 */
+    _csExtra() {
+      if (window.ATLAS_HISTORY_EXTRA) return Promise.resolve(window.ATLAS_HISTORY_EXTRA);
+      if (!this.__csExtraPromise) {
+        const url =
+          typeof this._lazyAssetUrl === 'function'
+            ? this._lazyAssetUrl('js/history_extra.js', 'vHistoryExtra')
+            : 'js/history_extra.js';
+        this.__csExtraPromise = this._loadScriptOnce(url)
+          .then(function () {
+            return window.ATLAS_HISTORY_EXTRA || null;
+          })
+          .catch(function () {
+            return null;
+          });
+      }
+      return this.__csExtraPromise;
+    },
+
+    _csPhaseHtml(era) {
+      const X = window.ATLAS_HISTORY_EXTRA;
+      const dyn = (this.dynasties || [])[era.idx];
+      const phs = (dyn && dyn.phases) || [];
+      if (!X || !X.phases || !phs.length) return '';
+      const items = [];
+      let prev = dyn.fromYear;
+      for (let i = 0; i < phs.length; i += 1) {
+        const meta = X.phases[dyn.key + ':' + i];
+        const until = phs[i].until;
+        if (meta && meta.l) {
+          items.push(
+            '<li title="' +
+              esc(this._zh(meta.n || meta.l)) +
+              '"><b>' +
+              esc(this._zh(meta.l)) +
+              '</b><span>' +
+              fmtYear(prev) +
+              '–' +
+              fmtYear(until) +
+              '</span></li>'
+          );
+        }
+        prev = until;
+      }
+      if (!items.length) return '';
+      return (
+        '<div class="cs-phases"><span class="cs-phases-k">' +
+        esc(this.locale === 'en' ? 'Phases' : this._zh('分期')) +
+        '</span><ol class="cs-phase-list">' +
+        items.join('') +
+        '</ol></div>'
+      );
+    },
+
     _chronicleModel() {
       if (this._csModel) return this._csModel;
       const list = Array.isArray(this.dynasties) ? this.dynasties : [];
@@ -138,6 +193,7 @@
       const L = this._csLabels();
       const model = this._chronicleModel();
       const q = String(query == null ? '' : query).trim();
+      this.__csQuery = q;
 
       let hitEras = 0;
       let hitEvents = 0;
@@ -164,6 +220,7 @@
         // 命中朝代名时照常给三条代表事件；只命中正文时，给命中的那几条
         const shown = q && !inMeta ? msHits.slice(0, 4) : era.picks;
         const showBadge = era.badge && era.badge !== era.title;
+        const phaseHtml = q ? '' : this._csPhaseHtml(era);
 
         cards.push(
           '<article class="cs-card" role="listitem" data-cs-era="' +
@@ -202,6 +259,7 @@
               ? '<span class="cs-card-seat">' + esc(L.seat) + ' ' + esc(this._zh(era.seat)) + '</span>'
               : '') +
             '</p>' +
+            phaseHtml +
             '<ul class="cs-card-events">' +
             shown
               .map(
@@ -238,6 +296,14 @@
       const stats = this._id('cs-stats');
       if (stats) {
         stats.textContent = q ? L.hit(hitEras, hitEvents) : L.stats(model.length, totalEvents);
+      }
+
+      /* 首次打开时增补层可能还没到：先出卡片（分期只用年份区间），到了再补一次 */
+      if (!window.ATLAS_HISTORY_EXTRA) {
+        const self = this;
+        this._csExtra().then(function (data) {
+          if (data && self.chronicleSheetOpen) self._renderChronicle(self.__csQuery || '');
+        });
       }
     },
 

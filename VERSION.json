@@ -1,6 +1,6 @@
 {
   "name": "jiangshan-map",
-  "version": "2.11.0",
+  "version": "2.12.0",
   "upstream": "DeanChensj/jiangshan-map",
   "note": "本仓库在上游基础上接入诗词模块。version 为本仓库版本，与上游版本不通用；改动前请先看 CHANGELOG.md。",
   "poetry": {
@@ -48,5 +48,19 @@
     "milestones": 542,
     "entry": "?view=chronicle",
     "detail": "#chronicle-pane"
+  },
+  "history": {
+    "directories": {
+      "notes": "data/history/milestone-notes.json",
+      "phases": "data/history/phases.json"
+    },
+    "bundle": "js/history_extra.js",
+    "bundleKB": 44,
+    "noteEntries": 72,
+    "phaseEntries": 223,
+    "personsLinked": 66,
+    "causalLinks": 30,
+    "module": "js/atlas_history.js",
+    "boot": "js/atlas_history_boot.js"
   }
 }

@@ -8591,3 +8591,128 @@ body.pd-locked {
   letter-spacing: 0.06em;
   color: var(--text-muted);
 }
+
+/* 事件气泡里的增补层：正文 + 前因后果 + 在场人物。
+   气泡本身只有 348px，正文默认三行，展开才铺满。 */
+.ep-extra {
+  margin-top: 2px;
+}
+
+.ep-note {
+  margin-top: 9px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--hairline);
+}
+
+.ep-note-tx {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.72;
+  color: var(--text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ep-note.is-open .ep-note-tx {
+  display: block;
+  -webkit-line-clamp: unset;
+  overflow: visible;
+}
+
+.ep-note-more {
+  margin-top: 4px;
+  padding: 0;
+  font: inherit;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--vermilion);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.ep-rel-row,
+.ep-who {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px;
+  margin-top: 7px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.ep-rel-k {
+  flex: 0 0 auto;
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+  font-size: 10px;
+}
+
+.ep-rel,
+.ep-who-p {
+  padding: 1px 8px;
+  font: inherit;
+  font-size: 11px;
+  color: var(--text-secondary);
+  background: rgba(255, 252, 246, 0.92);
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.16s ease, color 0.16s ease;
+}
+
+.ep-rel:hover,
+.ep-who-p:hover {
+  color: var(--vermilion);
+  border-color: rgba(181, 69, 47, 0.4);
+}
+
+/* 编年卡里的分期条：横向滚动，一屏能看到一代的起承转合 */
+.cs-phases {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 10px 0 2px;
+}
+
+.cs-phases-k {
+  flex: 0 0 auto;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+}
+
+.cs-phase-list {
+  display: flex;
+  gap: 6px;
+  margin: 0;
+  padding: 0 0 4px;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.cs-phase-list li {
+  flex: 0 0 auto;
+  padding: 3px 9px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  background: rgba(255, 252, 246, 0.82);
+  border: 1px solid var(--hairline);
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.cs-phase-list b {
+  font-weight: 600;
+}
+
+.cs-phase-list span {
+  margin-left: 5px;
+  font-size: 10px;
+  color: var(--text-muted);
+}
