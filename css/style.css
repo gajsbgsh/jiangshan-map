@@ -8261,6 +8261,32 @@ body.pd-locked {
   color: var(--text-muted);
 }
 
+.pd-tools {
+  flex: 0 0 auto;
+  display: inline-flex;
+  gap: 8px;
+  margin-right: 4px;
+}
+
+/* 与返回按钮同一族：纸底细边，但字号更小，不抢主操作 */
+.pd-tool {
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+  background: rgba(255, 252, 246, 0.9);
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.18s ease, color 0.18s ease, background 0.18s ease;
+}
+
+.pd-tool:hover {
+  color: var(--vermilion);
+  border-color: rgba(181, 69, 47, 0.4);
+}
+
 .pd-close {
   flex: 0 0 auto;
   display: inline-flex;
@@ -8516,6 +8542,33 @@ body.pd-locked {
   display: block;
   margin: 4px 0 0 3.2em;
   line-height: 1.65;
+}
+
+/* 注音：拼音压在字上方，字号约为正文一半；行高由 rt 撑开，别用 line-height
+ * 去压，否则上下两行会贴到一起。只在用户点「注音」时出现。 */
+.poem-line ruby,
+.pd-line ruby,
+.pd-prose ruby {
+  ruby-position: over;
+  ruby-align: center;
+}
+
+.poem-line rt,
+.pd-line rt,
+.pd-prose rt {
+  font-size: 0.5em;
+  line-height: 1.15;
+  color: var(--text-muted);
+  opacity: 0.9;
+  letter-spacing: 0;
+}
+
+/* 朗读中：按钮保持按下态，避免和普通动作按钮混淆 */
+.poem-action.is-on,
+.pd-tool.is-on {
+  color: #fff;
+  background: var(--accent, #a8412b);
+  border-color: transparent;
 }
 
 /* 古文正文：整篇按段读，不再一行一句；字号略小于诗，行距更开 */

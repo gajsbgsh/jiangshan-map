@@ -55,6 +55,25 @@
   const VARIANT_ALL = new RegExp(VARIANT_SRC, 'g');
   const VARIANT_HEAD = new RegExp('^' + VARIANT_SRC);
 
+  /* 注音只取本篇注疏里写过的「字词（pīn yīn）」——诗库 1837 首有注疏，698 首带注音。
+   * 不做全局字典：「华」在《长歌行》读 huā、在《山行》读 huá，一张全局表必然注错。
+   * 音节数等于字数就逐字对齐；只给一个音而词有多字时，按注疏惯例算在末字上
+   * （「机杼（zhù）」「货恶（wù）」「讲信修睦（mù）」）。 */
+  const PINYIN_RE = /([\u4e00-\u9fa5]{1,4})[（(]([a-zA-Z\u00c0-\u024f\u0300-\u036f\s]{1,24})[）)]/g;
+  const PY_SHAPE = /^[a-zA-Z\u00c0-\u024f\u0300-\u036f\s]+$/;
+  const PY_LETTER = /[a-z\u0100-\u024f\u01ce]/i;
+
+  function pinyinRuby(text, map) {
+    const s = String(text == null ? '' : text);
+    let out = '';
+    for (let i = 0; i < s.length; i += 1) {
+      const ch = s[i];
+      const py = map && map.get(ch);
+      out += py ? `<ruby>${esc(ch)}<rt>${esc(py)}</rt></ruby>` : esc(ch);
+    }
+    return out;
+  }
+
   class AtlasPoetryMixin {
     /* ------------------------------------------------------------------ 数据 */
 
@@ -503,6 +522,7 @@
 
     _renderPoemCard(poemIndex) {
       const data = window.ATLAS_POETRY;
+      this.__poemPinyin = null;
       const row = data.poems[poemIndex];
       const title = this._poemTitleEl();
       if (title) title.textContent = row[1];
@@ -540,6 +560,14 @@
             this._poemAction('此人全部作品', 'All works', () => this.openPoetWorks(row[2]))
           );
         }
+        const speakBtn = this._poemAction('朗读', 'Read aloud', () => {
+          this._speakText((window.ATLAS_POETRY_LINES || [])[poemIndex], speakBtn);
+        });
+        links.appendChild(speakBtn);
+        const pyBtn = this._poemAction('注音', 'Pinyin', () =>
+          this._poemTogglePinyin(poemIndex, pyBtn)
+        );
+        links.appendChild(pyBtn);
       }
       body.scrollTop = 0;
       this._paintPoemPlaces(row);
@@ -580,9 +608,118 @@
         return;
       }
       const chunk = this._poemSplitLines(raw);
+      const py = this.__poemPinyin || null;
       box.innerHTML = chunk
-        .map((s) => `<p class="poem-line">${this._poemRichLine(s)}</p>`)
+        .map((s) => `<p class="poem-line">${this._poemLineHTML(s, py)}</p>`)
         .join('');
+    }
+
+    /* ------------------------------------------------------------ 朗读 / 注音 */
+
+    /* 朗读交给系统语音（zh-CN）：不引第三方库，不占首屏预算。
+     * 读的是去掉夹注的正文——「（不足贵 一作：何足贵）」念出来会打断节奏。 */
+    _speakText(text, btn) {
+      const synth = typeof window !== 'undefined' ? window.speechSynthesis : null;
+      if (!synth || typeof window.SpeechSynthesisUtterance !== 'function') {
+        this._toastPoem(this.locale === 'en' ? 'Speech is not supported' : this._zh('此浏览器不支持朗读'));
+        return;
+      }
+      const idle = () => {
+        if (!btn) return;
+        btn.textContent = btn.getAttribute('data-label') || btn.textContent;
+        btn.classList.remove('is-on');
+      };
+      if (synth.speaking || synth.pending) {
+        synth.cancel();
+        idle();
+        return;
+      }
+      const t = String(text == null ? '' : text).replace(VARIANT_ALL, '').replace(/\s+/g, '');
+      if (!t) return;
+      const u = new window.SpeechSynthesisUtterance(t);
+      u.lang = 'zh-CN';
+      u.rate = 0.92;
+      u.onend = idle;
+      u.onerror = idle;
+      if (btn) {
+        btn.setAttribute('data-label', btn.textContent);
+        btn.textContent = this.locale === 'en' ? 'Stop' : this._zh('停止');
+        btn.classList.add('is-on');
+      }
+      synth.speak(u);
+    }
+
+    /* 本篇注疏里的「字词（pīn yīn）」→ 字到音；没有就返回空 Map，不猜 */
+    _poemPinyinMap(id) {
+      const all = window.ATLAS_POETRY_NOTES;
+      const rec = all && all[id];
+      const map = new Map();
+      for (const line of (rec && rec.r) || []) {
+        PINYIN_RE.lastIndex = 0;
+        let m;
+        while ((m = PINYIN_RE.exec(line))) {
+          const word = m[1];
+          const py = m[2].trim();
+          if (!PY_SHAPE.test(py) || !PY_LETTER.test(py)) continue;
+          const syl = py.split(/\s+/).filter(Boolean);
+          if (syl.length === word.length) {
+            for (let i = 0; i < word.length; i += 1) {
+              if (!map.has(word[i])) map.set(word[i], syl[i]);
+            }
+          } else if (syl.length === 1 && !map.has(word[word.length - 1])) {
+            map.set(word[word.length - 1], syl[0]);
+          }
+        }
+      }
+      return map;
+    }
+
+    /* 注音开关：首次要点开时取本篇所在注疏分块，与详情页共用同一份缓存 */
+    _poemTogglePinyin(poemIndex, btn) {
+      const row = window.ATLAS_POETRY && window.ATLAS_POETRY.poems[poemIndex];
+      if (!row) return;
+      const off = this.locale === 'en' ? 'Pinyin' : this._zh('注音');
+      if (this.__poemPinyin) {
+        this.__poemPinyin = null;
+        if (btn) btn.textContent = off;
+        this._paintPoemText(poemIndex);
+        return;
+      }
+      const id = row[0];
+      const say = (msg) => this._toastPoem(this.locale === 'en' ? msg[1] : this._zh(msg[0]));
+      const apply = () => {
+        const map = this._poemPinyinMap(id);
+        if (!map.size) {
+          say(['本篇注疏未给注音', 'No pinyin in these notes']);
+          return;
+        }
+        this.__poemPinyin = map;
+        if (btn) btn.textContent = this.locale === 'en' ? 'Hide' : this._zh('隐藏注音');
+        this._paintPoemText(poemIndex);
+      };
+      if (window.ATLAS_POETRY_NOTES && window.ATLAS_POETRY_NOTES[id]) {
+        apply();
+        return;
+      }
+      const mod =
+        typeof this._pdEnsureIndex === 'function'
+          ? Promise.resolve(true)
+          : typeof this._ensurePoemDetailModule === 'function'
+          ? this._ensurePoemDetailModule().then(() => typeof this._pdEnsureIndex === 'function')
+          : Promise.resolve(false);
+      mod
+        .then((ok) => (ok ? this._pdEnsureIndex() : null))
+        .then((idx) => {
+          const ci = idx && idx.map ? idx.map[id] : null;
+          if (ci == null) {
+            say(['此篇无注疏', 'No annotated note for this poem']);
+            return null;
+          }
+          return typeof this._pdEnsureChunk === 'function' ? this._pdEnsureChunk(ci) : null;
+        })
+        .then((ok) => {
+          if (ok) apply();
+        });
     }
 
     /* 按句读切行：句号/问号/叹号/分号断行，逗号留在行内。
@@ -620,19 +757,26 @@
     }
 
     /* 正文里的「（攀援 一作：攀缘）」是校勘异文：删掉丢信息，同排打断节奏，
-     * 缩成小号灰字留在原处。与详情页共用同一规则。 */
-    _poemRichLine(text) {
+     * 缩成小号灰字留在原处。与详情页共用同一规则。
+     * pinyin 给了就逐字包 ruby——异文段不注音，它本来就不是诗句。 */
+    _poemLineHTML(text, pinyin) {
       const s = String(text == null ? '' : text);
+      const body = (t) => (pinyin ? pinyinRuby(t, pinyin) : esc(t));
       let out = '';
       let last = 0;
       let m;
+      VARIANT_ALL.lastIndex = 0;
       while ((m = VARIANT_ALL.exec(s))) {
-        out += esc(s.slice(last, m.index));
+        out += body(s.slice(last, m.index));
         out += `<span class="pd-var pd-var--block">${esc(m[0])}</span>`;
         last = m.index + m[0].length;
       }
-      out += esc(s.slice(last));
+      out += body(s.slice(last));
       return out;
+    }
+
+    _poemRichLine(text) {
+      return this._poemLineHTML(text, null);
     }
 
     /* 诗题里能切出的地名片段：只做文本切片，不去猜写作地。

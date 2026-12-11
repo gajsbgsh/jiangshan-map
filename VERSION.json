@@ -1,6 +1,6 @@
 {
   "name": "jiangshan-map",
-  "version": "2.9.0",
+  "version": "2.10.0",
   "upstream": "DeanChensj/jiangshan-map",
   "note": "本仓库在上游基础上接入诗词模块。version 为本仓库版本，与上游版本不通用；改动前请先看 CHANGELOG.md。",
   "poetry": {
@@ -29,6 +29,16 @@
       "index": "js/prose_index.js",
       "body": "js/prose_body.js",
       "withYear": 17
+    },
+    "speech": {
+      "read": "诗卡与详情页「朗读」",
+      "note": "浏览器 SpeechSynthesis，读去掉夹注的正文"
+    },
+    "pinyin": {
+      "source": "本篇注疏的「字词（拼音）」",
+      "poemsWithNotes": 1837,
+      "poemsWithPinyin": 698,
+      "note": "按篇取音，不做全局字典"
     }
   },
   "updated": "2026-12-11",

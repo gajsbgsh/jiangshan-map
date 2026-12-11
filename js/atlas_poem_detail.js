@@ -181,12 +181,14 @@
       const o = opts || {};
       this.__pdMode = 'prose';
       this.__pdIndex = proseIndex;
+      this.__pdPinyin = null;
       this.poemDetailOpen = true;
       sheet.classList.remove('is-hidden');
       sheet.setAttribute('aria-hidden', 'false');
       if (document.body && document.body.classList) document.body.classList.add('pd-locked');
       if (typeof this.stopAutoplay === 'function') this.stopAutoplay();
 
+      this._pdSyncTools(true);
       this._pdRenderProse(proseIndex);
       const body = this._id('pd-body');
       if (body) body.scrollTop = 0;
@@ -209,12 +211,14 @@
       const o = opts || {};
 
       this.__pdIndex = poemIndex;
+      this.__pdPinyin = null;
       this.poemDetailOpen = true;
       sheet.classList.remove('is-hidden');
       sheet.setAttribute('aria-hidden', 'false');
       if (document.body && document.body.classList) document.body.classList.add('pd-locked');
       if (typeof this.stopAutoplay === 'function') this.stopAutoplay();
 
+      this._pdSyncTools(false);
       this._pdRender(poemIndex);
       const body = this._id('pd-body');
       if (body) body.scrollTop = 0;
@@ -359,7 +363,11 @@
           return;
         }
         const chunk = splitLines(raw);
-        box.innerHTML = chunk.map((s) => `<p class="pd-line">${richLine(s)}</p>`).join('');
+        const lineHTML =
+          typeof this._poemLineHTML === 'function'
+            ? (s) => this._poemLineHTML(s, this.__pdPinyin || null)
+            : (s) => richLine(s);
+        box.innerHTML = chunk.map((s) => `<p class="pd-line">${lineHTML(s)}</p>`).join('');
       };
       if (window.ATLAS_POETRY_LINES) {
         paint();
@@ -444,6 +452,58 @@
       }
     },
 
+    /* 朗读 / 注音：散文只给朗读（注音数据取自诗注疏的字词注，古文那套注疏结构不同） */
+    _pdSyncTools(isProse) {
+      const py = this._id('act-pd-pinyin');
+      if (py) {
+        py.classList.toggle('is-hidden', !!isProse);
+        py.textContent = '注音';
+      }
+      const say = this._id('act-pd-speak');
+      if (say) {
+        say.textContent = '朗读';
+        say.classList.remove('is-on');
+      }
+    },
+
+    _pdSay(btn) {
+      if (typeof this._speakText !== 'function') return;
+      let text = '';
+      if (this.__pdMode === 'prose') {
+        const rows = (window.ATLAS_PROSE && window.ATLAS_PROSE.rows) || [];
+        const row = rows[this.__pdIndex];
+        const rec = row && window.ATLAS_PROSE_BODY ? window.ATLAS_PROSE_BODY[row[0]] : null;
+        text = rec && rec.p ? rec.p.join('\n') : '';
+      } else {
+        text = (window.ATLAS_POETRY_LINES || [])[this.__pdIndex] || '';
+      }
+      if (!text) {
+        if (typeof this._toastPoem === 'function') this._toastPoem('正文尚未载入');
+        return;
+      }
+      this._speakText(text, btn);
+    },
+
+    _pdTogglePinyin(btn) {
+      if (this.__pdMode === 'prose' || this.__pdIndex == null) return;
+      if (this.__pdPinyin) {
+        this.__pdPinyin = null;
+        if (btn) btn.textContent = '注音';
+        this._pdPaintText(this.__pdIndex);
+        return;
+      }
+      const row = (window.ATLAS_POETRY.poems || [])[this.__pdIndex];
+      const map =
+        row && typeof this._poemPinyinMap === 'function' ? this._poemPinyinMap(row[0]) : null;
+      if (!map || !map.size) {
+        if (typeof this._toastPoem === 'function') this._toastPoem('本篇注疏未给注音');
+        return;
+      }
+      this.__pdPinyin = map;
+      if (btn) btn.textContent = '隐藏注音';
+      this._pdPaintText(this.__pdIndex);
+    },
+
     _bindPoemDetailUi() {
       const sheet = this._id('poem-detail');
       if (!sheet) return;
@@ -456,6 +516,16 @@
       if (backBtn && !backBtn.__pdBound) {
         backBtn.__pdBound = true;
         backBtn.addEventListener('click', () => this.closePoemDetail());
+      }
+      const sayBtn = this._id('act-pd-speak');
+      if (sayBtn && !sayBtn.__pdBound) {
+        sayBtn.__pdBound = true;
+        sayBtn.addEventListener('click', () => this._pdSay(sayBtn));
+      }
+      const pyBtn = this._id('act-pd-pinyin');
+      if (pyBtn && !pyBtn.__pdBound) {
+        pyBtn.__pdBound = true;
+        pyBtn.addEventListener('click', () => this._pdTogglePinyin(pyBtn));
       }
       if (!this.__pdEscBound) {
         this.__pdEscBound = true;
