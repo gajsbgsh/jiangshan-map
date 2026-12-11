@@ -1,0 +1,449 @@
+{
+  "v": 1,
+  "note": "人物增补层 C：北宋末至当代。",
+  "people": [
+    {
+      "key": "caobin",
+      "zh": "曹彬",
+      "en": "Cao Bin",
+      "courtesyZh": "真定灵寿人 · 北宋开国第一良将 · 灭南唐",
+      "courtesyEn": "Song's most trusted founding general",
+      "dynastyKey": "beisong",
+      "span": [
+        931,
+        999
+      ],
+      "aliases": [
+        "曹国华"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "曹彬"
+      ],
+      "descZh": "字国华，真定灵寿人，宋初名将。灭后蜀、平南唐，开宝八年克金陵，临行受赵匡胤「勿伤生灵」之戒，入城秋毫无犯，李煜君臣得全；后佐太宗灭北汉、伐辽，雍熙北伐失利而降职。性仁厚廉谨，家无余财，史称宋良将第一。",
+      "descEn": "Styled Guohua of Lingshou, Song's finest early commander. Taking Jinling in 975 he honoured Zhao Kuangyin's charge to spare the people, entering the city without plunder so that Li Yu's court survived. He helped crush the Northern Han, and his probity and modest means made him the dynasty's model general."
+    },
+    {
+      "key": "tongguan",
+      "zh": "童贯",
+      "en": "Tong Guan",
+      "courtesyZh": "开封人 · 枢密使 · 媪相 · 六贼之一",
+      "courtesyEn": "Eunuch marshal of Huizong's court",
+      "dynastyKey": "beisong",
+      "span": [
+        1054,
+        1126
+      ],
+      "aliases": [
+        "童道夫",
+        "媪相"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "童贯"
+      ],
+      "descZh": "字道夫，开封人，北宋宦官，掌枢密院，封广阳郡王，为中国历史上唯一封王的宦官。久握兵柄二十年，与蔡京并称「公相」「媪相」；主持河湟开边、平方腊，然宣和伐辽大败，密请金兵入燕，启靖康之祸。钦宗即位后被贬窜，途中被诛。",
+      "descEn": "Styled Daofu of Kaifeng, the only eunuch ever enfeoffed as a prince of China. Holding the privy seal for twenty years alongside Cai Jing, he won campaigns in the Kokonor region and against Fang La, but his disastrous 1122 attack on Liao invited the Jin southward; the next emperor had him killed on the road to exile."
+    },
+    {
+      "key": "hantuozhou",
+      "zh": "韩侂胄",
+      "en": "Han Tuozhou",
+      "courtesyZh": "相州安阳人 · 平原郡王 · 开禧北伐 · 庆元党禁",
+      "courtesyEn": "Chancellor who banned the Neo-Confucians",
+      "dynastyKey": "nansong",
+      "span": [
+        1152,
+        1207
+      ],
+      "aliases": [
+        "韩节夫",
+        "平原郡王"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "韩侂胄"
+      ],
+      "descZh": "字节夫，相州安阳人，韩琦曾孙，以外戚入朝。绍熙内禅拥立宁宗，专权十四年，指朱熹理学为「伪学」兴庆元党禁，赵汝愚、朱熹等五十九人遭贬锢；又追封岳飞、削秦桧王爵以收人心，开禧二年发动北伐，师出无功，次年被史弥远定计诛杀，函首送金。",
+      "descEn": "Styled Jiefu of Anyang, great-grandson of Han Qi and a consort's kinsman who enthroned Ningzong and ruled for fourteen years. He proscribed Zhu Xi's learning as \"false scholarship,\" rehabilitated Yue Fei to court favour, then launched the failed Kaixi campaign; his rivals killed him and sent his head north."
+    },
+    {
+      "key": "zhangshijie",
+      "zh": "张世杰",
+      "en": "Zhang Shijie",
+      "courtesyZh": "范阳人 · 宋末三杰 · 崖山",
+      "courtesyEn": "Last admiral of the Southern Song",
+      "dynastyKey": "nansong",
+      "span": [
+        1230,
+        1279
+      ],
+      "spanUnknown": "birth",
+      "aliases": [],
+      "evCount": 3,
+      "tokens": [
+        "张世杰"
+      ],
+      "descZh": "范阳人，宋末名将，与文天祥、陆秀夫并称「宋末三杰」。元军南下，他率舟师护益王、广王入海，转战闽广；祥兴二年崖山海战，以铁索连舟结阵死战，为张弘范所破，陆秀夫负帝蹈海，世杰突围遇飓风溺卒，南宋遂亡。",
+      "descEn": "A Yan native and one of the three loyalists of the Song's end. Escorting the last princes by sea, he fought a running naval war down the Fujian and Guangdong coast; at Yamen in 1279 he chained his ships into a fortress, was broken by Zhang Hongfan, and drowned in a typhoon while fleeing."
+    },
+    {
+      "key": "luxiufu",
+      "zh": "陆秀夫",
+      "en": "Lu Xiufu",
+      "courtesyZh": "楚州盐城人 · 左丞相 · 负帝蹈海",
+      "courtesyEn": "Minister who leapt into the sea with the boy emperor",
+      "dynastyKey": "nansong",
+      "span": [
+        1238,
+        1279
+      ],
+      "aliases": [
+        "陆君实"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "陆秀夫"
+      ],
+      "descZh": "字君实，楚州盐城人，宋末左丞相。与文天祥、张世杰同立益王、广王于海上，主持行朝文书，虽流亡颠沛而朝仪不失。崖山兵败，先驱妻子入海，取玺系腰间，负幼帝赵昺投海殉国，后宫诸臣从死者数万，宋祚遂绝。",
+      "descEn": "Styled Junshi of Yancheng, left chancellor of the refugee Song court. Keeping its ceremonial order intact while fleeing by sea, he saw the fleet broken at Yamen, pushed his family into the water, strapped the imperial seal to his waist, and leapt in with the eight-year-old emperor—tens of thousands following."
+    },
+    {
+      "key": "bayan",
+      "zh": "伯颜",
+      "en": "Bayan",
+      "courtesyZh": "蒙古八邻部 · 中书右丞相 · 灭南宋",
+      "courtesyEn": "Mongol commander who took Lin'an",
+      "dynastyKey": "yuan",
+      "span": [
+        1236,
+        1295
+      ],
+      "aliases": [
+        "巴延",
+        "伯颜（元）"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "伯颜"
+      ],
+      "descZh": "蒙古八邻部人，生长西域，奉使入朝为忽必烈所留。至元十一年统二十万军自襄阳南下，沿汉入江，丁家洲破贾似道十三万舟师，十二年入建康，十三年兵临临安，谢太后携恭帝出降，南宋亡。后镇北方御海都，拥成宗即位，官至太师。",
+      "descEn": "A Mongol of the Barlas who, kept at Kublai's court as an envoy, was given the southern campaign in 1274. From Xiangyang he swept down the Han and Yangtze, shattered Jia Sidao's fleet at Dingjiazhou, took Jiankang, and received the Song empress dowager's surrender at Lin'an in 1276."
+    },
+    {
+      "key": "guoshoujing",
+      "zh": "郭守敬",
+      "en": "Guo Shoujing",
+      "courtesyZh": "顺德邢台人 · 授时历 · 通惠河 · 四海测验",
+      "courtesyEn": "Astronomer who made the Shoushi calendar",
+      "dynastyKey": "yuan",
+      "span": [
+        1231,
+        1316
+      ],
+      "aliases": [
+        "郭若思"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "郭守敬"
+      ],
+      "descZh": "字若思，顺德邢台人，元代天文学家、水利家。至元间与王恂、许衡等改历，创简仪、高表、景符等仪器，主持四海测验设二十七观测所，测算回归年 365.2425 日，较现代测算仅差二十六秒，成《授时历》，行用三百六十四年；又开凿通惠河，引白浮泉入大都，京杭运河全线贯通。",
+      "descEn": "Styled Ruosi of Xingtai, Yuan astronomer and hydraulic engineer. With new instruments and twenty-seven observatories he measured the tropical year at 365.2425 days—off by twenty-six seconds—producing the Shoushi calendar used for 364 years, and cut the Tonghui canal to bring the Grand Canal's grain fleets into Dadu."
+    },
+    {
+      "key": "huangdaopo",
+      "zh": "黄道婆",
+      "en": "Huang Daopo",
+      "courtesyZh": "松江乌泥泾人 · 棉纺织革新",
+      "courtesyEn": "Cotton-spinning innovator of Songjiang",
+      "dynastyKey": "yuan",
+      "span": [
+        1245,
+        1330
+      ],
+      "spanUnknown": "both",
+      "aliases": [
+        "黄婆",
+        "黄道婆（棉纺）"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "黄道婆"
+      ],
+      "descZh": "松江府乌泥泾人，元代棉纺织技术革新家。少时流落崖州，从黎族学得捍、弹、纺、织全套技艺，元贞间返乡，改制搅车、椎弓、三锭脚踏纺车与织机，教乡人纺织，松江布遂甲天下，乌泥泾成棉纺中心，江南衣被之利自此改观。",
+      "descEn": "A Songjiang woman who, cast away to Hainan, learned Li weaving arts and returned around 1295 to teach her village. Her improved gins, bows, three-spindle treadle wheels, and looms made Songjiang cloth the finest in China, turning the lower Yangtze into a cotton-manufacturing heartland."
+    },
+    {
+      "key": "wokuotai",
+      "zh": "窝阔台",
+      "en": "Ögedei Khan",
+      "courtesyZh": "成吉思汗三子 · 太宗 · 灭金",
+      "courtesyEn": "Second Great Khan of the Mongols",
+      "dynastyKey": "yuan",
+      "span": [
+        1186,
+        1241
+      ],
+      "aliases": [
+        "窝阔台汗",
+        "元太宗"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "窝阔台"
+      ],
+      "descZh": "成吉思汗第三子，蒙古帝国第二任大汗。即位后遵父遗策联宋灭金，1234 年破蔡州，金亡；命拔都西征欧洲、绰儿马罕征波斯，版图扩至东欧；用耶律楚材议行汉法，立仓廪、定赋税、设驿站，都哈拉和林，使游牧帝国初具行政规模，1241 年酗酒暴卒。",
+      "descEn": "Genghis Khan's third son and second Great Khan. Completing his father's plan he destroyed the Jin at Caizhou in 1234, sent Batu into Europe and Chormaqan into Persia, and under Yelü Chucai's advice set up granaries, taxes, and post stations at Karakorum—giving the steppe empire a bureaucracy before drink killed him."
+    },
+    {
+      "key": "tuotuo",
+      "zh": "脱脱",
+      "en": "Toqto'a",
+      "courtesyZh": "蔑儿乞部 · 中书右丞相 · 修宋辽金三史 · 变钞治河",
+      "courtesyEn": "Yuan chancellor and history compiler",
+      "dynastyKey": "yuan",
+      "span": [
+        1314,
+        1356
+      ],
+      "aliases": [
+        "托克托",
+        "脱脱（元）"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "脱脱"
+      ],
+      "descZh": "字大用，蔑儿乞部人，元末中书右丞相。至正初恢复科举、平雪冤狱、开马禁减盐额，主修宋、辽、金三史，开中国官修正史「各与正统」之例；至正四年主持贾鲁治河，征夫十五万导黄河归故道。后统军围高邮张士诚，遭谗罢相，次年鸩死，元政遂不可为。",
+      "descEn": "Styled Dayong of the Merkit, Yuan chancellor in the 1340s. He restored the examinations, redressed purges, and directed the compilation of the Song, Liao, and Jin histories—each granted its own legitimacy. His fifteen-thousand-labourer Yellow River project and the siege of Gaoyou ended in his sacking and poisoning."
+    },
+    {
+      "key": "hongchengchou",
+      "zh": "洪承畴",
+      "en": "Hong Chengchou",
+      "courtesyZh": "福建南安人 · 蓟辽总督 · 松锦降清",
+      "courtesyEn": "Ming commander who surrendered at Songjin",
+      "dynastyKey": "ming",
+      "span": [
+        1593,
+        1665
+      ],
+      "aliases": [
+        "洪彦演",
+        "洪亨九"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "洪承畴"
+      ],
+      "descZh": "字彦演，号亨九，福建南安人，明末蓟辽总督，曾镇压李自成、张献忠义军。崇祯十四年率八总兵十三万援锦州，与皇太极决战松山，粮道被断，城破被俘，经范文程、庄妃劝降归清，为清定鼎中原筹划方略；后经略西南，招抚云贵，康熙四年卒。",
+      "descEn": "Styled Yanyan of Nan'an, Ming governor-general of Ji and Liao who had fought the peasant rebels. Relieving Jinzhou with 130,000 men in 1641, he was cut off and captured at Songshan, then served the Qing as its strategist for conquering China and later pacified the southwest—a career the Ming court long believed had ended in martyrdom."
+    },
+    {
+      "key": "duoergun",
+      "zh": "多尔衮",
+      "en": "Dorgon",
+      "courtesyZh": "努尔哈赤十四子 · 摄政王 · 入关",
+      "courtesyEn": "Regent who brought the Qing into China",
+      "dynastyKey": "qing",
+      "span": [
+        1612,
+        1650
+      ],
+      "aliases": [
+        "和硕睿亲王",
+        "墨尔根代青"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "多尔衮"
+      ],
+      "descZh": "努尔哈赤第十四子，封和硕睿亲王。皇太极崩后拥立六岁福临，与济尔哈朗同辅政，实掌大权。顺治元年得吴三桂乞师，率军入山海关，破李自成于一片石，定都北京；随后遣军下江南、行剃发令、圈地投充，奠定清朝一统格局，顺治七年猎于喀喇城坠马卒。",
+      "descEn": "The fourteenth son of Nurhaci and Prince Rui. After Hong Taiji's death he installed the six-year-old Shunzhi and ruled as regent, then in 1644 answered Wu Sangui's plea, broke Li Zicheng at Yipianshi, and moved the capital to Beijing—ordering the queue, the land seizures, and the conquest of the south before dying in a hunting fall."
+    },
+    {
+      "key": "aobai",
+      "zh": "鳌拜",
+      "en": "Oboi",
+      "courtesyZh": "瓜尔佳氏 · 辅政大臣 · 满洲第一勇士",
+      "courtesyEn": "Manchu regent humbled by the young Kangxi",
+      "dynastyKey": "qing",
+      "span": [
+        1610,
+        1669
+      ],
+      "spanUnknown": "birth",
+      "aliases": [
+        "鳌拜（清）"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "鳌拜"
+      ],
+      "descZh": "瓜尔佳氏，满洲镶黄旗人，以战功赐号「巴图鲁」，皮岛、松锦、入关诸役皆在行间，号称满洲第一勇士。顺治崩受遗诏与索尼等四臣辅政，索尼卒后专权跋扈，圈地滥刑、诛杀苏克萨哈。康熙八年，十六岁的玄烨以布库少年擒之于殿上，列罪三十，免死拘禁。",
+      "descEn": "A Guwalgiya of the Bordered Yellow Banner honoured as \"baturu\" for exploits at Pidao, Songjin, and the 1644 entry, called the bravest Manchu of his day. As one of four regents he grew overbearing after Sony's death; in 1669 the sixteen-year-old Kangxi had his wrestling lads seize him in the throne hall on thirty charges."
+    },
+    {
+      "key": "cixi",
+      "zh": "慈禧太后",
+      "en": "Empress Dowager Cixi",
+      "courtesyZh": "叶赫那拉氏 · 咸丰懿贵妃 · 垂帘听政四十七年",
+      "courtesyEn": "Ruler of the Qing for nearly half a century",
+      "dynastyKey": "qing",
+      "span": [
+        1835,
+        1908
+      ],
+      "aliases": [
+        "慈禧",
+        "西太后",
+        "那拉氏",
+        "孝钦显皇后"
+      ],
+      "evCount": 4,
+      "tokens": [
+        "慈禧太后",
+        "慈禧",
+        "西太后"
+      ],
+      "descZh": "叶赫那拉氏，咸丰帝懿贵妃、同治生母。辛酉政变与恭亲王诛肃顺，开两宫垂帘之局；此后掌权四十七年，支持洋务运动而有同治中兴，亦重用守旧、挪海军经费修颐和园；戊戌政变囚光绪、杀六君子，庚子利用义和团致八国联军入京，1901 年后推行新政，1908 年崩。",
+      "descEn": "A Yehe Nara and concubine of Xianfeng who, in the 1861 palace coup, began forty-seven years of rule behind the curtain. She backed the Self-Strengthening movement yet funded the Summer Palace from the navy, crushed the 1898 reforms, and let the Boxers draw foreign armies to Beijing before belatedly launching the New Policies."
+    },
+    {
+      "key": "shidakai",
+      "zh": "石达开",
+      "en": "Shi Dakai",
+      "courtesyZh": "广西贵县人 · 太平天国翼王 · 大渡河",
+      "courtesyEn": "Taiping's Wing King",
+      "dynastyKey": "qing",
+      "span": [
+        1831,
+        1863
+      ],
+      "aliases": [
+        "翼王",
+        "石敢当"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "石达开",
+        "翼王"
+      ],
+      "descZh": "广西贵县人，太平天国翼王，十六岁受访出山，二十岁封王，用兵机敏，清军称「石敢当」。天京事变后遭猜忌出走，率部转战浙闽赣湘，1863 年于大渡河紫打地被困，粮尽乞降以保部众，被押成都凌迟处死，部下亦遭屠戮。",
+      "descEn": "A native of Guixian who joined the Taiping at sixteen and was made Wing King at twenty, so daring that Qing officers called him \"Shi Dares.\" After the 1856 Tianjing purge he led his army alone across five provinces until, trapped starving at the Dadu River, he surrendered to save his men and was executed at Chengdu."
+    },
+    {
+      "key": "yuanshikai",
+      "zh": "袁世凯",
+      "en": "Yuan Shikai",
+      "courtesyZh": "河南项城人 · 北洋新军 · 洪宪帝制",
+      "courtesyEn": "Beiyang commander and would-be emperor",
+      "dynastyKey": "roc",
+      "span": [
+        1859,
+        1916
+      ],
+      "aliases": [
+        "袁慰亭",
+        "袁项城",
+        "洪宪帝"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "袁世凯"
+      ],
+      "descZh": "字慰亭，河南项城人，清末北洋新军缔造者。小站练兵起家，历任直隶总督、军机大臣、外务部尚书；辛亥革命后逼清帝退位，任中华民国首任大总统，旋即解散国会、刺杀宋教仁、镇压二次革命。1915 年接受「二十一条」大部并称帝，改元洪宪，护国战争起，八十三日而废，次年病死。",
+      "descEn": "Styled Weiting of Xiangcheng, creator of the Beiyang Army at Xiaozhan and Qing viceroy. After the 1911 revolution he forced the abdication, became the republic's first president, then dissolved parliament and purged rivals. Accepting most of Japan's Twenty-One Demands and claiming the throne in 1915, he abandoned it in eighty-three days and died."
+    },
+    {
+      "key": "duanqirui",
+      "zh": "段祺瑞",
+      "en": "Duan Qirui",
+      "courtesyZh": "安徽合肥人 · 皖系首领 · 三造共和",
+      "courtesyEn": "Anhui clique leader and thrice-made republic",
+      "dynastyKey": "roc",
+      "span": [
+        1865,
+        1936
+      ],
+      "aliases": [
+        "段芝泉",
+        "皖系"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "段祺瑞"
+      ],
+      "descZh": "字芝泉，安徽合肥人，北洋皖系首领，「北洋三杰」之一。曾赴德学炮兵，小站练兵，民国后任陆军总长、国务总理，三度主导政局，号称「三造共和」；府院之争中与黎元洪争权，借张勋复辟后重掌政权，对德宣战。1920 年直皖战争败后去职，晚居天津，拒附日本扶植之伪政权。",
+      "descEn": "Styled Zhiquan of Hefei, head of the Beiyang Anhui clique and one of its three luminaries. An artillery student in Germany, he served as war minister and thrice as premier, claiming to have \"made the republic three times,\" then lost the 1920 Zhili-Anhui war and retired to Tianjin, refusing to serve the Japanese puppet state."
+    },
+    {
+      "key": "zhangxueliang",
+      "zh": "张学良",
+      "en": "Zhang Xueliang",
+      "courtesyZh": "奉天海城人 · 少帅 · 东北易帜 · 西安事变",
+      "courtesyEn": "Young Marshal who ended the civil war",
+      "dynastyKey": "roc",
+      "span": [
+        1901,
+        2001
+      ],
+      "aliases": [
+        "少帅",
+        "张汉卿"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "张学良"
+      ],
+      "descZh": "字汉卿，奉天海城人，张作霖长子，世称「少帅」。皇姑屯事件后继掌东北，1928 年底宣布东北易帜，助南京政府完成形式统一；九一八事变执行不抵抗撤入关内，1936 年 12 月与杨虎城发动西安事变兵谏蒋介石，促成第二次国共合作，此后被长期软禁五十余年，2001 年逝于夏威夷。",
+      "descEn": "Styled Hanqing of Haicheng, Zhang Zuolin's son and the \"Young Marshal.\" After his father's assassination he rallied the northeast to Nanjing in 1928, withdrew without resistance when Japan invaded in 1931, then in December 1936 kidnapped Chiang Kai-shek at Xi'an to force a united front—spending the next half century under house arrest."
+    },
+    {
+      "key": "puyi",
+      "zh": "溥仪",
+      "en": "Puyi",
+      "courtesyZh": "爱新觉罗氏 · 宣统帝 · 康德皇帝",
+      "courtesyEn": "Last emperor of China",
+      "dynastyKey": "roc",
+      "span": [
+        1906,
+        1967
+      ],
+      "aliases": [
+        "宣统帝",
+        "末代皇帝",
+        "康德皇帝"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "溥仪",
+        "宣统"
+      ],
+      "descZh": "爱新觉罗氏，道光曾孙，1908 年三岁即位，年号宣统，1912 年退位，为清朝及中国帝制最后一位皇帝。后居紫禁城至 1924 年，被逐后寓天津；1932 年任日本扶植的伪满洲国「执政」，后称帝改元康德。1945 年被苏军俘获，1959 年特赦，后任职全国政协，1967 年病逝。",
+      "descEn": "An Aisin Gioro and great-grandson of Daoguang, enthroned at three in 1908 and abdicated in 1912—China's last emperor. Expelled from the Forbidden City in 1924, he became Japan's puppet ruler in Manchuria from 1932, was captured by Soviet troops in 1945, and after a 1959 pardon lived out his life as an ordinary citizen."
+    },
+    {
+      "key": "liushaoqi",
+      "zh": "刘少奇",
+      "en": "Liu Shaoqi",
+      "courtesyZh": "湖南宁乡人 · 安源罢工 · 国家主席",
+      "courtesyEn": "Labor organizer and head of state",
+      "dynastyKey": "prc",
+      "span": [
+        1898,
+        1969
+      ],
+      "aliases": [
+        "刘渭璜"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "刘少奇"
+      ],
+      "descZh": "湖南宁乡人，中共党务与工人运动领导人。1922 年与李立三领导安源路矿一万七千余工人大罢工，为早期工运典范；后长期主持白区工作，1943 年任中央书记处书记，1949 年后任中央人民政府副主席，1959 年当选国家主席。文化大革命中遭诬陷迫害，1969 年含冤病逝于开封，1980 年获平反。",
+      "descEn": "A Ningxiang native who led the celebrated 1922 Anyuan miners' strike with Li Lisan, then ran the party's underground work in Nationalist-held cities. Vice-chairman of the 1949 government and head of state from 1959, he was denounced and hounded to death during the Cultural Revolution and rehabilitated in 1980."
+    }
+  ]
+}

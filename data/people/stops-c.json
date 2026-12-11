@@ -1,0 +1,126 @@
+{
+  "v": 1,
+  "note": "补第三站点：这些人原有 1 条里程碑，被行迹区间吞掉后只剩 2 条。把被吞的那件事用站点形式补回，保证每人 3 个真实节点。",
+  "people": {
+    "mayuan": {
+      "stops": [
+        {"year": 43, "ancientZh": "交趾", "ancientEn": "Jiaozhi", "modernZh": "越南·河内", "coord": [105.85, 21.03],
+         "titleZh": "马援南征交趾", "titleEn": "Ma Yuan campaigns in Jiaozhi",
+         "descZh": "以伏波将军南征，平征侧、征贰姐妹之乱，立铜柱以标汉界，岭南遂定。",
+         "descEn": "As General Who Calms the Waves he crushed the Trung sisters' revolt and set bronze pillars marking the Han frontier, settling the far south."}
+      ]
+    },
+    "hejin": {
+      "stops": [
+        {"year": 189, "ancientZh": "洛阳", "ancientEn": "Luoyang", "modernZh": "洛阳", "coord": [112.451, 34.621],
+         "titleZh": "何进遇害于宫中", "titleEn": "He Jin killed in the palace",
+         "descZh": "谋诛宦官事泄，被张让、段珪诱入嘉德殿前斩之，袁绍遂烧宫门，董卓入洛。",
+         "descEn": "His plot against the eunuchs leaked; lured before the Jiade hall he was beheaded, and the burning of the palace gates opened Luoyang to Dong Zhuo."}
+      ]
+    },
+    "helianbobo": {
+      "stops": [
+        {"year": 407, "ancientZh": "统万城", "ancientEn": "Tongwancheng", "modernZh": "榆林·靖边", "coord": [108.87, 37.99],
+         "titleZh": "赫连勃勃筑统万城", "titleEn": "Helian Bobo builds Tongwancheng",
+         "descZh": "叛后秦自立，称大夏天王，于朔方筑统万城，蒸土筑墙，锥入一寸即杀筑者。",
+         "descEn": "Revolting against Later Qin, he proclaimed the Xia and raised Tongwancheng of rammed earth, killing any mason whose wall yielded to an awl."}
+      ]
+    },
+    "gaochanggong": {
+      "stops": [
+        {"year": 564, "ancientZh": "金墉城", "ancientEn": "Jinyong Fort", "modernZh": "洛阳", "coord": [112.46, 34.72],
+         "titleZh": "高长恭邙山解围", "titleEn": "Gao Changgong relieves Jinyong",
+         "descZh": "北周十万围洛阳，长恭率五百骑突入重围抵金墉城下，脱胄示面，城中军心大振。",
+         "descEn": "With a hundred thousand Zhou troops besieging Luoyang, he broke through with five hundred riders, doffed his mask below Jinyong, and rallied the garrison to victory."}
+      ]
+    },
+    "yuwen_yong": {
+      "stops": [
+        {"year": 572, "ancientZh": "长安", "ancientEn": "Chang'an", "modernZh": "西安", "coord": [108.94, 34.34],
+         "titleZh": "宇文邕诛宇文护", "titleEn": "Yuwen Yong kills his regent",
+         "descZh": "隐忍十二年，于含仁殿亲手以玉珽击倒权臣宇文护，遂亲政，改元建德。",
+         "descEn": "After twelve years of patience he struck down the regent Yuwen Hu with a jade tablet in the Hanren hall, took power, and proclaimed the Jiande era."}
+      ]
+    },
+    "hanqinhu": {
+      "stops": [
+        {"year": 589, "ancientZh": "建康", "ancientEn": "Jiankang", "modernZh": "南京", "coord": [118.801, 32.061],
+         "titleZh": "韩擒虎夜渡采石", "titleEn": "Han Qinhu crosses at Caishi by night",
+         "descZh": "率五百精兵自横江夜渡采石，直取建康朱雀门，于景阳宫枯井中擒陈后主。",
+         "descEn": "With five hundred picked men he crossed the Yangtze by night at Caishi, entered Jiankang's Rosefinch gate, and pulled the last Chen emperor from a well."}
+      ]
+    },
+    "heruobi": {
+      "stops": [
+        {"year": 589, "ancientZh": "蒋山", "ancientEn": "Mount Jiang", "modernZh": "南京·紫金山", "coord": [118.83, 32.07],
+         "titleZh": "贺若弼蒋山破陈", "titleEn": "He Ruobi breaks Chen at Mount Jiang",
+         "descZh": "渡江后于蒋山力战，破陈军主力，进据乐游苑，与韩擒虎争功于文帝前。",
+         "descEn": "After crossing the river he broke the Chen field army in a hard fight at Mount Jiang and occupied Leyouyuan, then quarrelled with Han Qinhu over credit."}
+      ]
+    },
+    "yuwenkai": {
+      "stops": [
+        {"year": 582, "ancientZh": "大兴城", "ancientEn": "Daxing", "modernZh": "西安", "coord": [108.94, 34.34],
+         "titleZh": "宇文恺规划大兴城", "titleEn": "Yuwen Kai lays out Daxing",
+         "descZh": "于龙首原南营新都，以朱雀大街为中轴、东西两市对称，立中古都城典范。",
+         "descEn": "On the plain south of Longshou he laid out the new capital around the Zhuque axis with twin markets, setting the model for medieval Chinese cities."}
+      ]
+    },
+    "lisiyuan": {
+      "stops": [
+        {"year": 926, "ancientZh": "洛阳", "ancientEn": "Luoyang", "modernZh": "洛阳", "coord": [112.451, 34.621],
+         "titleZh": "李嗣源被拥入洛", "titleEn": "Li Siyuan carried into Luoyang",
+         "descZh": "邺都兵变被乱军拥立，率军南下入洛，庄宗死于兴教门，遂即位为明宗。",
+         "descEn": "Hailed emperor by mutinous troops at Yedu, he marched south into Luoyang; with Zhuangzong dead at the Xingjiao gate, he took the throne as Mingzong."}
+      ]
+    },
+    "libian": {
+      "stops": [
+        {"year": 937, "ancientZh": "金陵", "ancientEn": "Jinling", "modernZh": "南京", "coord": [118.801, 32.061],
+         "titleZh": "李昪代吴建南唐", "titleEn": "Li Bian founds the Southern Tang",
+         "descZh": "受杨吴禅让，初国号齐，后复姓李、改号唐，定都金陵，休兵息民。",
+         "descEn": "Accepting Wu's abdication he first named his state Qi, then restored the Li surname and the name Tang, ruling from Jinling in peace."}
+      ]
+    },
+    "liuzhiyuan": {
+      "stops": [
+        {"year": 947, "ancientZh": "太原", "ancientEn": "Taiyuan", "modernZh": "太原", "coord": [112.55, 37.87],
+         "titleZh": "刘知远太原称帝", "titleEn": "Liu Zhiyuan proclaimed at Taiyuan",
+         "descZh": "契丹灭晋北撤，即于太原称帝，国号汉，旋南下入汴，改元乾祐。",
+         "descEn": "When the Khitan withdrew after destroying the Jin, he took the throne at Taiyuan as the Han, then moved south into Kaifeng and proclaimed Qianyou."}
+      ]
+    },
+    "caobin": {
+      "stops": [
+        {"year": 975, "ancientZh": "金陵", "ancientEn": "Jinling", "modernZh": "南京", "coord": [118.801, 32.061],
+         "titleZh": "曹彬克金陵", "titleEn": "Cao Bin takes Jinling",
+         "descZh": "奉「勿伤生灵」之戒，围城逾年而后克，入城秋毫无犯，李煜君臣得全。",
+         "descEn": "Bound by the order to spare the people, he besieged the city for over a year and entered without plunder, so Li Yu's court survived."}
+      ]
+    },
+    "wokuotai": {
+      "stops": [
+        {"year": 1234, "ancientZh": "蔡州", "ancientEn": "Caizhou", "modernZh": "驻马店·汝南", "coord": [114.35, 33.0],
+         "titleZh": "窝阔台灭金于蔡州", "titleEn": "Ögedei ends the Jin at Caizhou",
+         "descZh": "联宋合围蔡州，城破，金哀宗自缢，末帝死于乱军，金亡，蒙古尽有中原。",
+         "descEn": "Allied with Song to storm Caizhou, where the Jin emperor hanged himself and his successor fell in the fighting—ending the Jin and giving the Mongols the plains."}
+      ]
+    },
+    "hongchengchou": {
+      "stops": [
+        {"year": 1642, "ancientZh": "松锦", "ancientEn": "Songjin", "modernZh": "锦州", "coord": [121.13, 41.1],
+         "titleZh": "洪承畴兵败松山", "titleEn": "Hong Chengchou defeated at Songshan",
+         "descZh": "率八总兵十三万援锦州，粮道被断，松山城破被俘，经劝降归清。",
+         "descEn": "Relieving Jinzhou with 130,000 men, he lost his supply lines, was taken when Songshan fell, and after persuasion entered Qing service."}
+      ]
+    },
+    "duoergun": {
+      "stops": [
+        {"year": 1644, "ancientZh": "山海关", "ancientEn": "Shanhai Pass", "modernZh": "秦皇岛·山海关", "coord": [119.75, 40.01],
+         "titleZh": "多尔衮入山海关", "titleEn": "Dorgon enters Shanhai Pass",
+         "descZh": "得吴三桂乞师，率清军自山海关入，与吴军夹击李自成于一片石，自成西走。",
+         "descEn": "Answering Wu Sangui's plea he brought the Qing army through the pass and, joining Wu, broke Li Zicheng at Yipianshi and drove him west."}
+      ]
+    }
+  }
+}

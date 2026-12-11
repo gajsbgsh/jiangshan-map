@@ -1,0 +1,646 @@
+{
+  "v": 1,
+  "note": "人物行迹站点 B：只差两个节点的人（多为籍贯与卒地）。",
+  "people": {
+    "mayuan": {
+      "stops": [
+        {
+          "year": -14,
+          "ancientZh": "茂陵",
+          "ancientEn": "Maoling",
+          "modernZh": "咸阳·兴平",
+          "coord": [
+            108.49,
+            34.3
+          ],
+          "titleZh": "马援生于扶风茂陵",
+          "titleEn": "Ma Yuan born at Maoling",
+          "descZh": "扶风茂陵人，王莽末为郡督邮，后避地凉州，为隗嚣重用。",
+          "descEn": "Born at Maoling in Fufeng, he served as a commandery inspector under Wang Mang before fleeing west to Liangzhou and entering Wei Ao's service."
+        },
+        {
+          "year": 49,
+          "ancientZh": "壶头山",
+          "ancientEn": "Hutou Mountain",
+          "modernZh": "怀化·沅陵",
+          "coord": [
+            110.39,
+            28.46
+          ],
+          "titleZh": "马援卒于壶头",
+          "titleEn": "Ma Yuan dies at Hutou",
+          "descZh": "南征武陵五溪蛮，遇暑疫，穿石为室以避炎气，病卒军中，应马革裹尸之誓。",
+          "descEn": "Campaigning against the Wuling tribes in summer heat and plague, he cut caves into the cliffs for shelter and died in camp, true to his oath to be buried in horsehide."
+        }
+      ]
+    },
+    "wangyun": {
+      "stops": [
+        {
+          "year": 137,
+          "ancientZh": "祁县",
+          "ancientEn": "Qi County",
+          "modernZh": "晋中·祁县",
+          "coord": [
+            112.33,
+            37.36
+          ],
+          "titleZh": "王允生于太原祁县",
+          "titleEn": "Wang Yun born at Qi",
+          "descZh": "太原祁县人，出身官宦，少有大节，郭林宗见而奇之。",
+          "descEn": "A native of Qi county in Taiyuan from an official family, he showed integrity young and was singled out for praise by Guo Tai."
+        },
+        {
+          "year": 189,
+          "ancientZh": "洛阳",
+          "ancientEn": "Luoyang",
+          "modernZh": "洛阳",
+          "coord": [
+            112.451,
+            34.621
+          ],
+          "titleZh": "王允拜河南尹",
+          "titleEn": "Wang Yun made governor of Henan",
+          "descZh": "何进召为从事中郎，迁河南尹，董卓入京后改拜尚书令。",
+          "descEn": "Called to Luoyang by He Jin, he became governor of Henan and then, after Dong Zhuo seized the capital, its chief secretary."
+        }
+      ]
+    },
+    "shichong": {
+      "stops": [
+        {
+          "year": 249,
+          "ancientZh": "南皮",
+          "ancientEn": "Nanpi",
+          "modernZh": "沧州·南皮",
+          "coord": [
+            116.71,
+            38.04
+          ],
+          "titleZh": "石崇生于渤海南皮",
+          "titleEn": "Shi Chong born at Nanpi",
+          "descZh": "渤海南皮人，父石苞为晋大司马，崇以门荫入仕，累迁散骑常侍。",
+          "descEn": "Born at Nanpi in Bohai to Shi Bao, a Jin grand marshal, he entered office by family privilege and rose to mounted attendant."
+        },
+        {
+          "year": 290,
+          "ancientZh": "荆州",
+          "ancientEn": "Jingzhou",
+          "modernZh": "荆州",
+          "coord": [
+            112.24,
+            30.33
+          ],
+          "titleZh": "石崇刺荆州劫商致富",
+          "titleEn": "Shi Chong grows rich as governor of Jingzhou",
+          "descZh": "出为荆州刺史，劫掠远使商客，致财产丰积，遂筑金谷园斗富。",
+          "descEn": "As governor of Jingzhou he plundered travelling merchants, amassing the fortune that later funded his Golden Valley garden and his rivalry with Wang Kai."
+        }
+      ]
+    },
+    "luji": {
+      "stops": [
+        {
+          "year": 261,
+          "ancientZh": "吴县",
+          "ancientEn": "Wuxian",
+          "modernZh": "苏州",
+          "coord": [
+            120.62,
+            31.3
+          ],
+          "titleZh": "陆机生于吴郡吴县",
+          "titleEn": "Lu Ji born at Wuxian",
+          "descZh": "吴郡吴县华亭人，陆逊之孙、陆抗之子，少有异才，文章冠世。",
+          "descEn": "Born at Huating in Wuxian, grandson of Lu Xun and son of Lu Kang, he showed rare talent as a boy and was reckoned the finest writer of his age."
+        },
+        {
+          "year": 280,
+          "ancientZh": "洛阳",
+          "ancientEn": "Luoyang",
+          "modernZh": "洛阳",
+          "coord": [
+            112.451,
+            34.621
+          ],
+          "titleZh": "陆机入洛",
+          "titleEn": "Lu Ji enters Luoyang",
+          "descZh": "吴亡后与弟陆云退居故里十年，太康末入洛阳，张华叹「伐吴之役，利获二俊」。",
+          "descEn": "After Wu's fall he withdrew home for ten years, then entered Luoyang, where Zhang Hua sighed that the conquest of Wu had yielded \"two talents.\""
+        }
+      ]
+    },
+    "taokan": {
+      "stops": [
+        {
+          "year": 259,
+          "ancientZh": "鄱阳",
+          "ancientEn": "Poyang",
+          "modernZh": "上饶·鄱阳",
+          "coord": [
+            116.7,
+            29
+          ],
+          "titleZh": "陶侃生于鄱阳",
+          "titleEn": "Tao Kan born at Poyang",
+          "descZh": "鄱阳人，少孤贫，为县吏，以运甓自励，后举孝廉入洛阳。",
+          "descEn": "Born poor at Poyang, he worked as a county clerk and disciplined himself by hauling bricks before being recommended to Luoyang."
+        },
+        {
+          "year": 315,
+          "ancientZh": "广州",
+          "ancientEn": "Guangzhou",
+          "modernZh": "广州",
+          "coord": [
+            113.26,
+            23.13
+          ],
+          "titleZh": "陶侃为广州刺史",
+          "titleEn": "Tao Kan made governor of Guangzhou",
+          "descZh": "平杜弢后出为广州刺史，在州无事则朝运百甓于斋外、暮运于斋内。",
+          "descEn": "After crushing Du Tao he governed Guangzhou, where in idle days he carried a hundred bricks out of his study each morning and back each evening to keep fit."
+        }
+      ]
+    },
+    "huanxuan": {
+      "stops": [
+        {
+          "year": 369,
+          "ancientZh": "龙亢",
+          "ancientEn": "Longkang",
+          "modernZh": "蚌埠·怀远",
+          "coord": [
+            117.13,
+            32.97
+          ],
+          "titleZh": "桓玄生于谯国龙亢",
+          "titleEn": "Huan Xuan born at Longkang",
+          "descZh": "谯国龙亢人，大司马桓温幼子，五岁袭爵南郡公。",
+          "descEn": "Born at Longkang in Qiao commandery, the youngest son of the great general Huan Wen, he inherited the title Duke of Nanjun at five."
+        },
+        {
+          "year": 403,
+          "ancientZh": "建康",
+          "ancientEn": "Jiankang",
+          "modernZh": "南京",
+          "coord": [
+            118.801,
+            32.061
+          ],
+          "titleZh": "桓玄篡晋称帝",
+          "titleEn": "Huan Xuan usurps the Jin throne",
+          "descZh": "入建康执政，废安帝自立，国号楚，改元永始，仅八十三日而败。",
+          "descEn": "Ruling Jiankang, he deposed Emperor An and proclaimed the Chu dynasty, holding the throne only eighty-three days before his flight and death."
+        }
+      ]
+    },
+    "helianbobo": {
+      "stops": [
+        {
+          "year": 381,
+          "ancientZh": "朔方",
+          "ancientEn": "Shuofang",
+          "modernZh": "巴彦淖尔",
+          "coord": [
+            107.4,
+            40.75
+          ],
+          "titleZh": "赫连勃勃生于朔方",
+          "titleEn": "Helian Bobo born in Shuofang",
+          "descZh": "匈奴铁弗部，父刘卫辰据朔方，为北魏所灭，勃勃奔后秦。",
+          "descEn": "Born into the Tiefu Xiongnu whose father held Shuofang until Northern Wei destroyed him, he fled to Later Qin."
+        },
+        {
+          "year": 418,
+          "ancientZh": "长安",
+          "ancientEn": "Chang'an",
+          "modernZh": "西安",
+          "coord": [
+            108.94,
+            34.34
+          ],
+          "titleZh": "赫连勃勃入长安称帝",
+          "titleEn": "Helian Bobo enters Chang'an",
+          "descZh": "乘刘裕东归，破其留守军于青泥，入长安灞上即皇帝位。",
+          "descEn": "Exploiting Liu Yu's withdrawal east, he broke the garrison at Qingni and took Chang'an, mounting the throne on the Ba riverside."
+        }
+      ]
+    },
+    "chenqingzhi": {
+      "stops": [
+        {
+          "year": 484,
+          "ancientZh": "义兴国山",
+          "ancientEn": "Guoshan, Yixing",
+          "modernZh": "无锡·宜兴",
+          "coord": [
+            119.82,
+            31.36
+          ],
+          "titleZh": "陈庆之生于义兴国山",
+          "titleEn": "Chen Qingzhi born at Guoshan",
+          "descZh": "义兴国山人，少为梁武帝随从，不娴弓马而善抚将士。",
+          "descEn": "Born at Guoshan in Yixing, he served as a retainer of the future Emperor Wu, poor at archery but gifted at inspiring troops."
+        },
+        {
+          "year": 527,
+          "ancientZh": "涡阳",
+          "ancientEn": "Woyang",
+          "modernZh": "亳州·涡阳",
+          "coord": [
+            116.22,
+            33.51
+          ],
+          "titleZh": "陈庆之涡阳破魏",
+          "titleEn": "Chen Qingzhi breaks Wei at Woyang",
+          "descZh": "与魏军相持连月，一日之内连陷四垒，俘斩甚众，梁军威震淮北。",
+          "descEn": "After months of standoff at Woyang he stormed four forts in a single day, capturing and killing in numbers that shook the Huai region."
+        }
+      ]
+    },
+    "gaochanggong": {
+      "stops": [
+        {
+          "year": 541,
+          "ancientZh": "邺",
+          "ancientEn": "Ye",
+          "modernZh": "邯郸·临漳",
+          "coord": [
+            114.39,
+            36.1
+          ],
+          "titleZh": "高长恭生于邺",
+          "titleEn": "Gao Changgong born at Ye",
+          "descZh": "北齐宗室，文襄帝高澄第四子，封兰陵王，貌柔心壮，音容兼美。",
+          "descEn": "A Northern Qi prince, fourth son of Gao Cheng, enfeoffed Prince of Lanling—gentle in face, bold in heart, and a fine singer."
+        },
+        {
+          "year": 573,
+          "ancientZh": "邺",
+          "ancientEn": "Ye",
+          "modernZh": "邯郸·临漳",
+          "coord": [
+            114.39,
+            36.1
+          ],
+          "titleZh": "高长恭赐死于邺",
+          "titleEn": "Gao Changgong forced to die at Ye",
+          "descZh": "邙山战后威名日盛，后主高纬忌之，遣使赐鸩，妃郑氏劝诣阙自陈而不果。",
+          "descEn": "Famed after Mangshan, he was feared by the young emperor Gao Wei, who sent poison; his wife urged him to plead at court, but he drank instead."
+        }
+      ]
+    },
+    "yuwen_yong": {
+      "stops": [
+        {
+          "year": 543,
+          "ancientZh": "同州",
+          "ancientEn": "Tongzhou",
+          "modernZh": "渭南·大荔",
+          "coord": [
+            109.94,
+            34.8
+          ],
+          "titleZh": "宇文邕生于同州",
+          "titleEn": "Yuwen Yong born at Tongzhou",
+          "descZh": "宇文泰第四子，生于同州，性沉毅有智谋，即位后隐忍十二年。",
+          "descEn": "Fourth son of Yuwen Tai, born at Tongzhou, he was patient and calculating, biding twelve years before seizing power from his regent."
+        },
+        {
+          "year": 577,
+          "ancientZh": "邺",
+          "ancientEn": "Ye",
+          "modernZh": "邯郸·临漳",
+          "coord": [
+            114.39,
+            36.1
+          ],
+          "titleZh": "宇文邕入邺灭北齐",
+          "titleEn": "Yuwen Yong takes Ye and ends Northern Qi",
+          "descZh": "亲率大军东讨，破晋阳，入邺城，擒齐后主，北方复归统一。",
+          "descEn": "Leading his army east in person, he stormed Jinyang, entered Ye, and captured the Qi sovereign, reuniting the north after decades of division."
+        }
+      ]
+    },
+    "hanqinhu": {
+      "stops": [
+        {
+          "year": 538,
+          "ancientZh": "东垣",
+          "ancientEn": "Dongyuan",
+          "modernZh": "洛阳·新安",
+          "coord": [
+            112.13,
+            34.73
+          ],
+          "titleZh": "韩擒虎生于河南东垣",
+          "titleEn": "Han Qinhu born at Dongyuan",
+          "descZh": "河南东垣人，父韩雄为北周大将军，擒虎少有胆略，以军功袭爵。",
+          "descEn": "Born at Dongyuan in Henan to a Northern Zhou general, he showed daring young and inherited his father's title through battlefield merit."
+        },
+        {
+          "year": 592,
+          "ancientZh": "凉州",
+          "ancientEn": "Liangzhou",
+          "modernZh": "武威",
+          "coord": [
+            102.64,
+            37.93
+          ],
+          "titleZh": "韩擒虎出镇凉州",
+          "titleEn": "Han Qinhu posted to Liangzhou",
+          "descZh": "灭陈后以功进上柱国，出为凉州总管，御突厥于河西，同年卒。",
+          "descEn": "Made a pillar of state after conquering Chen, he was posted to Liangzhou to guard the Hexi corridor against the Turks and died there the same year."
+        }
+      ]
+    },
+    "heruobi": {
+      "stops": [
+        {
+          "year": 544,
+          "ancientZh": "洛阳",
+          "ancientEn": "Luoyang",
+          "modernZh": "洛阳",
+          "coord": [
+            112.451,
+            34.621
+          ],
+          "titleZh": "贺若弼生于洛阳",
+          "titleEn": "He Ruobi born at Luoyang",
+          "descZh": "洛阳人，父贺若敦为北周名将，临终以锥刺其舌，戒以慎口。",
+          "descEn": "Born at Luoyang to the Northern Zhou general He Ruodun, who on his deathbed pierced his son's tongue with an awl as a warning against careless speech."
+        },
+        {
+          "year": 607,
+          "ancientZh": "长安",
+          "ancientEn": "Chang'an",
+          "modernZh": "西安",
+          "coord": [
+            108.94,
+            34.34
+          ],
+          "titleZh": "贺若弼坐罪被诛",
+          "titleEn": "He Ruobi executed at Chang'an",
+          "descZh": "以私议朝政、怨望朝廷下狱，隋炀帝以其先朝旧功欲贷之，终坐诽谤伏诛。",
+          "descEn": "Jailed for criticising policy and resenting the court, he was spared at first for old merit but finally executed for slander—his father's warning come true."
+        }
+      ]
+    },
+    "yuwenkai": {
+      "stops": [
+        {
+          "year": 555,
+          "ancientZh": "朔方",
+          "ancientEn": "Shuofang",
+          "modernZh": "巴彦淖尔",
+          "coord": [
+            107.4,
+            40.75
+          ],
+          "titleZh": "宇文恺生于朔方",
+          "titleEn": "Yuwen Kai born in Shuofang",
+          "descZh": "字安乐，朔方人，北周宗室之后，入隋为营新都副监。",
+          "descEn": "Styled Anle of Shuofang, a descendant of the Northern Zhou royal house, he became deputy director of the new capital's construction under Sui."
+        },
+        {
+          "year": 605,
+          "ancientZh": "洛阳",
+          "ancientEn": "Luoyang",
+          "modernZh": "洛阳",
+          "coord": [
+            112.451,
+            34.621
+          ],
+          "titleZh": "宇文恺营建东都洛阳",
+          "titleEn": "Yuwen Kai builds the Eastern Capital",
+          "descZh": "受诏营东都，以洛水贯都、里坊如棋，月余而成大体，又造观风行殿。",
+          "descEn": "Ordered to build the Eastern Capital, he threaded the Luo River through a grid of wards and raised its frame in a month, also devising a dismantlable travelling palace."
+        }
+      ]
+    },
+    "lisiyuan": {
+      "stops": [
+        {
+          "year": 867,
+          "ancientZh": "应州",
+          "ancientEn": "Yingzhou",
+          "modernZh": "朔州·应县",
+          "coord": [
+            113.19,
+            39.55
+          ],
+          "titleZh": "李嗣源生于应州金城",
+          "titleEn": "Li Siyuan born at Yingzhou",
+          "descZh": "沙陀部人，生于应州金城，本名邈佶烈，为李克用养子，号十三太保。",
+          "descEn": "A Shatuo born at Yingzhou, originally named Miaoqilie, he was adopted by Li Keyong and became one of the Thirteen Taibao."
+        },
+        {
+          "year": 933,
+          "ancientZh": "洛阳",
+          "ancientEn": "Luoyang",
+          "modernZh": "洛阳",
+          "coord": [
+            112.451,
+            34.621
+          ],
+          "titleZh": "李嗣源崩于洛阳",
+          "titleEn": "Li Siyuan dies at Luoyang",
+          "descZh": "晚年诸子争立，次子从荣举兵败死，明宗闻变惊恸，病崩于洛阳宫中。",
+          "descEn": "In his last years his sons fought for the succession; when his second son's coup failed, the stunned emperor died in his palace at Luoyang."
+        }
+      ]
+    },
+    "libian": {
+      "stops": [
+        {
+          "year": 888,
+          "ancientZh": "彭城",
+          "ancientEn": "Pengcheng",
+          "modernZh": "徐州",
+          "coord": [
+            117.18,
+            34.26
+          ],
+          "titleZh": "李昪生于徐州彭城",
+          "titleEn": "Li Bian born at Pengcheng",
+          "descZh": "徐州彭城人，六岁而孤，流落濠泗间，为杨行密所掠，养于徐温。",
+          "descEn": "Born at Pengcheng and orphaned at six, he wandered the Huai region until Yang Xingmi took him in and gave him to Xu Wen to raise."
+        },
+        {
+          "year": 943,
+          "ancientZh": "金陵",
+          "ancientEn": "Jinling",
+          "modernZh": "南京",
+          "coord": [
+            118.801,
+            32.061
+          ],
+          "titleZh": "李昪卒于金陵",
+          "titleEn": "Li Bian dies at Jinling",
+          "descZh": "晚年服方士丹药，躁怒成疾，疽发于背而崩，遗命薄葬，子李璟继位。",
+          "descEn": "Addicted to alchemists' elixirs, he grew irascible and died of a back abscess, ordering a plain burial and leaving the throne to his son Li Jing."
+        }
+      ]
+    },
+    "liuzhiyuan": {
+      "stops": [
+        {
+          "year": 895,
+          "ancientZh": "太原",
+          "ancientEn": "Taiyuan",
+          "modernZh": "太原",
+          "coord": [
+            112.55,
+            37.87
+          ],
+          "titleZh": "刘知远生于太原",
+          "titleEn": "Liu Zhiyuan born at Taiyuan",
+          "descZh": "沙陀部人，生于太原，少为李嗣源部下马卒，以沉默寡言、面有异相见称。",
+          "descEn": "A Shatuo born at Taiyuan, he began as a stable hand under Li Siyuan and was noted for his silence and remarkable appearance."
+        },
+        {
+          "year": 948,
+          "ancientZh": "开封",
+          "ancientEn": "Kaifeng",
+          "modernZh": "开封",
+          "coord": [
+            114.31,
+            34.8
+          ],
+          "titleZh": "刘知远崩于汴京",
+          "titleEn": "Liu Zhiyuan dies at Kaifeng",
+          "descZh": "入汴京称帝未及一年，长子承训先卒，闻之恸哭致病，崩于万岁殿。",
+          "descEn": "Emperor at Kaifeng less than a year, he wept himself into illness when his eldest son died first, and passed away in the Wansui hall."
+        }
+      ]
+    },
+    "caobin": {
+      "stops": [
+        {
+          "year": 931,
+          "ancientZh": "灵寿",
+          "ancientEn": "Lingshou",
+          "modernZh": "石家庄·灵寿",
+          "coord": [
+            114.38,
+            38.31
+          ],
+          "titleZh": "曹彬生于真定灵寿",
+          "titleEn": "Cao Bin born at Lingshou",
+          "descZh": "真定灵寿人，周太祖贵妃之甥，仕后周为引进使，入宋为客省使。",
+          "descEn": "Born at Lingshou in Zhending, nephew of a Later Zhou imperial consort, he served Zhou as an envoy and entered Song service as reception commissioner."
+        },
+        {
+          "year": 999,
+          "ancientZh": "开封",
+          "ancientEn": "Kaifeng",
+          "modernZh": "开封",
+          "coord": [
+            114.31,
+            34.8
+          ],
+          "titleZh": "曹彬卒于开封",
+          "titleEn": "Cao Bin dies at Kaifeng",
+          "descZh": "真宗即位复起为枢密使，咸平二年病卒，家无余财，真宗亲临哭之。",
+          "descEn": "Restored to the privy seal under Zhenzong, he died at Kaifeng leaving no surplus wealth; the emperor wept at his bedside in person."
+        }
+      ]
+    },
+    "hongchengchou": {
+      "stops": [
+        {
+          "year": 1593,
+          "ancientZh": "南安",
+          "ancientEn": "Nan'an",
+          "modernZh": "泉州·南安",
+          "coord": [
+            118.39,
+            24.9
+          ],
+          "titleZh": "洪承畴生于福建南安",
+          "titleEn": "Hong Chengchou born at Nan'an",
+          "descZh": "福建南安人，万历四十四年进士，历官陕西三边总督，专办流寇。",
+          "descEn": "A native of Nan'an in Fujian and a 1616 graduate, he rose to governor-general of the three Shaanxi frontiers and was tasked with hunting the rebels."
+        },
+        {
+          "year": 1665,
+          "ancientZh": "京师",
+          "ancientEn": "Beijing",
+          "modernZh": "北京",
+          "coord": [
+            116.4,
+            39.9
+          ],
+          "titleZh": "洪承畴卒于北京",
+          "titleEn": "Hong Chengchou dies at Beijing",
+          "descZh": "康熙四年卒于京邸，谥文襄；乾隆时被列入《贰臣传》，功业与名节两难。",
+          "descEn": "He died at his Beijing residence in 1665 with the posthumous name Wenxiang, later entered by Qianlong in the Register of Turncoat Officials."
+        }
+      ]
+    },
+    "aobai": {
+      "stops": [
+        {
+          "year": 1641,
+          "ancientZh": "松锦",
+          "ancientEn": "Songjin",
+          "modernZh": "锦州",
+          "coord": [
+            121.13,
+            41.1
+          ],
+          "titleZh": "鳌拜战松锦",
+          "titleEn": "Oboi fights at Songjin",
+          "descZh": "从攻锦州，五战皆捷，以军功赐号巴图鲁；明军十三万溃于松山。",
+          "descEn": "Attacking Jinzhou he won five engagements in a row and was named baturu, as the 130,000-strong Ming relief army collapsed at Songshan."
+        },
+        {
+          "year": 1644,
+          "ancientZh": "京师",
+          "ancientEn": "Beijing",
+          "modernZh": "北京",
+          "coord": [
+            116.4,
+            39.9
+          ],
+          "titleZh": "鳌拜随军入关",
+          "titleEn": "Oboi enters China with the Qing army",
+          "descZh": "随多尔衮入山海关，败李自成于一片石，追至望都，为入关先锋之一。",
+          "descEn": "Entering through Shanhai Pass under Dorgon, he broke Li Zicheng at Yipianshi and pursued him to Wangdu as one of the invasion's spearheads."
+        }
+      ]
+    },
+    "hejin": {
+      "stops": [
+        {
+          "year": 135,
+          "ancientZh": "南阳",
+          "ancientEn": "Nanyang",
+          "modernZh": "南阳",
+          "coord": [
+            112.53,
+            32.99
+          ],
+          "titleZh": "何进生于南阳宛县",
+          "titleEn": "He Jin born at Wan",
+          "descZh": "南阳宛人，屠户出身，同父异母妹入宫为贵人，后立为皇后。",
+          "descEn": "Born at Wan in Nanyang to a butcher's family, he rose when his half-sister entered the palace and became empress."
+        },
+        {
+          "year": 188,
+          "ancientZh": "洛阳",
+          "ancientEn": "Luoyang",
+          "modernZh": "洛阳",
+          "coord": [
+            112.451,
+            34.621
+          ],
+          "titleZh": "何进拜大将军",
+          "titleEn": "He Jin made general-in-chief",
+          "descZh": "以皇后兄拜大将军，领兵屯京师，与十常侍争权，朝政遂分。",
+          "descEn": "As the empress's brother he was made general-in-chief and garrisoned the capital, splitting the court in his feud with the Ten Eunuchs."
+        }
+      ]
+    }
+  }
+}

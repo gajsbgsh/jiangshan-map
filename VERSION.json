@@ -1,6 +1,6 @@
 {
   "name": "jiangshan-map",
-  "version": "2.12.2",
+  "version": "2.13.0",
   "upstream": "DeanChensj/jiangshan-map",
   "note": "本仓库在上游基础上接入诗词模块。version 为本仓库版本，与上游版本不通用；改动前请先看 CHANGELOG.md。",
   "poetry": {
@@ -65,5 +65,22 @@
     "extraEvents": 23,
     "totalMilestones": 565,
     "sameYearPoems": 110
+  },
+  "people": {
+    "total": 242,
+    "added": 57,
+    "lazyTier": 156,
+    "coreTier": 86,
+    "minEventsPerPerson": 3,
+    "stops": "profile.stops（籍贯—功业地—卒地）",
+    "source": "data/people/people-*.json + stops-*.json",
+    "builder": "scripts/build_people_extra.js",
+    "target": "js/lore_detail.js",
+    "skipped": [
+      "庄子",
+      "张角",
+      "李春"
+    ],
+    "note": "evCount<=4 进 PERSON_PROFILES_LAZY，首屏不增"
   }
 }

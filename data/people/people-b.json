@@ -1,0 +1,427 @@
+{
+  "v": 1,
+  "note": "人物增补层 B：南北朝末至北宋。",
+  "people": [
+    {
+      "key": "xiaodaocheng",
+      "zh": "萧道成",
+      "en": "Xiao Daocheng",
+      "courtesyZh": "兰陵人 · 南齐高帝 · 宋末执政",
+      "courtesyEn": "Founder of the Southern Qi",
+      "dynastyKey": "nanbei",
+      "span": [
+        427,
+        482
+      ],
+      "aliases": [
+        "萧绍伯",
+        "齐高帝"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "萧道成"
+      ],
+      "descZh": "字绍伯，兰陵人，出身兰陵萧氏。宋明帝时以军功镇淮阴，平刘休范、刘子勋之乱，官至司空、录尚书事。升明元年杀后废帝，立顺帝，尽诛沈攸之等异己，三年受禅建齐，是为齐高帝。在位四年崇尚节俭，禁奢靡、罢御府，南朝宋末以来凋敝稍苏。",
+      "descEn": "Styled Shaobo of Lanling, a Southern Song general who crushed two princely revolts and rose to the chancellery. He killed the deposed emperor's successor, installed a puppet, then took the throne in 479 as founding emperor of Qi, governing frugally for four years and checking the extravagance of the late Song court."
+    },
+    {
+      "key": "chenqingzhi",
+      "zh": "陈庆之",
+      "en": "Chen Qingzhi",
+      "courtesyZh": "义兴国山人 · 白马军 · 千兵万马避白袍",
+      "courtesyEn": "White-robed commander of Liang",
+      "dynastyKey": "nanbei",
+      "span": [
+        484,
+        539
+      ],
+      "aliases": [
+        "陈子云",
+        "白袍将军"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "陈庆之"
+      ],
+      "descZh": "字子云，义兴国山人，梁武帝随从出身，不擅骑射而善抚士卒。大通元年率七千白袍军护送元颢北还，十四旬内历四十七战、取三十二城，直入洛阳，洛阳童谣「名师大将莫自牢，千兵万马避白袍」；后遇尔朱荣大军，军散于嵩高水涨，独身逃归，晚年镇北境御侯景。",
+      "descEn": "Styled Ziyun of Yixing, a Liang emperor's attendant who could not ride or shoot but inspired his men. In 529 he led seven thousand white-cloaked troops through forty-seven battles and thirty-two cities to enter Luoyang, whence the rhyme \"a thousand armies avoid the white robe\"; his force dissolved at the Songgao flood."
+    },
+    {
+      "key": "gaochanggong",
+      "zh": "高长恭",
+      "en": "Gao Changgong",
+      "courtesyZh": "北齐兰陵王 · 邙山大捷 · 《兰陵王入阵曲》",
+      "courtesyEn": "Prince of Lanling, masked warrior",
+      "dynastyKey": "nanbei",
+      "span": [
+        541,
+        573
+      ],
+      "aliases": [
+        "兰陵王",
+        "高肃",
+        "高孝瓘"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "高长恭",
+        "兰陵王"
+      ],
+      "descZh": "名肃，一名孝瓘，北齐宗室，封兰陵王。貌柔美而勇武，每战戴面具以临阵。河清三年邙山之战，北周十万围洛阳，长恭率五百骑突入重围抵金墉城下，脱胄示面，城上军心大振，遂大破周军，武士歌之，为《兰陵王入阵曲》。后主忌其威名，赐鸩而死。",
+      "descEn": "Named Su, a Northern Qi prince whose beauty belied his ferocity; he wore a mask into battle. At Mangshan in 564 his five hundred riders broke a hundred-thousand-strong Northern Zhou siege of Luoyang, and the troops' victory song became the famous Prince of Lanling Entering the Ranks. His suspicious cousin poisoned him."
+    },
+    {
+      "key": "yuwen_yong",
+      "zh": "宇文邕",
+      "en": "Yuwen Yong",
+      "courtesyZh": "北周武帝 · 灭佛 · 平齐",
+      "courtesyEn": "Emperor Wu of Northern Zhou",
+      "dynastyKey": "nanbei",
+      "span": [
+        543,
+        578
+      ],
+      "aliases": [
+        "北周武帝",
+        "宇文祢罗突"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "宇文邕",
+        "北周武帝"
+      ],
+      "descZh": "鲜卑宇文部人，北周第三代皇帝。即位后隐忍十二年，建德元年诛权臣宇文护亲政，随即罢佛教、道士，令僧道还俗充军以富国强兵；建德六年东灭北齐，统一北方。躬行节俭、用法严明，正欲北伐突厥、南下平陈，三十余岁暴病而卒，统一之业留与杨坚。",
+      "descEn": "The third Northern Zhou emperor, a Xianbei who endured twelve years under his regent cousin before killing him in 572. He then suppressed Buddhism and Daoism to swell his treasury and army, conquered Northern Qi in 577 to unify the north, and died at thirty-six just as he prepared to march south."
+    },
+    {
+      "key": "yuwenkai",
+      "zh": "宇文恺",
+      "en": "Yuwen Kai",
+      "courtesyZh": "朔方人 · 大兴城 · 洛阳城 · 广通渠",
+      "courtesyEn": "Architect of Sui's capitals",
+      "dynastyKey": "sui",
+      "span": [
+        555,
+        612
+      ],
+      "aliases": [
+        "宇文安乐"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "宇文恺"
+      ],
+      "descZh": "字安乐，朔方人，北周宗室之后，隋代最杰出的建筑家。开皇二年受诏于龙首原南规划大兴城，以棋盘街衢、东西两市立中古世界最大都城典范；大业元年营建东都洛阳，又主持开凿广通渠通渭漕、造观风行殿与六合城，皆可拆装移动，为隋唐都城制度奠基。",
+      "descEn": "Styled Anle of Shuofang, a Sui architect of Northern Zhou royal descent. In 582 he laid out Daxing with its grid streets and twin markets—the largest planned capital of the medieval world—then built the Eastern Capital Luoyang, cut the Guangtong canal, and devised portable palace halls for the emperor's campaigns."
+    },
+    {
+      "key": "hanqinhu",
+      "zh": "韩擒虎",
+      "en": "Han Qinhu",
+      "courtesyZh": "河南东垣人 · 上柱国 · 渡江灭陈",
+      "courtesyEn": "Sui general who took the Chen capital",
+      "dynastyKey": "sui",
+      "span": [
+        538,
+        592
+      ],
+      "aliases": [
+        "韩擒豹"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "韩擒虎"
+      ],
+      "descZh": "字子通，河南东垣人，隋初名将，以胆略著称，屡挫突厥。开皇八年为庐州总管，次年正月率五百精兵夜渡采石，直取建康朱雀门，擒陈后主于枯井，陈亡。以功进上柱国，与贺若弼争功于文帝前，后出镇凉州御突厥，五十五岁卒。",
+      "descEn": "Styled Zitong of Henan, famed for daring against the Turks. In 589 he crossed the Yangtze at Caishi with five hundred picked men by night, entered Jiankang, and pulled the last Chen emperor from a well—ending three centuries of division. He and He Ruobi then quarrelled over precedence before Emperor Wen."
+    },
+    {
+      "key": "heruobi",
+      "zh": "贺若弼",
+      "en": "He Ruobi",
+      "courtesyZh": "洛阳人 · 上柱国 · 蒋山破陈",
+      "courtesyEn": "Sui general at the Jiangshan battle",
+      "dynastyKey": "sui",
+      "span": [
+        544,
+        607
+      ],
+      "aliases": [
+        "贺若辅伯"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "贺若弼"
+      ],
+      "descZh": "字辅伯，洛阳人，父贺若敦以舌祸死，临终锥刺其舌戒之慎言。仕隋为吴州总管，镇江北，以换防张扬、沿江狩猎惑敌。开皇九年渡江，于蒋山力战破陈军主力，进据乐游苑。性刚愎好争功，后以私议朝政、怨望被诛。",
+      "descEn": "Styled Fubo of Luoyang, whose father on his deathbed pierced his tongue with an awl as a warning against loose speech. Feigning routine troop rotations to deceive Chen, he crossed the Yangtze in 589 and broke the Chen field army at Mount Jiang. His quarrelsome arrogance eventually cost him his head."
+    },
+    {
+      "key": "limi",
+      "zh": "李密",
+      "en": "Li Mi",
+      "courtesyZh": "辽东襄平人 · 瓦岗军 · 魏公",
+      "courtesyEn": "Leader of the Wagang rebels",
+      "dynastyKey": "sui",
+      "span": [
+        582,
+        619
+      ],
+      "aliases": [
+        "李玄邃",
+        "魏公"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "李密"
+      ],
+      "descZh": "字玄邃，辽东襄平人，曾祖李弼为西魏八柱国。隋末投瓦岗军翟让，说其取兴洛仓开仓赈饥，众至数十万，号魏公，发布讨隋檄文「罄南山之竹，书罪无穷」。后用计杀翟让，部众离心；邙山之战为王世充所败，西奔李渊，旋以叛逃被杀。",
+      "descEn": "Styled Xuansui, great-grandson of a Western Wei pillar general. Joining the Wagang bandits, he seized the Xingluo granary and opened it to the starving, gathering hundreds of thousands and issuing the celebrated indictment of Sui misrule. Killing his own ally cost him loyalty, and Wang Shichong crushed him at Mangshan in 618."
+    },
+    {
+      "key": "yuwenhuaji",
+      "zh": "宇文化及",
+      "en": "Yuwen Huaji",
+      "courtesyZh": "代郡武川人 · 江都之变 · 许帝",
+      "courtesyEn": "Killer of Emperor Yang of Sui",
+      "dynastyKey": "sui",
+      "span": [
+        570,
+        619
+      ],
+      "spanUnknown": "birth",
+      "aliases": [
+        "宇文智及之兄"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "宇文化及"
+      ],
+      "descZh": "代郡武川人，宇文述之子，性贪冒而谄事隋炀帝。大业十四年与弟智及、司马德戡于江都发动兵变，缢杀炀帝，拥秦王杨浩为帝，率骁果十万北归，为李密所败。退据聊城，鸩杀杨浩自立，国号许，旋被窦建德攻破擒杀。",
+      "descEn": "Son of the general Yuwen Shu, a greedy courtier of Emperor Yang. In 618 at Jiangdu he led the palace guard mutiny that strangled the emperor, then marched the elite Xiaoguo troops north, was beaten by Li Mi, and after poisoning his puppet and proclaiming the Xu dynasty was taken and killed by Dou Jiande at Liaocheng."
+    },
+    {
+      "key": "taipinggongzhu",
+      "zh": "太平公主",
+      "en": "Princess Taiping",
+      "courtesyZh": "唐高宗与武则天幼女 · 唐隆政变",
+      "courtesyEn": "Tang princess who made and unmade emperors",
+      "dynastyKey": "tang",
+      "span": [
+        665,
+        713
+      ],
+      "spanUnknown": "birth",
+      "aliases": [
+        "李令月"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "太平公主"
+      ],
+      "descZh": "唐高宗与武则天幼女，权谋类母。神龙政变后助中宗复位，又于景龙四年联合李隆基发动唐隆政变，诛韦后与安乐公主，拥睿宗即位，一时七宰相五出其门。先天二年与玄宗争权，谋废太子事泄，被赐死于家，诸子多遭诛戮。",
+      "descEn": "Youngest daughter of Emperor Gaozong and Wu Zetian, and her mother's match in intrigue. She helped restore Zhongzong, then joined Li Longji in 710 to destroy Empress Wei and install Ruizong, dominating the court until her nephew, now emperor, crushed her faction and ordered her death in 713."
+    },
+    {
+      "key": "jianzhen",
+      "zh": "鉴真",
+      "en": "Jianzhen",
+      "courtesyZh": "扬州大明寺 · 六次东渡 · 唐招提寺",
+      "courtesyEn": "Monk who carried Buddhism to Japan",
+      "dynastyKey": "tang",
+      "span": [
+        688,
+        763
+      ],
+      "aliases": [
+        "鉴真大师",
+        "过海大师"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "鉴真"
+      ],
+      "descZh": "俗姓淳于，扬州江阳人，律宗高僧，住扬州大明寺。天宝元年应日本僧人荣睿、普照之请东渡传戒，前后五次失败：遭风漂至海南，双目失明。天宝十二年第六次东渡终抵日本，为圣武天皇授戒，建唐招提寺，传律学、医药、建筑与雕塑，被尊为「天平之甍」。",
+      "descEn": "A Vinaya master of Daming monastery in Yangzhou. Answering Japanese monks' plea in 743, he failed five crossings, once drifting to Hainan and losing his sight. In 753 his sixth attempt reached Japan, where he ordained the emperor, founded Toshodaiji, and taught monastic law, medicine, and architecture—the \"ridgepole of the Tenpyo era.\""
+    },
+    {
+      "key": "yangguozhong",
+      "zh": "杨国忠",
+      "en": "Yang Guozhong",
+      "courtesyZh": "蒲州永乐人 · 宰相 · 马嵬坡",
+      "courtesyEn": "Tang chancellor whose feuds sparked An Lushan",
+      "dynastyKey": "tang",
+      "span": [
+        700,
+        756
+      ],
+      "spanUnknown": "birth",
+      "aliases": [
+        "杨钊"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "杨国忠"
+      ],
+      "descZh": "本名钊，蒲州永乐人，杨贵妃族兄。以善理财、精樗蒲得玄宗宠，天宝十一载代李林甫为相，身领四十余使，专权跋扈，与安禄山互讦。两次征南诏丧师二十万，天下怨之；安禄山即以「讨杨国忠」为名起兵，潼关失守后随玄宗奔蜀，至马嵬驿被禁军所杀。",
+      "descEn": "Born Yang Zhao of Yongle, a cousin of Yang Guifei. Skilled at finance and gambling, he replaced Li Linfu as chancellor in 752, holding forty offices at once and feuding openly with An Lushan, who cited his name as the pretext for rebellion. After Tong Pass fell his own guards killed him at Mawei."
+    },
+    {
+      "key": "shijingtang",
+      "zh": "石敬瑭",
+      "en": "Shi Jingtang",
+      "courtesyZh": "沙陀人 · 后晋高祖 · 割让燕云十六州",
+      "courtesyEn": "Founder of Later Jin who ceded the Sixteen Prefectures",
+      "dynastyKey": "wudai",
+      "span": [
+        892,
+        942
+      ],
+      "aliases": [
+        "后晋高祖",
+        "石绍雍"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "石敬瑭"
+      ],
+      "descZh": "沙陀部人，后唐明宗婿，任河东节度使。清泰三年遭末帝猜忌，据太原反，遣使求救于契丹，自称「儿皇帝」，许割燕云十六州并岁输绢三十万匹。契丹太宗立为帝，国号晋，灭后唐；此后中原失北方屏障四百余年，燕云之失成为宋辽关系核心症结。",
+      "descEn": "A Shatuo general and son-in-law of Later Tang's Mingzong. Fearing the new emperor in 936, he revolted from Taiyuan and bought Khitan aid by calling himself \"child emperor\" and ceding the Sixteen Prefectures of Yan and Yun. That cession stripped China's northern shield for four centuries."
+    },
+    {
+      "key": "qianliu",
+      "zh": "钱镠",
+      "en": "Qian Liu",
+      "courtesyZh": "杭州临安人 · 吴越武肃王 · 捍海塘",
+      "courtesyEn": "Founder of the Wuyue kingdom",
+      "dynastyKey": "wudai",
+      "span": [
+        852,
+        932
+      ],
+      "aliases": [
+        "钱具美",
+        "吴越武肃王",
+        "钱婆留"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "钱镠"
+      ],
+      "descZh": "字具美，杭州临安人，少贩私盐，后从军平董昌，尽有两浙，受唐封吴越王。筑钱塘捍海石塘以御潮，置撩湖军疏浚西湖，兴修水利、招徕商旅，使两浙富甲东南；历梁唐五朝皆称臣纳贡，保境安民，遗训「善事中国，勿以易姓废事大之礼」，吴越享国八十余年。",
+      "descEn": "Styled Jumei of Lin'an, a salt smuggler turned warlord who took the two Zhejiang provinces and was enfeoffed King of Wuyue. He built the Qiantang sea wall, dredged West Lake, and paid tribute to five successive northern dynasties, keeping the richest region of China at peace for eighty years."
+    },
+    {
+      "key": "libian",
+      "zh": "李昪",
+      "en": "Li Bian",
+      "courtesyZh": "徐州彭城人 · 南唐烈祖 · 定都金陵",
+      "courtesyEn": "Founder of the Southern Tang",
+      "dynastyKey": "wudai",
+      "span": [
+        888,
+        943
+      ],
+      "aliases": [
+        "徐知诰",
+        "南唐烈祖",
+        "李正伦"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "李昪",
+        "徐知诰"
+      ],
+      "descZh": "字正伦，徐州彭城人，少孤流落，为杨行密所掠，养于徐温门下，名徐知诰。治升州有政声，徐温卒后代执吴政，天祚三年受禅建齐，后复姓李，改国号唐，史称南唐，定都金陵。在位休兵息民、轻徭薄赋、兴学校，江淮殷富，为南唐词章之盛奠下根基。",
+      "descEn": "Styled Zhenglun of Pengcheng, orphaned and adopted by the warlord Xu Wen as Xu Zhigao. Governing Shengzhou well, he took over Wu's government, accepted its abdication in 937, then restored the Li surname and renamed the realm Tang. His light taxes and schools made the Huai region prosperous enough to host Li Yu's poetry."
+    },
+    {
+      "key": "yangxingmi",
+      "zh": "杨行密",
+      "en": "Yang Xingmi",
+      "courtesyZh": "庐州合肥人 · 吴国武忠王 · 淮南",
+      "courtesyEn": "Founder of the Wu state in Huainan",
+      "dynastyKey": "wudai",
+      "span": [
+        852,
+        905
+      ],
+      "aliases": [
+        "杨化源",
+        "吴武忠王"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "杨行密"
+      ],
+      "descZh": "字化源，庐州合肥人，少为盗，起兵据庐州，后渡江取扬州，割据淮南。清口之战大破朱温军，阻其南下，保江淮三十余年无大战；受唐封吴王。轻徭薄赋、招抚流亡，使淮南复为富庶之地，为南唐立国所凭。",
+      "descEn": "Styled Huayuan of Hefei, a bandit who took Luzhou and then Yangzhou, carving out Huainan. His victory at Qingkou checked Zhu Wen's southward push and spared the lower Yangtze three decades of war. Enfeoffed Prince of Wu by Tang, he rebuilt the region's prosperity that the Southern Tang inherited."
+    },
+    {
+      "key": "lisiyuan",
+      "zh": "李嗣源",
+      "en": "Li Siyuan",
+      "courtesyZh": "沙陀人 · 后唐明宗 · 天成小康",
+      "courtesyEn": "Later Tang emperor of the Tiancheng peace",
+      "dynastyKey": "wudai",
+      "span": [
+        867,
+        933
+      ],
+      "aliases": [
+        "后唐明宗",
+        "李亶",
+        "邈佶烈"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "李嗣源"
+      ],
+      "descZh": "沙陀部人，李克用养子，十三太保之一，骁勇善战。同光四年邺都兵变，被乱军拥立，入洛即位，是为后唐明宗。革除庄宗弊政，诛宦官、废内库、减租税、罢伶官，年谷屡丰，中原稍安，史称「天成小康」；然不识字、不能制权臣，晚年诸子相争，变起萧墙。",
+      "descEn": "A Shatuo adopted son of Li Keyong, one of the Thirteen Taibao. Hailed by mutinous troops at Yedu in 926, he took Luoyang and, as Mingzong, purged eunuchs, cut taxes, and dismissed the actor-officials of his predecessor, giving the Central Plains its rare \"Tiancheng\" respite—though illiterate and unable to curb his generals."
+    },
+    {
+      "key": "liuzhiyuan",
+      "zh": "刘知远",
+      "en": "Liu Zhiyuan",
+      "courtesyZh": "沙陀人 · 后汉高祖 · 太原称帝",
+      "courtesyEn": "Founder of the Later Han",
+      "dynastyKey": "wudai",
+      "span": [
+        895,
+        948
+      ],
+      "aliases": [
+        "后汉高祖",
+        "刘暠"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "刘知远"
+      ],
+      "descZh": "沙陀部人，后晋河东节度使，镇太原。契丹灭晋南下，他按兵不救，待契丹北撤即于太原称帝，国号汉，旋入开封，改元乾祐。在位仅一年，诛降将、括民财以充军费，刑罚严酷；死后子承祐立，四年而亡，为五代最短之朝。",
+      "descEn": "A Shatuo general holding Taiyuan for the Later Jin. He refused to rescue the dynasty from the Khitan, then declared himself emperor of Han as soon as they withdrew, entering Kaifeng in 947. His one-year reign of harsh taxes and executions left a state that survived only four years."
+    },
+    {
+      "key": "songshenzong",
+      "zh": "宋神宗",
+      "en": "Emperor Shenzong of Song",
+      "courtesyZh": "赵顼 · 熙宁变法 · 元丰改制",
+      "courtesyEn": "Zhao Xu, patron of Wang Anshi's reforms",
+      "dynastyKey": "beisong",
+      "span": [
+        1048,
+        1085
+      ],
+      "aliases": [
+        "赵顼"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "宋神宗"
+      ],
+      "descZh": "名顼，英宗长子，北宋第六帝。二十岁即位，锐意富强，熙宁二年用王安石推行新法，青苗、免役、保甲、市易次第而行，又开熙河、取吐蕃之地；元丰间改官制、行新式，欲以「富国强兵」雪澶渊之耻。新法党争剧烈，两宫太后力阻，西夏永乐城之战大败，神宗恸哭而崩，年三十八。",
+      "descEn": "Zhao Xu, sixth Song emperor, who at twenty launched Wang Anshi's New Policies—green-sprout loans, hired service, militia registers—and pushed a western frontier campaign. His overhaul of the bureaucracy foundered on factional warfare, and the loss of Yongle Fort to the Tanguts left him weeping until his death at thirty-eight."
+    }
+  ]
+}

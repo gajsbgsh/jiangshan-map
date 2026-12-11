@@ -1,0 +1,564 @@
+{
+  "v": 1,
+  "note": "人物行迹站点。规则：只收可考的空间节点（籍贯、任职地、战役地、卒地），年份取史传明确的年份；坐标一律取项目既有地名表（data/people/coords 未收的，按今地行政中心补，误差以地级市为限）。站点语义是「此人一生到过哪里」，不是「此处发生过什么大事」。",
+  "people": {
+    "wuqi": {
+      "stops": [
+        {
+          "year": -412,
+          "ancientZh": "西河",
+          "ancientEn": "Western River",
+          "modernZh": "渭南·华阴",
+          "coord": [
+            110,
+            34.6
+          ],
+          "titleZh": "吴起守西河",
+          "titleEn": "Wu Qi guards the Western River",
+          "descZh": "为魏文侯将，守西河拒秦，秦兵不敢东向，前后与诸侯大战七十六。",
+          "descEn": "Commanding Wei's Western River march against Qin, he fought seventy-six battles and kept Qin from advancing east for years."
+        }
+      ]
+    },
+    "fusu": {
+      "stops": [
+        {
+          "year": -212,
+          "ancientZh": "咸阳",
+          "ancientEn": "Xianyang",
+          "modernZh": "西安·咸阳",
+          "coord": [
+            108.7,
+            34.33
+          ],
+          "titleZh": "扶苏谏坑儒",
+          "titleEn": "Fusu remonstrates at Xianyang",
+          "descZh": "始皇坑术士，扶苏谏「天下初定，恐不安」，触怒父皇，被遣上郡监军。",
+          "descEn": "When his father buried the scholars alive, Fusu warned that the newly unified realm would be unsettled, and was exiled north to supervise the frontier army."
+        }
+      ]
+    },
+    "douxian": {
+      "stops": [
+        {
+          "year": 88,
+          "ancientZh": "洛阳",
+          "ancientEn": "Luoyang",
+          "modernZh": "洛阳",
+          "coord": [
+            112.451,
+            34.621
+          ],
+          "titleZh": "窦宪拜车骑将军",
+          "titleEn": "Dou Xian made chariot-and-horse general",
+          "descZh": "以车骑将军出塞，会南匈奴、乌桓、羌胡兵三万骑，分三路北伐北匈奴。",
+          "descEn": "Appointed chariot-and-horse general, he marched north with thirty thousand cavalry mustered from the Southern Xiongnu, Wuhuan, and Qiang in three columns."
+        }
+      ]
+    },
+    "bangu": {
+      "stops": [
+        {
+          "year": 32,
+          "ancientZh": "安陵",
+          "ancientEn": "Anling",
+          "modernZh": "咸阳·安陵",
+          "coord": [
+            108.75,
+            34.42
+          ],
+          "titleZh": "班固生于扶风安陵",
+          "titleEn": "Ban Gu born at Anling",
+          "descZh": "生于扶风安陵书香之门，父班彪作《史记后传》，固承其业。",
+          "descEn": "Born into a scholarly family at Anling in Fufeng, he inherited his father Ban Biao's continuation of the Records of the Grand Historian."
+        }
+      ]
+    },
+    "cailun": {
+      "stops": [
+        {
+          "year": 61,
+          "ancientZh": "桂阳郴县",
+          "ancientEn": "Chenxian, Guiyang",
+          "modernZh": "郴州",
+          "coord": [
+            113.01,
+            25.77
+          ],
+          "titleZh": "蔡伦生于桂阳",
+          "titleEn": "Cai Lun born in Guiyang",
+          "descZh": "桂阳郡郴县人，永平末入宫为宦者，历事五帝，官至中常侍。",
+          "descEn": "A native of Chenxian in Guiyang commandery, he entered the palace as a young eunuch and served five emperors, rising to palace attendant."
+        }
+      ]
+    },
+    "jiananfeng": {
+      "stops": [
+        {
+          "year": 257,
+          "ancientZh": "平阳襄陵",
+          "ancientEn": "Xiangling, Pingyang",
+          "modernZh": "临汾·襄汾",
+          "coord": [
+            111.44,
+            35.99
+          ],
+          "titleZh": "贾南风生于平阳",
+          "titleEn": "Jia Nanfeng born at Xiangling",
+          "descZh": "平阳襄陵人，贾充之女，泰始八年册为太子妃，后立为皇后。",
+          "descEn": "A daughter of Jia Chong from Xiangling in Pingyang, she was made crown princess in 272 and later empress to the simple-minded Hui."
+        }
+      ]
+    },
+    "wangdao": {
+      "stops": [
+        {
+          "year": 276,
+          "ancientZh": "琅琊临沂",
+          "ancientEn": "Linyi, Langya",
+          "modernZh": "临沂",
+          "coord": [
+            118.36,
+            35.1
+          ],
+          "titleZh": "王导生于琅琊临沂",
+          "titleEn": "Wang Dao born at Linyi",
+          "descZh": "琅琊临沂人，出身魏晋门阀，少与司马睿相亲，为其谋划南渡。",
+          "descEn": "Born at Linyi in Langya into a great clan, he grew close to Prince of Langya early and planned his southward move."
+        }
+      ]
+    },
+    "murongchui": {
+      "stops": [
+        {
+          "year": 326,
+          "ancientZh": "昌黎棘城",
+          "ancientEn": "Jicheng, Changli",
+          "modernZh": "锦州·义县",
+          "coord": [
+            121.24,
+            41.53
+          ],
+          "titleZh": "慕容垂生于棘城",
+          "titleEn": "Murong Chui born at Jicheng",
+          "descZh": "前燕宗室，慕容皝第五子，少为父所奇，封吴王，屡统大军。",
+          "descEn": "Fifth son of Murong Huang of Former Yan, admired by his father as a boy, he was enfeoffed Prince of Wu and repeatedly led armies."
+        }
+      ]
+    },
+    "jiumoluoshi": {
+      "stops": [
+        {
+          "year": 344,
+          "ancientZh": "龟兹",
+          "ancientEn": "Kucha",
+          "modernZh": "阿克苏·库车",
+          "coord": [
+            82.96,
+            41.72
+          ],
+          "titleZh": "鸠摩罗什生于龟兹",
+          "titleEn": "Kumarajiva born at Kucha",
+          "descZh": "生于龟兹王族，七岁随母出家，日诵千偈，少年即名动西域诸国。",
+          "descEn": "Born into the Kucha royal house, he took vows at seven with his mother, reciting a thousand verses a day and winning fame across the oasis states while still young."
+        }
+      ]
+    },
+    "tuobagui": {
+      "stops": [
+        {
+          "year": 371,
+          "ancientZh": "盛乐",
+          "ancientEn": "Shengle",
+          "modernZh": "呼和浩特·和林格尔",
+          "coord": [
+            111.82,
+            40.38
+          ],
+          "titleZh": "拓跋珪生于盛乐",
+          "titleEn": "Tuoba Gui born at Shengle",
+          "descZh": "代王什翼犍之孙，生于盛乐，国为前秦所灭后流亡贺兰部。",
+          "descEn": "Grandson of the Dai king Shiyijian, he was born at Shengle and fled to the Helan tribe when Former Qin destroyed his state."
+        }
+      ]
+    },
+    "xiaodaocheng": {
+      "stops": [
+        {
+          "year": 427,
+          "ancientZh": "兰陵",
+          "ancientEn": "Lanling",
+          "modernZh": "临沂·兰陵",
+          "coord": [
+            118.07,
+            34.86
+          ],
+          "titleZh": "萧道成生于兰陵",
+          "titleEn": "Xiao Daocheng born at Lanling",
+          "descZh": "兰陵萧氏，宋文帝元嘉年间生于兰陵，少习骑射，以军功起家。",
+          "descEn": "Born at Lanling of the great Xiao clan during the Yuanjia era, he trained in archery and horsemanship and rose through military merit."
+        }
+      ]
+    },
+    "limi": {
+      "stops": [
+        {
+          "year": 582,
+          "ancientZh": "襄平",
+          "ancientEn": "Xiangping",
+          "modernZh": "辽阳",
+          "coord": [
+            123.17,
+            41.27
+          ],
+          "titleZh": "李密生于辽东襄平",
+          "titleEn": "Li Mi born at Xiangping",
+          "descZh": "曾祖李弼为西魏八柱国，父李宽仕隋上柱国，密袭蒲山公。",
+          "descEn": "Great-grandson of a Western Wei pillar general, he inherited the title Duke of Pushan from a father who had served Sui as a senior general."
+        }
+      ]
+    },
+    "taipinggongzhu": {
+      "stops": [
+        {
+          "year": 665,
+          "ancientZh": "长安",
+          "ancientEn": "Chang'an",
+          "modernZh": "西安",
+          "coord": [
+            108.94,
+            34.34
+          ],
+          "titleZh": "太平公主生于长安",
+          "titleEn": "Princess Taiping born at Chang'an",
+          "descZh": "唐高宗与武则天幼女，荣国夫人杨氏所生，为武后所钟爱。",
+          "descEn": "Born at Chang'an as the youngest child of Gaozong and Wu Zetian, she was the empress's favourite daughter."
+        }
+      ]
+    },
+    "jianzhen": {
+      "stops": [
+        {
+          "year": 688,
+          "ancientZh": "扬州",
+          "ancientEn": "Yangzhou",
+          "modernZh": "扬州",
+          "coord": [
+            119.41,
+            32.39
+          ],
+          "titleZh": "鉴真生于扬州江阳",
+          "titleEn": "Jianzhen born at Jiangyang",
+          "descZh": "俗姓淳于，扬州江阳人，十四岁出家，后住大明寺讲律，江淮归仰。",
+          "descEn": "Born Chunyu of Jiangyang in Yangzhou, he took vows at fourteen and later taught monastic law at Daming monastery, drawing disciples from across the lower Yangtze."
+        }
+      ]
+    },
+    "yangguozhong": {
+      "stops": [
+        {
+          "year": 700,
+          "ancientZh": "蒲州永乐",
+          "ancientEn": "Yongle, Puzhou",
+          "modernZh": "运城·永济",
+          "coord": [
+            110.44,
+            34.83
+          ],
+          "titleZh": "杨国忠生于蒲州永乐",
+          "titleEn": "Yang Guozhong born at Yongle",
+          "descZh": "本名钊，蒲州永乐人，杨贵妃族兄，少落魄，后以理财得幸。",
+          "descEn": "Born Yang Zhao at Yongle in Puzhou, a cousin of Yang Guifei, he began in poverty and rose through his skill at managing the emperor's finances."
+        }
+      ]
+    },
+    "qianliu": {
+      "stops": [
+        {
+          "year": 852,
+          "ancientZh": "临安",
+          "ancientEn": "Lin'an",
+          "modernZh": "杭州·临安",
+          "coord": [
+            119.72,
+            30.23
+          ],
+          "titleZh": "钱镠生于临安",
+          "titleEn": "Qian Liu born at Lin'an",
+          "descZh": "杭州临安人，少贩私盐，后投董昌军中，以骁勇为偏将。",
+          "descEn": "Born at Lin'an in Hangzhou, he smuggled salt as a youth before joining Dong Chang's army and rising as a daring officer."
+        }
+      ]
+    },
+    "yangxingmi": {
+      "stops": [
+        {
+          "year": 852,
+          "ancientZh": "庐州合肥",
+          "ancientEn": "Hefei, Luzhou",
+          "modernZh": "合肥",
+          "coord": [
+            117.23,
+            31.82
+          ],
+          "titleZh": "杨行密生于庐州合肥",
+          "titleEn": "Yang Xingmi born at Hefei",
+          "descZh": "庐州合肥人，少孤贫，唐末起于草莽，后据庐州为刺史。",
+          "descEn": "Born poor at Hefei in Luzhou, he rose from banditry in the late Tang and eventually held Luzhou as its prefect."
+        }
+      ]
+    },
+    "shijingtang": {
+      "stops": [
+        {
+          "year": 892,
+          "ancientZh": "太原",
+          "ancientEn": "Taiyuan",
+          "modernZh": "太原",
+          "coord": [
+            112.55,
+            37.87
+          ],
+          "titleZh": "石敬瑭生于太原",
+          "titleEn": "Shi Jingtang born at Taiyuan",
+          "descZh": "沙陀部人，生于太原，隶李克用帐下，以善射为李存勖所赏。",
+          "descEn": "A Shatuo born at Taiyuan, he served in Li Keyong's army and won Li Cunxu's favour for his archery."
+        }
+      ]
+    },
+    "tongguan": {
+      "stops": [
+        {
+          "year": 1054,
+          "ancientZh": "开封",
+          "ancientEn": "Kaifeng",
+          "modernZh": "开封",
+          "coord": [
+            114.31,
+            34.8
+          ],
+          "titleZh": "童贯生于开封",
+          "titleEn": "Tong Guan born at Kaifeng",
+          "descZh": "开封人，少为李宪门下，性巧媚，善揣人主意，后掌枢密院。",
+          "descEn": "Born at Kaifeng and trained under the eunuch Li Xian, he was deft at flattery and reading the emperor's mood, later seizing the privy seal."
+        }
+      ]
+    },
+    "zhangshijie": {
+      "stops": [
+        {
+          "year": 1230,
+          "ancientZh": "范阳",
+          "ancientEn": "Fanyang",
+          "modernZh": "保定·涿州",
+          "coord": [
+            115.97,
+            39.49
+          ],
+          "titleZh": "张世杰为范阳人",
+          "titleEn": "Zhang Shijie of Fanyang",
+          "descZh": "范阳人，少从蒙古军南下，后脱归宋，隶张世杰部，积功至都统制。",
+          "descEn": "A Fanyang man who first served in the Mongol armies, he defected south to Song and rose to command through hard fighting."
+        }
+      ]
+    },
+    "luxiufu": {
+      "stops": [
+        {
+          "year": 1238,
+          "ancientZh": "楚州盐城",
+          "ancientEn": "Yancheng, Chuzhou",
+          "modernZh": "盐城",
+          "coord": [
+            120.16,
+            33.35
+          ],
+          "titleZh": "陆秀夫生于楚州盐城",
+          "titleEn": "Lu Xiufu born at Yancheng",
+          "descZh": "楚州盐城人，宝祐四年与文天祥同榜进士，性沉静，治文书精审。",
+          "descEn": "Born at Yancheng in Chuzhou and a fellow graduate with Wen Tianxiang in 1256, he was quiet and meticulous in drafting state papers."
+        }
+      ]
+    },
+    "wokuotai": {
+      "stops": [
+        {
+          "year": 1235,
+          "ancientZh": "哈拉和林",
+          "ancientEn": "Karakorum",
+          "modernZh": "蒙古·哈拉和林",
+          "coord": [
+            102.82,
+            47.2
+          ],
+          "titleZh": "窝阔台筑哈拉和林",
+          "titleEn": "Ögedei builds Karakorum",
+          "descZh": "于鄂尔浑河畔筑都城哈拉和林，立万安宫，为蒙古帝国中枢。",
+          "descEn": "He raised the city of Karakorum on the Orkhon River with its palace of ten thousand peace, making it the empire's administrative heart."
+        }
+      ]
+    },
+    "guoshoujing": {
+      "stops": [
+        {
+          "year": 1231,
+          "ancientZh": "邢台",
+          "ancientEn": "Xingtai",
+          "modernZh": "邢台",
+          "coord": [
+            114.5,
+            37.07
+          ],
+          "titleZh": "郭守敬生于顺德邢台",
+          "titleEn": "Guo Shoujing born at Xingtai",
+          "descZh": "顺德邢台人，幼从祖父郭荣习算数水利，后师事刘秉忠。",
+          "descEn": "Born at Xingtai in Shunde, he learned mathematics and hydraulics from his grandfather and later studied under Liu Bingzhong."
+        }
+      ]
+    },
+    "huangdaopo": {
+      "stops": [
+        {
+          "year": 1245,
+          "ancientZh": "松江乌泥泾",
+          "ancientEn": "Wunijing, Songjiang",
+          "modernZh": "上海·松江",
+          "coord": [
+            121.2,
+            31
+          ],
+          "titleZh": "黄道婆生于松江乌泥泾",
+          "titleEn": "Huang Daopo born at Wunijing",
+          "descZh": "松江府乌泥泾人，少为童养媳，不堪虐待流落海船，漂至崖州。",
+          "descEn": "Born at Wunijing in Songjiang, she fled an abusive arranged marriage, stowed away on a ship, and drifted to Hainan."
+        }
+      ]
+    },
+    "tuotuo": {
+      "stops": [
+        {
+          "year": 1351,
+          "ancientZh": "大都",
+          "ancientEn": "Dadu",
+          "modernZh": "北京",
+          "coord": [
+            116.4,
+            39.9
+          ],
+          "titleZh": "脱脱主持变钞治河",
+          "titleEn": "Toqto'a reforms the currency at Dadu",
+          "descZh": "发行至正交钞、铸至正通宝，又用贾鲁治河，征夫十五万导黄河归故道。",
+          "descEn": "He issued the Zhizheng paper notes and new coins, then backed Jia Lu's project to drive the Yellow River back into its old channel with 150,000 labourers."
+        }
+      ]
+    },
+    "duoergun": {
+      "stops": [
+        {
+          "year": 1644,
+          "ancientZh": "京师",
+          "ancientEn": "Beijing",
+          "modernZh": "北京",
+          "coord": [
+            116.4,
+            39.9
+          ],
+          "titleZh": "多尔衮定都北京",
+          "titleEn": "Dorgon moves the capital to Beijing",
+          "descZh": "入山海关后破李自成，迎福临入京即帝位，定都燕京，行剃发令。",
+          "descEn": "After entering through Shanhai Pass and breaking Li Zicheng, he brought the boy emperor to Beijing, fixed the capital there, and imposed the queue."
+        }
+      ]
+    },
+    "shidakai": {
+      "stops": [
+        {
+          "year": 1831,
+          "ancientZh": "贵县",
+          "ancientEn": "Guixian",
+          "modernZh": "贵港",
+          "coord": [
+            109.6,
+            23.11
+          ],
+          "titleZh": "石达开生于广西贵县",
+          "titleEn": "Shi Dakai born at Guixian",
+          "descZh": "广西贵县人，客家出身，家道殷实，少读书能诗文，好任侠。",
+          "descEn": "Born to a well-off Hakka family at Guixian in Guangxi, he was literate, wrote verse, and was known for chivalrous gestures."
+        }
+      ]
+    },
+    "duanqirui": {
+      "stops": [
+        {
+          "year": 1865,
+          "ancientZh": "庐州合肥",
+          "ancientEn": "Hefei, Luzhou",
+          "modernZh": "合肥",
+          "coord": [
+            117.23,
+            31.82
+          ],
+          "titleZh": "段祺瑞生于安徽合肥",
+          "titleEn": "Duan Qirui born at Hefei",
+          "descZh": "安徽合肥人，祖父为淮军将领，少随祖父军营，后赴德学炮兵。",
+          "descEn": "Born at Hefei to a Huai Army officer's family, he grew up in camp, later studying artillery in Germany."
+        }
+      ]
+    },
+    "puyi": {
+      "stops": [
+        {
+          "year": 1906,
+          "ancientZh": "京师",
+          "ancientEn": "Beijing",
+          "modernZh": "北京",
+          "coord": [
+            116.4,
+            39.9
+          ],
+          "titleZh": "溥仪生于醇亲王府",
+          "titleEn": "Puyi born at the Prince Chun mansion",
+          "descZh": "生于北京醇亲王府，光绪崩后以三岁入继大统，次年改元宣统。",
+          "descEn": "Born at the Prince Chun mansion in Beijing, he was carried into the palace at three after Guangxu's death and reigned as Xuantong."
+        }
+      ]
+    },
+    "liushaoqi": {
+      "stops": [
+        {
+          "year": 1898,
+          "ancientZh": "宁乡",
+          "ancientEn": "Ningxiang",
+          "modernZh": "长沙·宁乡",
+          "coord": [
+            112.55,
+            28.25
+          ],
+          "titleZh": "刘少奇生于湖南宁乡",
+          "titleEn": "Liu Shaoqi born at Ningxiang",
+          "descZh": "湖南宁乡人，家世耕读，少入县立高等小学，后赴长沙、保定求学。",
+          "descEn": "Born to a farming-scholar family at Ningxiang in Hunan, he attended the county school before studying at Changsha and Baoding."
+        }
+      ]
+    },
+    "bayan": {
+      "stops": [
+        {
+          "year": 1275,
+          "ancientZh": "安庆",
+          "ancientEn": "Anqing",
+          "modernZh": "安庆",
+          "coord": [
+            117.05,
+            30.53
+          ],
+          "titleZh": "伯颜至安庆受降",
+          "titleEn": "Bayan receives Anqing's surrender",
+          "descZh": "顺江东下至安庆，守将范文虎以城降，元军遂长驱直入建康。",
+          "descEn": "Riding the current east he reached Anqing, where the garrison commander Fan Wenhu surrendered and opened the road to Jiankang."
+        }
+      ]
+    }
+  }
+}

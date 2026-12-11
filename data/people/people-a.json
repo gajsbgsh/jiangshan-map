@@ -1,0 +1,403 @@
+{
+  "v": 1,
+  "note": "人物增补层。只收 evCount<=4、可挂既有里程碑的次要人物；首屏 PERSON_PROFILES 不动。",
+  "people": [
+    {
+      "key": "wuqi",
+      "zh": "吴起",
+      "en": "Wu Qi",
+      "courtesyZh": "西河守 · 兵家 · 楚令尹",
+      "courtesyEn": "Reformer-general of Wei and Chu",
+      "dynastyKey": "zhanguo",
+      "span": [
+        -440,
+        -381
+      ],
+      "spanUnknown": "both",
+      "aliases": [
+        "吴子"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "吴起"
+      ],
+      "descZh": "战国卫国人，先后事鲁、魏、楚三国，与孙武并称「孙吴」。仕魏为西河守，拒秦却韩赵，大小七十六战六十四胜；后奔楚佐楚悼王变法，裁冗官、废疏远公族、强兵积谷，楚国骤强而招贵戚之怨。悼王卒，宗室作乱射杀吴起，变法遂废。",
+      "descEn": "A native of Wey who served Lu, Wei, and Chu. Guarding the Western River for Wei he won sixty-four of seventy-six battles, then reformed Chu for King Dao, cutting hereditary offices and strengthening the army. Gentry killed him at the king's funeral and his reforms died with him."
+    },
+    {
+      "key": "fusu",
+      "zh": "扶苏",
+      "en": "Fusu",
+      "courtesyZh": "秦始皇长子 · 监蒙恬军",
+      "courtesyEn": "Eldest son of the First Emperor",
+      "dynastyKey": "qin",
+      "span": [
+        -240,
+        -210
+      ],
+      "spanUnknown": "both",
+      "aliases": [
+        "公子扶苏"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "扶苏"
+      ],
+      "descZh": "秦始皇长子，仁厚而有直声。因谏止坑儒触怒父皇，被遣上郡监蒙恬三十万北军。始皇崩于沙丘，赵高与李斯矫诏立胡亥，别下伪诏责其不孝、赐剑自裁；蒙恬疑之劝请复请，扶苏以「父赐子死，尚安复请」自刎，秦室遂失最后一位可望守成之嗣。",
+      "descEn": "The First Emperor's eldest son, exiled to the northern army at Shangjun for remonstrating against the book burnings. When his father died at Shaqiu, Zhao Gao forged an edict ordering suicide; he obeyed at once, and Qin lost its gentlest heir days before rebellion broke out."
+    },
+    {
+      "key": "cailun",
+      "zh": "蔡伦",
+      "en": "Cai Lun",
+      "courtesyZh": "桂阳人 · 尚方令 · 蔡侯纸",
+      "courtesyEn": "Eunuch official who perfected paper",
+      "dynastyKey": "donghan",
+      "span": [
+        61,
+        121
+      ],
+      "spanUnknown": "birth",
+      "aliases": [
+        "蔡侯",
+        "龙亭侯蔡伦"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "蔡伦"
+      ],
+      "descZh": "字敬仲，桂阳郡郴县人，东汉宦官，官至中常侍、尚方令。永元年间总结前人经验，以树皮、麻头、破布、鱼网为料，经沤煮舂捣抄造出廉价纸张，元兴元年奏上，天下称「蔡侯纸」。造纸术由是普及，后经丝绸之路西传，为改变世界书写方式的四大发明之一。",
+      "descEn": "Styled Jingzhong, a Chenzhou native and Han eunuch who headed the imperial workshops. Around 105 CE he pulped bark, hemp, rags, and fishnets into cheap paper, reported to the throne as \"Marquis Cai paper\"—the craft that later travelled the Silk Road and reshaped writing worldwide."
+    },
+    {
+      "key": "bangu",
+      "zh": "班固",
+      "en": "Ban Gu",
+      "courtesyZh": "字孟坚 · 兰台令史 · 《汉书》",
+      "courtesyEn": "Compiler of the Book of Han",
+      "dynastyKey": "donghan",
+      "span": [
+        32,
+        92
+      ],
+      "aliases": [
+        "班孟坚"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "班固"
+      ],
+      "descZh": "字孟坚，扶风安陵人，班彪之子、班昭之兄。承父遗稿续撰前汉史，有人告其私改国史而下狱，弟班超上书辩白得释，汉明帝命为兰台令史。历二十余年成《汉书》一百篇，创纪传体断代史体例；又作《两都赋》《白虎通义》，永元四年因窦宪案牵连死狱中。",
+      "descEn": "Styled Mengjian of Fufeng, son of Ban Biao. Jailed on suspicion of privately rewriting the dynastic history, he was exonerated when his brother Ban Chao petitioned and then spent two decades compiling the Book of Han—the model for all later dynastic histories—also writing the Two Capitals Rhapsody."
+    },
+    {
+      "key": "douxian",
+      "zh": "窦宪",
+      "en": "Dou Xian",
+      "courtesyZh": "车骑将军 · 燕然勒石",
+      "courtesyEn": "General who inscribed Mount Yanran",
+      "dynastyKey": "donghan",
+      "span": [
+        -10,
+        92
+      ],
+      "spanUnknown": "birth",
+      "aliases": [
+        "窦伯度"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "窦宪"
+      ],
+      "descZh": "字伯度，扶风平陵人，汉章帝窦皇后之兄，以外戚显贵。永元元年以车骑将军率军出塞三千里，大破北匈奴于稽落山，登燕然山令班固作铭刻石纪功；又遣兵入西域破伊吾。恃功专权，和帝与中常侍郑众定谋收其兵权，迫令自杀。",
+      "descEn": "Styled Bogu, brother of Empress Dou. In 89 CE his cavalry drove three thousand li into the steppe to crush the Northern Xiongnu at Jiluoshan, where Ban Gu carved the famous inscription on Mount Yanran. His later domination of the court led Emperor He to strip his command and force suicide."
+    },
+    {
+      "key": "wangyun",
+      "zh": "王允",
+      "en": "Wang Yun",
+      "courtesyZh": "太原祁人 · 司徒 · 诛董卓",
+      "courtesyEn": "Minister who killed Dong Zhuo",
+      "dynastyKey": "donghan",
+      "span": [
+        137,
+        192
+      ],
+      "aliases": [
+        "王子师"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "王允"
+      ],
+      "descZh": "字子师，太原祁县人，东汉末司徒。初为郡吏，捕杀宦官党羽而名闻天下，后与吕布定谋，于初平三年刺杀董卓于长安，朝野称快。然处置凉州旧部失当，拒绝赦免李傕、郭汜，致其反攻长安，王允以身殉国，关中由此大乱。",
+      "descEn": "Styled Zishi of Taiyuan, Minister over the Masses at the fallen Han court. Plotting with Lü Bu, he had the tyrant Dong Zhuo killed in Chang'an in 192 CE, but his refusal to pardon Dong's Liangzhou officers let Li Jue and Guo Si sack the capital and take his life."
+    },
+    {
+      "key": "mayuan",
+      "zh": "马援",
+      "en": "Ma Yuan",
+      "courtesyZh": "伏波将军 · 字文渊 · 马革裹尸",
+      "courtesyEn": "General Who Calmed the Waves",
+      "dynastyKey": "donghan",
+      "span": [
+        -14,
+        49
+      ],
+      "aliases": [
+        "马文渊",
+        "伏波将军"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "马援"
+      ],
+      "descZh": "字文渊，扶风茂陵人，东汉开国名将。先事隗嚣，后归光武，西平羌乱、南征交趾平征侧征贰姐妹，所至立铜柱以标汉界；北出雁门击乌桓，年逾六十仍请缨，卒于军中，践行「男儿要当死于边野，以马革裹尸还葬」之誓。",
+      "descEn": "Styled Wenyuan of Maoling, a founding general of Eastern Han. He pacified the Qiang, sailed south to crush the Trung sisters' revolt in Jiaozhi and set bronze pillars marking the frontier, then died in camp on a northern campaign past sixty, true to his vow to be buried in horsehide."
+    },
+    {
+      "key": "hejin",
+      "zh": "何进",
+      "en": "He Jin",
+      "courtesyZh": "南阳人 · 大将军 · 何太后兄",
+      "courtesyEn": "General-in-Chief slain by eunuchs",
+      "dynastyKey": "donghan",
+      "span": [
+        135,
+        189
+      ],
+      "spanUnknown": "both",
+      "aliases": [
+        "何遂高"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "何进"
+      ],
+      "descZh": "字遂高，南阳宛人，屠户出身，因妹立为皇后而贵，官至大将军。灵帝崩后与袁绍谋尽诛宦官，不听陈琳、曹操之谏，召董卓、丁原等外兵入京以胁太后；事泄，为张让、段珪诱入宫中斩杀，袁绍遂攻烧宫门，董卓乘乱入洛，天下大乱自此始。",
+      "descEn": "Styled Suigao, a butcher's son who rose to General-in-Chief as the empress's brother. Plotting to massacre the eunuchs, he ignored warnings and summoned Dong Zhuo's frontier troops to Luoyang; lured into the palace and beheaded, he left the capital open to Dong Zhuo's takeover."
+    },
+    {
+      "key": "jiananfeng",
+      "zh": "贾南风",
+      "en": "Jia Nanfeng",
+      "courtesyZh": "平阳人 · 晋惠帝皇后",
+      "courtesyEn": "Empress of the simpleton Emperor Hui",
+      "dynastyKey": "xijin",
+      "span": [
+        257,
+        300
+      ],
+      "aliases": [
+        "贾后",
+        "惠贾皇后"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "贾南风",
+        "贾后"
+      ],
+      "descZh": "平阳襄陵人，贾充之女，晋惠帝皇后。貌丑而性悍妒，惠帝愚弱，她擅权十年，诛杨骏、废太后，又杀愍怀太子，宗室怨怒。永康元年赵王司马伦矫诏以金屑酒鸩杀之，随即废帝自立，八王之乱自此全面爆发。",
+      "descEn": "Daughter of Jia Chong and empress to the simple-minded Emperor Hui. Jealous and ruthless, she ruled for a decade, killing the regent Yang Jun, the empress dowager, and the crown prince, until Prince of Zhao had her poisoned in 300 CE—triggering the War of the Eight Princes."
+    },
+    {
+      "key": "shichong",
+      "zh": "石崇",
+      "en": "Shi Chong",
+      "courtesyZh": "渤海南皮人 · 金谷园 · 斗富",
+      "courtesyEn": "Minister famed for his Golden Valley garden",
+      "dynastyKey": "xijin",
+      "span": [
+        249,
+        300
+      ],
+      "aliases": [
+        "石季伦"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "石崇"
+      ],
+      "descZh": "字季伦，渤海南皮人，西晋散骑常侍、荆州刺史。在任劫掠远使商客以致巨富，于洛阳金谷涧筑园，与王恺斗富，以蜡代薪、作锦步障五十里。曾宴集金谷园赋诗，为「金谷二十四友」之首；永康元年为孙秀所构陷，与绿珠同死于市。",
+      "descEn": "Styled Jilun of Bohai, a Western Jin minister who grew rich plundering merchants as governor of Jingzhou. His Golden Valley estate hosted the famous garden gathering and ostentatious rivalry with Wang Kai; factional intrigue brought his execution in 300 CE, his dancer Green Pearl leaping to her death for him."
+    },
+    {
+      "key": "luji",
+      "zh": "陆机",
+      "en": "Lu Ji",
+      "courtesyZh": "吴郡华亭人 · 字士衡 · 《文赋》",
+      "courtesyEn": "Wu litterateur of the early Jin",
+      "dynastyKey": "xijin",
+      "span": [
+        261,
+        303
+      ],
+      "aliases": [
+        "陆士衡",
+        "平原内史"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "陆机"
+      ],
+      "descZh": "字士衡，吴郡吴县华亭人，陆逊之孙。吴亡后与弟陆云入洛，文名动京师，时称「二陆」。著《文赋》为中国首篇系统文论，又工书法，墨迹《平复帖》传世。八王之乱中依附成都王司马颖，兵败于七里涧，遭谗遇害，临刑叹「华亭鹤唳，岂可复闻」。",
+      "descEn": "Styled Shiheng of Huating, grandson of Lu Xun of Wu. After Wu's fall he and his brother Lu Yun dazzled Luoyang, and his Rhapsody on Literature became China's first systematic poetics; his Pingfu tie survives as the oldest known Chinese calligraphy on paper. He was executed amid the princes' war."
+    },
+    {
+      "key": "wangdao",
+      "zh": "王导",
+      "en": "Wang Dao",
+      "courtesyZh": "琅琊临沂人 · 字茂弘 · 江左管夷吾",
+      "courtesyEn": "Architect of the Eastern Jin state",
+      "dynastyKey": "dongjin",
+      "span": [
+        276,
+        339
+      ],
+      "aliases": [
+        "王茂弘",
+        "江左夷吾"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "王导"
+      ],
+      "descZh": "字茂弘，琅琊临沂人，王羲之族叔。永嘉乱前说司马睿移镇建邺，团结江南顾、陆、朱、张诸族，使侨姓与吴姓共扶晋室；历元、明、成三帝为相，时称「王与马，共天下」。苏峻之乱中护卫社稷，晚年主持侨置郡县与土断之议，为东晋立国第一功臣。",
+      "descEn": "Styled Maohong of Linyi, uncle of the calligrapher Wang Xizhi. He persuaded Prince of Langya to shift south to Jianye before the Yongjia collapse, binding northern émigrés and southern clans to a restored Jin—hence \"the Wangs and the Simas share the realm\"—and served three emperors as chancellor."
+    },
+    {
+      "key": "taokan",
+      "zh": "陶侃",
+      "en": "Tao Kan",
+      "courtesyZh": "鄱阳人 · 字士行 · 运甓励志",
+      "courtesyEn": "Jin general of humble origins",
+      "dynastyKey": "dongjin",
+      "span": [
+        259,
+        334
+      ],
+      "aliases": [
+        "陶士行",
+        "陶公"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "陶侃"
+      ],
+      "descZh": "字士行，鄱阳人，少孤贫，为县吏，以运甓自励、珍惜竹头木屑著称。永嘉后平定陈敏、杜弢，又与温峤、郗鉴讨平苏峻之乱，官至太尉、都督八州军事，镇武昌，荆州赖以安定；治军严整，造船积竹屑备钉，为后世吏治典范。",
+      "descEn": "Styled Shixing of Poyang, orphaned and poor, who rose from county clerk by hauling bricks to discipline himself. He crushed the Du Tao revolt, helped put down Su Jun's rebellion, and governed eight provinces from Wuchang, restoring order to the middle Yangtze with famous frugality and foresight."
+    },
+    {
+      "key": "huanxuan",
+      "zh": "桓玄",
+      "en": "Huan Xuan",
+      "courtesyZh": "谯国龙亢人 · 桓温之子 · 建楚",
+      "courtesyEn": "Usurper who briefly ended Eastern Jin",
+      "dynastyKey": "dongjin",
+      "span": [
+        369,
+        404
+      ],
+      "aliases": [
+        "桓敬道",
+        "楚王"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "桓玄"
+      ],
+      "descZh": "字敬道，谯国龙亢人，大司马桓温之子。袭爵南郡公，据荆楚富兵，元兴元年举兵入建康，杀司马道子父子，次年代晋自立，国号楚，改元永始。性贪鄙而好排场，失众望；北府将刘裕自京口起兵讨之，桓玄西走江陵，兵败被杀，晋祚复延十五年。",
+      "descEn": "Styled Jingdao, son of the great general Huan Wen. From his base in Jingzhou he seized Jiankang, killed the regent, and in 403 CE usurped the Jin throne as Emperor of Chu. Vulgar and vainglorious, he lost the north-gate army to Liu Yu, who drove him west and destroyed him in 404."
+    },
+    {
+      "key": "jiumoluoshi",
+      "zh": "鸠摩罗什",
+      "en": "Kumarajiva",
+      "courtesyZh": "龟兹高僧 · 长安译经 · 三论宗祖",
+      "courtesyEn": "Buddhist translator of Kucha",
+      "dynastyKey": "dongjin",
+      "span": [
+        344,
+        413
+      ],
+      "aliases": [
+        "罗什",
+        "童寿"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "鸠摩罗什",
+        "罗什"
+      ],
+      "descZh": "意译「童寿」，龟兹人，母为龟兹王妹。少聪慧，通大小乘，名震西域。前秦吕光破龟兹，挟之凉州滞留十八年，后秦姚兴伐后凉迎入长安，待以国师之礼，于逍遥园主持译场，译《金刚经》《法华经》《阿弥陀经》《中论》等三百余卷，译文流畅，为汉传佛教奠定文本基础。",
+      "descEn": "A Kucha prince's son known as \"Young Life,\" famed across the Western Regions for mastering both Buddhist vehicles. Held in Liangzhou for eighteen years after Lü Guang's conquest, he was brought to Chang'an in 401 and led a translation bureau whose fluent renderings of the Lotus and Diamond Sutras shaped Chinese Buddhism."
+    },
+    {
+      "key": "murongchui",
+      "zh": "慕容垂",
+      "en": "Murong Chui",
+      "courtesyZh": "昌黎棘城人 · 后燕成武帝 · 枋头之战",
+      "courtesyEn": "Founder of the Later Yan",
+      "dynastyKey": "dongjin",
+      "span": [
+        326,
+        396
+      ],
+      "aliases": [
+        "慕容道明",
+        "后燕成武帝"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "慕容垂"
+      ],
+      "descZh": "原名霸，字道明，前燕宗室名将，封吴王。枋头之战大败桓温北伐军，威名远震，却遭太傅慕容评忌逼，奔前秦。淝水战后乘乱复国，建后燕于中山，年逾六十仍亲征翟魏、西燕，参合陂一役失机丧师，惭愤而卒。",
+      "descEn": "Originally named Ba, styled Daoming, an imperial prince of Former Yan who shattered Huan Wen's northern expedition at Fangtou in 369 before being forced to flee to Former Qin. After the Fei River debacle he founded the Later Yan at Zhongshan, campaigning into his seventies until grief over the Canhe Slope disaster killed him."
+    },
+    {
+      "key": "tuobagui",
+      "zh": "拓跋珪",
+      "en": "Tuoba Gui",
+      "courtesyZh": "北魏道武帝 · 代国复国 · 迁都平城",
+      "courtesyEn": "Founder of the Northern Wei",
+      "dynastyKey": "nanbei",
+      "span": [
+        371,
+        409
+      ],
+      "aliases": [
+        "拓跋涉珪",
+        "北魏道武帝",
+        "代王"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "拓跋珪"
+      ],
+      "descZh": "北魏开国皇帝，道武帝。代国为前秦所灭后流亡贺兰部，淝水战后于牛川重聚旧部复代王位，改国号魏，破后燕入中原，天兴元年迁都平城称帝。推行离散部落、分土定居、计口授田，使游牧部族转向农耕编户，晚年服寒食散暴虐多疑，为次子所弑。",
+      "descEn": "Founder of the Northern Wei. After Former Qin destroyed his dynasty he rallied the Tuoba at Niuchuan in 386, took the name Wei, broke the Later Yan, and moved his capital to Pingcheng in 398—dissolving tribal units into farmland households. Chronic drug poisoning made him murderous, and his son killed him."
+    },
+    {
+      "key": "helianbobo",
+      "zh": "赫连勃勃",
+      "en": "Helian Bobo",
+      "courtesyZh": "匈奴铁弗部 · 大夏天王 · 统万城",
+      "courtesyEn": "Founder of the Xia kingdom",
+      "dynastyKey": "dongjin",
+      "span": [
+        381,
+        425
+      ],
+      "aliases": [
+        "刘勃勃",
+        "大夏天王"
+      ],
+      "evCount": 3,
+      "tokens": [
+        "赫连勃勃"
+      ],
+      "descZh": "匈奴铁弗部首领，刘卫辰之子。父为北魏所灭，勃勃奔后秦，后叛秦自立，建大夏，称天王，改姓赫连。以「朕方统一天下，君临万邦」筑统万城于朔方，蒸土筑墙，锥入即杀工匠；屡破后秦、刘宋军，性残暴嗜杀，四十五岁病卒。",
+      "descEn": "A Xiongnu chieftain's son whose father was destroyed by Northern Wei. Turning on his Later Qin patrons, he proclaimed the Xia kingdom in 407 and built the rammed-earth capital Tongwancheng—testing each wall section with an awl and killing the masons who failed—raiding rivals until his death in 425."
+    }
+  ]
+}
