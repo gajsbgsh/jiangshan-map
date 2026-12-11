@@ -1,6 +1,6 @@
 {
   "name": "jiangshan-map",
-  "version": "2.14.0",
+  "version": "2.15.0",
   "upstream": "DeanChensj/jiangshan-map",
   "note": "本仓库在上游基础上接入诗词模块。version 为本仓库版本，与上游版本不通用；改动前请先看 CHANGELOG.md。",
   "poetry": {
@@ -97,5 +97,17 @@
       "within22km(no-remark-only)",
       "polityRows"
     ]
+  },
+  "cityNotes": {
+    "entries": 83,
+    "effectiveNow": 33,
+    "shadowedByCityLore": 50,
+    "eventSites": 186,
+    "withoutCityLore": 105,
+    "source": "data/places/city-notes-*.json",
+    "builder": "scripts/build_city_notes.js",
+    "target": "js/lore_detail.js CITY_NOTES",
+    "key": "dynasty:city",
+    "note": "不改 remark：tier2Rank 与悬浮提示都依赖它"
   }
 }

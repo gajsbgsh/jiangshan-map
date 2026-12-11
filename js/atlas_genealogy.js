@@ -171,6 +171,53 @@
         };
       }
 
+      // 城池小志：此城在此朝的角色与亲历事件（如「邯郸在战国」）。
+      // 位置是刻意的——排在名城志之后，因为 91 条名城正文是跨朝通史，写得更厚；
+      // 排在地名小志（就近匹配）之前，因为这座城在本朝有专门小志时，
+      // 不该被一句通名说明顶掉。
+      const cityNotes =
+        (typeof window !== 'undefined' &&
+          window.ATLAS_LORE_DATA &&
+          window.ATLAS_LORE_DATA.CITY_NOTES) ||
+        null;
+      if (cityNotes && Array.isArray(this.dynasties)) {
+        const dyIdx =
+          typeof this._findDynastyIndex === 'function' ? this._findDynastyIndex(this.year) : -1;
+        const dyn = dyIdx >= 0 ? this.dynasties[dyIdx] : null;
+        if (dyn && Array.isArray(dyn.settlements)) {
+          let hitS = null;
+          let bestKmCity = 12;
+          for (const s of dyn.settlements) {
+            if (!Array.isArray(s.coord)) continue;
+            if (!cityNotes[dyn.key + ':' + s.ancient]) continue;
+            const km = this.projector.greatCircleKm([lng, lat], s.coord);
+            if (km <= bestKmCity) {
+              bestKmCity = km;
+              hitS = s;
+            }
+          }
+          if (hitS) {
+            const note = cityNotes[dyn.key + ':' + hitS.ancient] || {};
+            const dynZh = dyn.title || dyn.key;
+            const dynEn =
+              (this.enLocale &&
+                this.enLocale.dynasties &&
+                this.enLocale.dynasties[dyn.key] &&
+                this.enLocale.dynasties[dyn.key].name) ||
+              dynZh;
+            const tagZh = `${dynZh} · ${hitS.modern || ''}`;
+            const tagEn = `${dynEn} · ${this._enModernCity(hitS.modern || '') || ''}`;
+            return {
+              badge: this.locale === 'en' ? 'City Notes' : '城池小志',
+              tag: this.locale === 'en' ? tagEn : tagZh,
+              desc: this.locale === 'en' ? note.noteEn || '' : note.noteZh || '',
+              tagEn,
+              descEn: note.noteEn || '',
+            };
+          }
+        }
+      }
+
       const preModRows = rowsData
         ? rowsData.filter(
             (r) => r.d && r.d.key !== 'roc' && r.d.key !== 'prc' && r.near && r.near.km < 25
