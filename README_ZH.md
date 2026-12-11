@@ -1,6 +1,7 @@
 # 江山时序 · Chronicles of the Realm
 
 > **本仓库是第三方衍生版**（Gitee 主仓），在上游基础上接入了古典诗词模块。
+> GitHub 上的同名仓库只是**只读镜像**：提交、议题与 PR 请提到 Gitee 主仓，镜像每次推完由脚本单向同步。
 > 与上游的差别、启动方式、诗词数据与许可说明见 [README-DERIVED.md](README-DERIVED.md)；
 > 变更记录见 [CHANGELOG.md](CHANGELOG.md)。官方站点仍是 https://deanchen.me/jiangshan-map/ 。
 
