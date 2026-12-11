@@ -90,6 +90,15 @@ function loadProfiles() {
 
 /* js/map_data.js -> 古今地名点位表（≈1780 处，含坐标与今地名）。
  * 用来给「题中地名」做校验：只有诗题里真的出现、且地名表里确有的名字才会落进 place 字段。 */
+function loadDynasties() {
+  const file = path.join(ROOT, 'js', 'map_data.js');
+  if (!fs.existsSync(file)) return [];
+  const sandbox = { window: {} };
+  vm.createContext(sandbox);
+  vm.runInContext(fs.readFileSync(file, 'utf8'), sandbox, { filename: file, timeout: 120000 });
+  return sandbox.window.DYNASTY_DATA || [];
+}
+
 function loadPlaces() {
   const file = path.join(ROOT, 'js', 'map_data.js');
   const map = new Map();
@@ -296,6 +305,15 @@ function build(fromDir) {
   let placeCount = 0;
   let mentionedCount = 0;
   let routeCount = 0;
+  /* 年份 → 该年里程碑，供诗文页显示「同期史事」 */
+  const eventIndex = new Map();
+  for (const d of loadDynasties()) {
+    for (const m of d.milestones || []) {
+      if (!Number.isFinite(m.year) || !m.headline) continue;
+      if (!eventIndex.has(m.year)) eventIndex.set(m.year, []);
+      eventIndex.get(m.year).push({ d: d.key, y: m.year, h: String(m.headline).slice(0, 34) });
+    }
+  }
   const poems = [];
   for (const row of core) {
     const type = Number.isInteger(row[9]) ? row[9] : 11;
@@ -353,6 +371,19 @@ function build(fromDir) {
         placeCount += 1;
         mentionedCount += 1;
       }
+    }
+
+    /* 同期史事：年份相近（±2 年）的里程碑，让诗文页能接上「那几年发生了什么」。
+     * 只做弱关联，不改诗文本身的系年；没有就留空。 */
+    if (year != null && meta && eventIndex.size) {
+      const near = [];
+      for (let dy = -2; dy <= 2 && near.length < 3; dy += 1) {
+        for (const e of eventIndex.get(year + dy) || []) {
+          near.push(e);
+          if (near.length >= 3) break;
+        }
+      }
+      if (near.length) meta.sameEvents = near;
     }
 
     poems.push([row[0], title, author, row[3] || '', type, row[4] || '', year, place, meta]);

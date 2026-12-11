@@ -1,6 +1,6 @@
 {
   "name": "jiangshan-map",
-  "version": "2.12.1",
+  "version": "2.12.2",
   "upstream": "DeanChensj/jiangshan-map",
   "note": "本仓库在上游基础上接入诗词模块。version 为本仓库版本，与上游版本不通用；改动前请先看 CHANGELOG.md。",
   "poetry": {
@@ -63,6 +63,7 @@
     "module": "js/atlas_history.js",
     "boot": "js/atlas_history_boot.js",
     "extraEvents": 23,
-    "totalMilestones": 565
+    "totalMilestones": 565,
+    "sameYearPoems": 110
   }
 }

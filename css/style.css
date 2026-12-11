@@ -8716,3 +8716,34 @@ body.pd-locked {
   font-size: 10px;
   color: var(--text-muted);
 }
+
+/* 诗文页的「同期史事」：一行胶囊，点开跳到地图上那个事件 */
+.poem-same {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--hairline);
+}
+
+.poem-same-btn {
+  max-width: 100%;
+  padding: 2px 9px;
+  font: inherit;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  text-align: left;
+  background: rgba(255, 252, 246, 0.9);
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.16s ease, color 0.16s ease;
+}
+
+.poem-same-btn:hover {
+  color: var(--vermilion);
+  border-color: rgba(181, 69, 47, 0.4);
+}

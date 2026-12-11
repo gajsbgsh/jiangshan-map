@@ -893,9 +893,34 @@
       }
 
       if (!parts.length) return '';
+      /* 同期史事：年份 ±2 年内的里程碑，点开直接跳到地图上的那个事件。
+       * 只做「那几年发生了什么」的提示，不改诗本身的系年。 */
+      let same = '';
+      if (meta && Array.isArray(meta.sameEvents) && meta.sameEvents.length) {
+        same =
+          '<div class="poem-same"><span class="poem-source-label">' +
+          esc(this.locale === 'en' ? 'Same years' : this._zh('同期史事')) +
+          '</span>' +
+          meta.sameEvents
+            .map(
+              (e) =>
+                '<button type="button" class="poem-same-btn" data-same-d="' +
+                esc(e.d) +
+                '" data-same-y="' +
+                Number(e.y) +
+                '" title="' +
+                esc(this.locale === 'en' ? 'Open this event on the map' : this._zh('在舆图上打开此事')) +
+                '">' +
+                esc(e.h) +
+                '</button>'
+            )
+            .join('') +
+          '</div>';
+      }
       return (
         '<div class="poem-meta">' + parts.join('<span class="poem-meta-dot">·</span>') + '</div>' +
         (note ? `<div class="poem-note">${esc(note)}</div>` : '') +
+        same +
         source +
         basis
       );
@@ -1116,6 +1141,33 @@
       Ctrl.prototype.__poetryBaseSelect = Ctrl.prototype._selectSearchResult;
     }
     Ctrl._extendPrototype(AtlasPoetryMixin);
+
+    /* 「同期史事」按钮：卡片与详情页都会渲染，用一次文档级委托，
+     * 不必每次重绘都重新绑定。 */
+    if (typeof document !== 'undefined' && !document.__sameEventBound) {
+      document.__sameEventBound = true;
+      document.addEventListener('click', (ev) => {
+        const btn = ev.target && ev.target.closest ? ev.target.closest('[data-same-d]') : null;
+        if (!btn) return;
+        const app = window.atlasApp;
+        if (!app) return;
+        ev.preventDefault();
+        const dKey = btn.getAttribute('data-same-d');
+        const year = Number(btn.getAttribute('data-same-y'));
+        if (app.poemDetailOpen && typeof app.closePoemDetail === 'function') app.closePoemDetail();
+        if (typeof app.closePoemCard === 'function') app.closePoemCard();
+        if (typeof app._hxJump === 'function') {
+          app._hxJump(dKey + ':' + year);
+        } else {
+          if (typeof app.jumpToYear === 'function') app.jumpToYear(year);
+          const d = (app.dynasties || []).find((x) => x.key === dKey);
+          const m = d && (d.milestones || []).find((x) => x.year === year);
+          if (m && typeof app.openMilestoneBalloon === 'function') {
+            setTimeout(() => app.openMilestoneBalloon(d, m, {}), 220);
+          }
+        }
+      });
+    }
 
     /* ?view=poem&poem=<索引> 深链接：详情模块是懒加载的，恢复查询参数时它还没到，
      * 所以这里先记下索引，等模块装好再开。 */
