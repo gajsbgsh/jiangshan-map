@@ -23,6 +23,7 @@ const ROOT = path.resolve(__dirname, '..');
 const OUT = path.join(ROOT, 'js', 'history_extra.js');
 const SRC_NOTES = path.join(ROOT, 'data', 'history', 'milestone-notes.json');
 const SRC_PHASES = path.join(ROOT, 'data', 'history', 'phases.json');
+const SRC_EVENTS = path.join(ROOT, 'data', 'history', 'extra-events.json');
 
 function loadGlobal(relPath) {
   const file = path.join(ROOT, relPath);
@@ -89,12 +90,47 @@ if (errors.length) {
   process.exit(1);
 }
 
+/* 补充事件（灾害、疫病、迁移、漕运）：运行时并入对应朝代的 milestones。
+ * 校验朝代存在、年份落在该朝区间内、有标题与坐标。 */
+const extraDoc = fs.existsSync(SRC_EVENTS)
+  ? JSON.parse(fs.readFileSync(SRC_EVENTS, 'utf8'))
+  : { events: [] };
+const dynastyRange = new Map(D.map((d) => [d.key, [d.fromYear, d.toYear]]));
+const events = [];
+for (const ev of extraDoc.events || []) {
+  const range = dynastyRange.get(ev.d);
+  if (!range) {
+    errors.push('extra-events ' + ev.d + '/' + ev.y + '：朝代 key 不存在');
+    continue;
+  }
+  if (!Number.isFinite(ev.y) || ev.y < range[0] || ev.y > range[1]) {
+    errors.push('extra-events ' + ev.d + '/' + ev.y + '：年份不在该朝区间 ' + range.join('–'));
+    continue;
+  }
+  if (!ev.h || String(ev.h).length < 8 || !Array.isArray(ev.c) || ev.c.length !== 2) {
+    errors.push('extra-events ' + ev.d + '/' + ev.y + '：缺少标题或坐标');
+    continue;
+  }
+  events.push({ d: ev.d, y: ev.y, h: ev.h, s: ev.s || '', c: ev.c, n: ev.n || '' });
+}
+
+if (errors.length) {
+  console.error('✗ 增补层有 ' + errors.length + ' 处问题：');
+  errors.slice(0, 20).forEach((e) => console.error('  - ' + e));
+  process.exit(1);
+}
+
 const payload = {
   v: 1,
   built: new Date().toISOString().slice(0, 10),
-  counts: { notes: Object.keys(notes).length, phases: Object.keys(phases).length },
+  counts: {
+    notes: Object.keys(notes).length,
+    phases: Object.keys(phases).length,
+    events: events.length,
+  },
   notes,
   phases,
+  events,
 };
 
 const code =

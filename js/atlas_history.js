@@ -51,7 +51,50 @@
 
     _hxEntry(dynasty, m) {
       var X = window.ATLAS_HISTORY_EXTRA;
-      return (X && X.notes && X.notes[dynasty.key + ':' + m.year]) || null;
+      if (!X) return null;
+      var hit = X.notes && X.notes[dynasty.key + ':' + m.year];
+      if (hit) return hit;
+      var ev = (X.events || []).find(function (e) {
+        return e.d === dynasty.key && e.y === m.year && e.h === m.headline;
+      });
+      return ev ? { n: ev.n } : null;
+    },
+
+    /* 补充事件（灾害、疫病、迁移、漕运）在运行时并入 map_data 的 milestones：
+     * 不改上游文件，注入后同样有 pin、能在时间轴上出现。 */
+    _hxInjectEvents(X) {
+      if (this.__hxInjected || !X || !X.events || !X.events.length) return;
+      this.__hxInjected = true;
+      var self = this;
+      var touched = {};
+      X.events.forEach(function (e) {
+        var d = (self.dynasties || []).find(function (x) {
+          return x.key === e.d;
+        });
+        if (!d) return;
+        d.milestones = d.milestones || [];
+        var dup = d.milestones.some(function (m) {
+          return m.year === e.y && m.headline === e.h;
+        });
+        if (dup) return;
+        d.milestones.push({ year: e.y, headline: e.h, site: e.s || '', coord: e.c, extraEvent: true });
+        touched[d.key] = true;
+      });
+      (this.dynasties || []).forEach(function (d) {
+        if ((d.milestones || []).length) {
+          d.milestones.sort(function (a, b) {
+            return Number(a.year) - Number(b.year);
+          });
+        }
+      });
+      /* 编年总览的模型是懒建的：清一次，下次打开才统计得到新事件 */
+      this._csModel = null;
+      var cur = (this.dynasties || []).find(function (d) {
+        return self.year >= d.fromYear && self.year <= d.toYear;
+      });
+      if (cur && touched[cur.key] && !this.activeMilestone && typeof this._renderMilestones === 'function') {
+        this._renderMilestones(cur);
+      }
     },
 
     /* 「朝代:年份」→ 该事件的标题，用来做前因后果的按钮文字 */
@@ -222,6 +265,10 @@
           self._positionMilestoneBalloon();
         }
       });
+      this._hxEnsure().then(function (X) {
+        if (!X) return;
+        self._hxInjectEvents(X);
+      });
     },
   };
 
@@ -246,8 +293,11 @@
   if (ready && typeof ready._extendPrototype === 'function') {
     install(ready);
     setTimeout(function () {
-      if (window.atlasApp && typeof window.atlasApp._hxEnsure === 'function') {
-        window.atlasApp._hxEnsure();
+      var app = window.atlasApp;
+      if (app && typeof app._hxEnsure === 'function') {
+        app._hxEnsure().then(function (X) {
+          if (app._hxInjectEvents) app._hxInjectEvents(X);
+        });
       }
     }, 0);
   } else {
