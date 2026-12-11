@@ -42,7 +42,7 @@
     VARIANT.lastIndex = 0;
     while ((m = VARIANT.exec(s))) {
       out += esc(s.slice(last, m.index));
-      out += `<span class="pd-var">${esc(m[0])}</span>`;
+      out += `<span class="pd-var pd-var--block">${esc(m[0])}</span>`;
       last = m.index + m[0].length;
     }
     out += esc(s.slice(last));
@@ -60,7 +60,7 @@
 
   /* 按句切行，但括号里的「；」不算句末——否则「（不足贵 一作：何足贵；不复醒 一作：…）」
    * 会被劈成两行，异文夹注也就拆散了。 */
-  function splitLines(raw) {
+  function splitLinesLocal(raw) {
     const s = String(raw || '');
     const out = [];
     let buf = '';
@@ -79,6 +79,15 @@
     const tail = buf.trim();
     if (tail) out.push(tail);
     return out.length ? out : [s];
+  }
+
+  /* 切行规则同样只写一份：卡片模块常驻，优先用它的，本地实现兜底 */
+  function splitLines(raw) {
+    return typeof window !== 'undefined' &&
+      window.atlasApp &&
+      typeof window.atlasApp._poemSplitLines === 'function'
+      ? window.atlasApp._poemSplitLines(raw)
+      : splitLinesLocal(raw);
   }
 
   /* 注释每行形如「将进酒：属乐府旧题。将（qiāng）：请。」

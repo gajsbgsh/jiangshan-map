@@ -42,7 +42,7 @@ const STATIC_TAG_ASSETS = [
   'js/map_data.js',
   'js/lore_core.js',
   'js/atlas_poetry.js',
-  'js/atlas_chronicle.js',
+  'js/atlas_chronicle_boot.js',
   'js/atlas_track.js',
   ...SYNC_CONTROLLER_SCRIPTS,
 ];
@@ -61,6 +61,7 @@ const LAZY_ATTR_ASSETS = [
   { attr: 'data-v-genealogy', datasetKey: 'vGenealogy', relPath: 'js/atlas_genealogy.js' },
   { attr: 'data-v-api', datasetKey: 'vApi', relPath: 'js/atlas_api.js' },
   { attr: 'data-v-feedback', datasetKey: 'vFeedback', relPath: 'js/atlas_feedback.js' },
+  { attr: 'data-v-chronicle', datasetKey: 'vChronicle', relPath: 'js/atlas_chronicle.js' },
   { attr: 'data-v-poetry', datasetKey: 'vPoetry', relPath: 'js/poetry_index.js' },
   { attr: 'data-v-poetry-lines', datasetKey: 'vPoetryLines', relPath: 'js/poetry_lines.js' },
   { attr: 'data-v-poetry-notes', datasetKey: 'vPoetryNotesIndex', relPath: 'js/poetry_notes_index.js' },

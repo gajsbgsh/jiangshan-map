@@ -49,6 +49,12 @@
       .replace(/'/g, '&#39;');
   }
 
+  /* 校勘异文夹注：「（攀援 一作：攀缘）」「（惟 通：唯）」。源库把它排在句末标点
+   * 之后，切行时容易落到下一行行首——所以要既能识别，也能把它搬回上行末尾。 */
+  const VARIANT_SRC = '[（(][^（）()]{0,60}(?:一作|通)[：:][^（）()]{0,120}[）)]';
+  const VARIANT_ALL = new RegExp(VARIANT_SRC, 'g');
+  const VARIANT_HEAD = new RegExp('^' + VARIANT_SRC);
+
   class AtlasPoetryMixin {
     /* ------------------------------------------------------------------ 数据 */
 
@@ -573,27 +579,56 @@
           '</span>';
         return;
       }
-      const sentences = String(raw)
-        .split(/(?<=[。！？；])/)
-        .map((s) => s.trim())
-        .filter(Boolean);
-      const chunk = sentences.length ? sentences : [String(raw)];
+      const chunk = this._poemSplitLines(raw);
       box.innerHTML = chunk
         .map((s) => `<p class="poem-line">${this._poemRichLine(s)}</p>`)
         .join('');
     }
 
+    /* 按句读切行：句号/问号/叹号/分号断行，逗号留在行内。
+     * 括号里的分号不算句末——「（不足贵 一作：何足贵；不复醒 一作：…）」
+     * 若被劈成两行，异文夹注就散了，正文也会从行首接着读。
+     * 切完再把落在行首的夹注搬回上一行末尾：它校的是上一句，
+     * 留在下一行行首会被误读成下一句的注。 */
+    _poemSplitLines(raw) {
+      const s = String(raw == null ? '' : raw);
+      const out = [];
+      let buf = '';
+      let depth = 0;
+      for (let i = 0; i < s.length; i += 1) {
+        const ch = s[i];
+        if (ch === '（' || ch === '(') depth += 1;
+        buf += ch;
+        if (ch === '）' || ch === ')') {
+          depth = Math.max(0, depth - 1);
+        } else if (depth === 0 && '。！？；'.indexOf(ch) >= 0) {
+          const t = buf.trim();
+          if (t) out.push(t);
+          buf = '';
+        }
+      }
+      const tail = buf.trim();
+      if (tail) out.push(tail);
+      for (let i = out.length - 1; i > 0; i -= 1) {
+        const m = out[i].match(VARIANT_HEAD);
+        if (!m) continue;
+        out[i - 1] += m[0];
+        out[i] = out[i].slice(m[0].length).trim();
+        if (!out[i]) out.splice(i, 1);
+      }
+      return out.length ? out : [s];
+    }
+
     /* 正文里的「（攀援 一作：攀缘）」是校勘异文：删掉丢信息，同排打断节奏，
      * 缩成小号灰字留在原处。与详情页共用同一规则。 */
     _poemRichLine(text) {
-      const VARIANT = /[（(][^（）()]{0,60}(?:一作|通)[：:][^（）()]{0,120}[）)]/g;
       const s = String(text == null ? '' : text);
       let out = '';
       let last = 0;
       let m;
-      while ((m = VARIANT.exec(s))) {
+      while ((m = VARIANT_ALL.exec(s))) {
         out += esc(s.slice(last, m.index));
-        out += `<span class="pd-var">${esc(m[0])}</span>`;
+        out += `<span class="pd-var pd-var--block">${esc(m[0])}</span>`;
         last = m.index + m[0].length;
       }
       out += esc(s.slice(last));

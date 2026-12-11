@@ -8510,6 +8510,14 @@ body.pd-locked {
   opacity: 0.85;
 }
 
+/* 夹注整段缩到下一行：古代注家就是双行小注，硬挤在句尾折行会只剩半行小字，
+ * 看上去像下一句的开头。缩进一格、与正文同起一列，归属才清楚。 */
+.pd-var--block {
+  display: block;
+  margin: 4px 0 0 3.2em;
+  line-height: 1.65;
+}
+
 /* 古文正文：整篇按段读，不再一行一句；字号略小于诗，行距更开 */
 .pd-prose--main {
   font-family: var(--serif-stack);
