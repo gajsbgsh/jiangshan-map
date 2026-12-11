@@ -60,7 +60,10 @@ node scripts/sync_version.js                                 # 刷新资源指�
 ## 工作流速查
 
 ```bash
-bash scripts/git/setup.sh     # 首次：接入 Gitee / GitHub / upstream 三个远程
-bash scripts/git/verify.sh    # 每次发布前：工作区、双远程 SHA、指纹、数据产物
-bash scripts/git/sync.sh      # 推完 Gitee 后镜像到 GitHub
+bash scripts/git/setup.sh     # 首次：接入 Gitee / GitHub / upstream 三个远程，启用 pre-push 钩子
+bash scripts/git/publish.sh   # 日常发布：推 Gitee → 镜像 GitHub → 双远程校验（一条命令）
+bash scripts/git/verify.sh    # 只校验：工作区、双远程 SHA、标签、指纹、数据产物
+bash scripts/git/sync.sh      # 只镜像：推完 Gitee 后同步到 GitHub
 ```
+
+推之前 `.githooks/pre-push` 会校验资源指纹与四个构建产物，落后就阻止推送。
