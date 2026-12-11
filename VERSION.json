@@ -1,6 +1,6 @@
 {
   "name": "jiangshan-map",
-  "version": "2.13.0",
+  "version": "2.14.0",
   "upstream": "DeanChensj/jiangshan-map",
   "note": "本仓库在上游基础上接入诗词模块。version 为本仓库版本，与上游版本不通用；改动前请先看 CHANGELOG.md。",
   "poetry": {
@@ -82,5 +82,20 @@
       "李春"
     ],
     "note": "evCount<=4 进 PERSON_PROFILES_LAZY，首屏不增"
+  },
+  "gazetteer": {
+    "total": 200,
+    "withNote": 148,
+    "coveredByCityLore": 52,
+    "source": "data/places/gazetteer-notes-*.json",
+    "builder": "scripts/build_place_notes.js",
+    "target": "js/lore_detail.js PLACE_GAZETTEER_NOTES",
+    "badge": "地名小志",
+    "order": [
+      "labelExact",
+      "cityLore",
+      "within22km(no-remark-only)",
+      "polityRows"
+    ]
   }
 }

@@ -120,6 +120,29 @@
           descEn: matchedPass.chokepointEn || '',
         };
       }
+      // 地名小志（一）：用户点名的那个地方，就该看它自己。
+      // 否则会出现「点马嵬坡，看到 20 公里外咸阳的建城史」这种答非所问。
+      const noteMap =
+        (typeof window !== 'undefined' &&
+          window.ATLAS_LORE_DATA &&
+          window.ATLAS_LORE_DATA.PLACE_GAZETTEER_NOTES) ||
+        null;
+      const gazList = noteMap ? HistoricalAtlasController.PLACE_GAZETTEER || [] : [];
+      const traceLabel = String(this.activeTraceLabel || '').trim();
+      if (noteMap && traceLabel) {
+        const named = gazList.find((g) => g.name === traceLabel && noteMap[g.name]);
+        if (named) {
+          const note = noteMap[named.name] || {};
+          return {
+            badge: this.locale === 'en' ? 'Place Notes' : '地名小志',
+            tag: this.locale === 'en' ? this._enModernCity(named.modern || '') || '' : named.modern || '',
+            desc: this.locale === 'en' ? note.noteEn || '' : note.noteZh || '',
+            tagEn: this._enModernCity(named.modern || '') || '',
+            descEn: note.noteEn || '',
+          };
+        }
+      }
+
       let bestCity = null;
       let bestKm = 28;
       for (const c of HistoricalAtlasController.CITY_LORE) {
@@ -163,6 +186,23 @@
         HistoricalAtlasController.PLACE_GAZETTEER.find(
           (g) => Array.isArray(g.coord) && this.projector.greatCircleKm([lng, lat], g.coord) <= 22
         ) || null;
+
+      // 地名小志（二）：只有当附近城池连一条 remark 都没有时才用它顶上。
+      // 判据是「合成 banner 会不会只剩『秦：属关中（内史）』这种政区沿革」——
+      // 有 remark（如随州「曾侯乙墓」）就说明现有兜底已经讲了实质内容，不抢。
+      if (noteMap && gazHit && noteMap[gazHit.name]) {
+        const hasRemark = preModRows.some((r) => r.near && r.near.s && r.near.s.remark);
+        if (!hasRemark) {
+          const note = noteMap[gazHit.name] || {};
+          return {
+            badge: this.locale === 'en' ? 'Place Notes' : '地名小志',
+            tag: this.locale === 'en' ? this._enModernCity(gazHit.modern || '') || '' : gazHit.modern || '',
+            desc: this.locale === 'en' ? note.noteEn || '' : note.noteZh || '',
+            tagEn: this._enModernCity(gazHit.modern || '') || '',
+            descEn: note.noteEn || '',
+          };
+        }
+      }
 
       const isEn = this.locale === 'en';
       const modCompareEn = identityModern
