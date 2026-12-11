@@ -114,9 +114,26 @@ git push origin HEAD
 
 ## 4. 同步备份到 GitHub
 
+一条命令即可（推 Gitee → 镜像 GitHub → 双远程校验）：
+
 ```bash
-bash scripts/git/sync.sh
+bash scripts/git/publish.sh
 ```
+
+也可以分步跑：
+
+```bash
+git push origin HEAD --tags
+bash scripts/git/sync.sh
+bash scripts/git/verify.sh
+```
+
+**推荐只用 `publish.sh`**：它保证「推完就镜像、镜像完就校验」，
+不会出现「Gitee 已经是新提交、GitHub 还停在上一版」这种半截状态。
+
+另外仓库启用了 `.githooks/pre-push`（`core.hooksPath=.githooks`）：
+推送前自动校验资源指纹与四个构建产物，落后就阻止推送。它防的是
+「代码改了、`index.html` 还指着旧文件」这类只在线上才暴露的问题。
 
 流程与约束：
 

@@ -343,8 +343,10 @@ function build(fromDir) {
           routeCount += 1;
         }
       }
-    } else {
-      // 题中出现、且能在地名表里查到的名字；语义是「诗中提及」，不是「作于此地」
+    }
+    /* 没有编年、或编年只订了年而没订写作地：仍保留「诗中提及」这条弱信息。
+     * 否则「闻京师得雨」这类诗，一入编年表反而把题中地名一起丢了。 */
+    if (!place) {
       const hit = matchPlace(title, placeTable, placeNames);
       if (hit) {
         place = [hit[0], hit[1].coord[0], hit[1].coord[1], hit[1].modern || '', 'mentioned'];

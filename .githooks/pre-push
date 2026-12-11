@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# pre-push：指纹与数据产物必须是最新的。
+# 推上去再发现 index.html 指向旧文件，等于让每个访客都命中缓存——在这里拦住更省事。
+# 启用：git config core.hooksPath .githooks（setup.sh 会自动设）
+
+set -uo pipefail
+cd "$(git rev-parse --show-toplevel 2>/dev/null)" 2>/dev/null || exit 0
+
+fail=0
+tip() { printf '  x %s\n' "$*" >&2; fail=1; }
+
+node scripts/sync_version.js --check >/dev/null 2>&1 \
+  || tip "资源指纹不一致：先跑 node scripts/sync_version.js"
+node scripts/build_poetry.js --check >/dev/null 2>&1 \
+  || tip "诗库产物落后：先跑 node scripts/build_poetry.js"
+node scripts/build_prose.js --check >/dev/null 2>&1 \
+  || tip "古文产物落后：先跑 node scripts/build_prose.js"
+node scripts/build_place_chain.js --check >/dev/null 2>&1 \
+  || tip "地点链落后：先跑 node scripts/build_place_chain.js"
+
+if [ "$fail" -ne 0 ]; then
+  printf '  ! 推送已阻止（可 git push --no-verify 强制，但不建议）\n' >&2
+fi
+exit "$fail"

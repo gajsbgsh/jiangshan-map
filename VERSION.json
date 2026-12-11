@@ -1,26 +1,26 @@
 {
   "name": "jiangshan-map",
-  "version": "2.10.0",
+  "version": "2.11.0",
   "upstream": "DeanChensj/jiangshan-map",
   "note": "本仓库在上游基础上接入诗词模块。version 为本仓库版本，与上游版本不通用；改动前请先看 CHANGELOG.md。",
   "poetry": {
     "schema": 1,
     "chronologyUpdated": "2026-12-11",
-    "chronologyEntries": 145,
-    "chainPoems": 143,
+    "chronologyEntries": 155,
+    "chainPoems": 151,
     "confidence": {
-      "exact": 94,
-      "circa": 32,
+      "exact": 103,
+      "circa": 33,
       "disputed": 16,
       "era": 3
     },
-    "poemsWithYear": 144,
+    "poemsWithYear": 154,
     "notes": {
       "poems": 1837,
       "chunks": 14,
       "entry": "诗卡「注 · 赏析」"
     },
-    "chainPlaces": 68,
+    "chainPlaces": 75,
     "cipai": 161,
     "prose": {
       "count": 123,
@@ -39,7 +39,8 @@
       "poemsWithNotes": 1837,
       "poemsWithPinyin": 698,
       "note": "按篇取音，不做全局字典"
-    }
+    },
+    "chainEras": 8
   },
   "updated": "2026-12-11",
   "chronicle": {

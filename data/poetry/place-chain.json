@@ -3,13 +3,13 @@
  "built": "2026-12-11",
  "note": "年代→地点→诗人→诗词。只收同时具备核定年份与核定地点的诗；缺任一项的进 pending，不按朝代或生卒年硬凑。conf 与 basis 逐条保留，便于回溯。",
  "stats": {
-  "chained": 143,
-  "pending": 577,
+  "chained": 151,
+  "pending": 569,
   "pendingNoPlace": 9280,
-  "eras": 7,
-  "places": 68,
+  "eras": 8,
+  "places": 75,
   "conf": {
-   "exact": 94,
+   "exact": 102,
    "circa": 32,
    "disputed": 14,
    "era": 3
@@ -2960,6 +2960,214 @@
    ]
   },
   {
+   "key": "qing",
+   "label": "清",
+   "from": 1644,
+   "to": 1912,
+   "places": [
+    {
+     "name": "京师",
+     "modern": "北京紫禁城重华宫",
+     "coord": [
+      116.401,
+      39.901
+     ],
+     "poets": [
+      {
+       "name": "弘历",
+       "personKey": "qianlong",
+       "poems": [
+        {
+         "title": "重华宫曲宴于阗回长漠咱帕尔",
+         "year": 1759,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "乾隆二十四年（己卯，1759）正月，于阗回部伯克霍集斯之子漠咱帕尔入觐，值元旦朝正，赐宴重华宫，即席赋此。见《御制诗三集》及《日下旧闻考》卷十六（标「乾隆二十四年御制」）。诗注自记其父霍集斯缚献达瓦齐、随征回部事。写作地在紫禁城，非于阗。",
+         "routeStop": null,
+         "line": "朝天兼值预朝正，曲宴宜教沐宠荣。尔父诚为识时务，王臣讵有限禆瀛。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "自高梁桥泛舟过万寿寺至昆明湖之作",
+         "year": 1750,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "乾隆十五年（庚午，1750）夏作，见《御制诗二集》卷十九（该卷题「庚午」）。是年疏浚瓮山泊、赐名昆明湖，诗写高梁桥乘舟沿长河过万寿寺入湖，与开湖年份相合。题中「昆明」指北京昆明湖，非云南昆明。",
+         "routeStop": null,
+         "line": "夹岸轻笼绿柳阴，进舟川路霁烟沈。有时送响新蝉急，无碍沿洄涨水深。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "天津",
+     "modern": "天津",
+     "coord": [
+      117.201,
+      39.131
+     ],
+     "poets": [
+      {
+       "name": "弘历",
+       "personKey": "qianlong",
+       "poems": [
+        {
+         "title": "命免天津府及顺天府所属积欠诗以志事",
+         "year": 1771,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "乾隆三十六年（辛卯，1771）巡幸天津、顺天所属州县后作，见《御制诗三集》卷九十五（搜韵标「乾隆辛卯」）。诗注自列蠲免之三州八县（蓟、霸、沧及宝坻、宁河、永清、天津、青、静海、盐山、庆云），并记「巡方兹目睹」，为亲历所见。",
+         "routeStop": null,
+         "line": "休助古有云，怀保今所勉。昨岁此地灾，赈赒期均遍。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "平定州",
+     "modern": "山西阳泉平定",
+     "coord": [
+      113.639,
+      37.787
+     ],
+     "poets": [
+      {
+       "name": "玄烨",
+       "personKey": "kangxi",
+       "poems": [
+        {
+         "title": "平定州",
+         "year": 1703,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "康熙四十二年（1703）十月西巡途经平定州作，原题《过平定州》。光绪《平定州志》卷一之首收录；方志山西、阳泉新闻网并记是年十月二十一日过井陉、二十二日驻跸太原，途中作《过固关》《过平定州》二诗。诗云「元英节」（避康熙名讳改「玄英」），正指冬令。",
+         "routeStop": null,
+         "line": "劳农岂惮元英节，寒景风沙透体来。志有鹊山无觅处，目前常见冻云回。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "彭城",
+     "modern": "江苏徐州",
+     "coord": [
+      117.181,
+      34.261
+     ],
+     "poets": [
+      {
+       "name": "弘历",
+       "personKey": "qianlong",
+       "poems": [
+        {
+         "title": "彭城河复",
+         "year": 1757,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "乾隆二十二年（丁丑，1757）第二次南巡阅徐州河工后作，见《御制诗二集》卷七十二（搜韵标「乾隆丁丑」）。诗云「纡程历览亲研摩」，与是年南巡绕道徐州相合。",
+         "routeStop": null,
+         "line": "苏公河复昔非复，彭城河复今仍河。仍河何以谓之复，解嘲聊尔为斯歌。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "涿郡",
+     "modern": "河北涿州",
+     "coord": [
+      115.974,
+      39.486
+     ],
+     "poets": [
+      {
+       "name": "弘历",
+       "personKey": "qianlong",
+       "poems": [
+        {
+         "title": "涿郡览古 其五",
+         "year": 1756,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "乾隆二十一年（丙子，1756）春谒泰陵后东诣曲阜、途经涿州作，见《御制诗二集》卷六十一。卷内前有《涿鹿行叠去岁韵》「去年过此师方出」（指乾隆二十年春出师准噶尔），后有《恭谒泰陵》《过拒马河》及「自涿州东诣曲阜」自注，行程与年份互证。",
+         "routeStop": null,
+         "line": "琼楼边洞乘云去，璧水琴高跨鲤来。此事今胡艰目睹，列仙传记果真哉。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "盛京",
+     "modern": "辽宁沈阳",
+     "coord": [
+      123.431,
+      41.801
+     ],
+     "poets": [
+      {
+       "name": "弘历",
+       "personKey": "qianlong",
+       "poems": [
+        {
+         "title": "恭奉皇太后祇谒盛京祖陵礼成回銮途次纪事用平声韵 其十七",
+         "year": 1743,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "乾隆八年（1743）九月，奉皇太后东巡谒盛京祖陵，礼成回銮途中作。组诗见《御制诗初集》卷十九；《钦定盛京通志》卷十二「天章」收乾隆八年癸亥御制诗，起于「七月初八日因往盛京叩谒祖陵恭奉皇太后始发圆明园作」。此为回銮纪事第十七首。",
+         "routeStop": null,
+         "line": "缅想戎衣烽燧销，金瓯万祀九瀛朝。折冲赳赳嫖姚霍，指示堂堂主吏萧。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "通州",
+     "modern": "北京通州",
+     "coord": [
+      116.658,
+      39.909
+     ],
+     "poets": [
+      {
+       "name": "弘历",
+       "personKey": "qianlong",
+       "poems": [
+        {
+         "title": "过通州浮桥即景杂咏 其三",
+         "year": 1752,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "乾隆十七年（1752）仲春展谒东陵途中过通州作，乾隆《通州志·宸章》明标「乾隆十七年御制过通州浮桥即景杂咏」，第三首即此；诗注「近厘太仓夙弊，因命预给臣工二年俸糈」亦为一时条奏。题中通州是京东通州，非四川达州。",
+         "routeStop": null,
+         "line": "郡城塔影落波尖，生齿休和日日添。才命农官出红朽，顿教米贱乐穷阎。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "key": "roc",
    "label": "民国",
    "from": 1912,
@@ -4052,17 +4260,6 @@
    "reason": "有地名、无核定系年"
   },
   {
-   "title": "彭城河复",
-   "author": "弘历",
-   "dynasty": "清",
-   "year": null,
-   "place": "彭城",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "苏公河复昔非复，彭城河复今仍河。仍河何以谓之复，解嘲聊尔为斯歌。",
-   "reason": "有地名、无核定系年"
-  },
-  {
    "title": "送周学士归永嘉",
    "author": "胡宿",
    "dynasty": "宋",
@@ -4470,17 +4667,6 @@
    "reason": "有地名、无核定系年"
   },
   {
-   "title": "过通州浮桥即景杂咏 其三",
-   "author": "弘历",
-   "dynasty": "清",
-   "year": null,
-   "place": "通州",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "郡城塔影落波尖，生齿休和日日添。才命农官出红朽，顿教米贱乐穷阎。",
-   "reason": "有地名、无核定系年"
-  },
-  {
    "title": "白河篇送李南阳",
    "author": "李梦阳",
    "dynasty": "明",
@@ -4500,17 +4686,6 @@
    "placeKind": "mentioned",
    "conf": null,
    "firstLine": "郭门临汝水，镜色入高衢。鞍马过其上，尘襟荡已无。",
-   "reason": "有地名、无核定系年"
-  },
-  {
-   "title": "重华宫曲宴于阗回长漠咱帕尔",
-   "author": "弘历",
-   "dynasty": "清",
-   "year": null,
-   "place": "于阗",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "朝天兼值预朝正，曲宴宜教沐宠荣。尔父诚为识时务，王臣讵有限禆瀛。",
    "reason": "有地名、无核定系年"
   },
   {
@@ -4907,17 +5082,6 @@
    "placeKind": "mentioned",
    "conf": null,
    "firstLine": "携手七香车，春风向狭斜。燕姬年二八，烂醉碧桃花。",
-   "reason": "有地名、无核定系年"
-  },
-  {
-   "title": "命免天津府及顺天府所属积欠诗以志事",
-   "author": "弘历",
-   "dynasty": "清",
-   "year": null,
-   "place": "顺天府",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "休助古有云，怀保今所勉。昨岁此地灾，赈赒期均遍。",
    "reason": "有地名、无核定系年"
   },
   {
@@ -5735,17 +5899,6 @@
    "reason": "有地名、无核定系年"
   },
   {
-   "title": "平定州",
-   "author": "玄烨",
-   "dynasty": "清",
-   "year": null,
-   "place": "定州",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "劳农岂惮元英节，寒景风沙透体来。志有鹊山无觅处，目前常见冻云回。",
-   "reason": "有地名、无核定系年"
-  },
-  {
    "title": "游黄山",
    "author": "恽代英",
    "dynasty": "近代",
@@ -5815,12 +5968,12 @@
    "title": "复闻京师得雨志喜",
    "author": "弘历",
    "dynasty": "清",
-   "year": null,
+   "year": 1757,
    "place": "京师",
    "placeKind": "mentioned",
-   "conf": null,
+   "conf": "exact",
    "firstLine": "二月三寸雨，北地曾希闻。谁谓未十日，尺泽重沾均。",
-   "reason": "有地名、无核定系年"
+   "reason": "有年，但地点只是诗中提及，非写作地"
   },
   {
    "title": "赤壁",
@@ -5892,12 +6045,12 @@
    "title": "忆扬州天宁寺竹",
    "author": "玄烨",
    "dynasty": "清",
-   "year": null,
+   "year": 1718,
    "place": "扬州",
    "placeKind": "mentioned",
-   "conf": null,
+   "conf": "circa",
    "firstLine": "久别金焦十一年，依稀寒暑递推迁。此君有意虚心待，叹我徒劳幽思牵。",
-   "reason": "有地名、无核定系年"
+   "reason": "有年，但地点只是诗中提及，非写作地"
   },
   {
    "title": "投曾秀州逢四首 其一",
@@ -7184,17 +7337,6 @@
    "placeKind": "mentioned",
    "conf": null,
    "firstLine": "万里黄金台上客，白云回首故山深。庭闱岁月催华发，包笠秋风折寸心。",
-   "reason": "有地名、无核定系年"
-  },
-  {
-   "title": "恭奉皇太后祇谒盛京祖陵礼成回銮途次纪事用平声韵 其十七",
-   "author": "弘历",
-   "dynasty": "清",
-   "year": null,
-   "place": "盛京",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "缅想戎衣烽燧销，金瓯万祀九瀛朝。折冲赳赳嫖姚霍，指示堂堂主吏萧。",
    "reason": "有地名、无核定系年"
   },
   {
@@ -8716,17 +8858,6 @@
    "reason": "有地名、无核定系年"
   },
   {
-   "title": "自高梁桥泛舟过万寿寺至昆明湖之作",
-   "author": "弘历",
-   "dynasty": "清",
-   "year": null,
-   "place": "昆明",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "夹岸轻笼绿柳阴，进舟川路霁烟沈。有时送响新蝉急，无碍沿洄涨水深。",
-   "reason": "有地名、无核定系年"
-  },
-  {
    "title": "清明陪祀西陵二首 其二",
    "author": "程敏政",
    "dynasty": "明",
@@ -9296,17 +9427,6 @@
    "placeKind": "mentioned",
    "conf": null,
    "firstLine": "大江势浩浩，南北错舆舱。往往异人出，结交在一言。",
-   "reason": "有地名、无核定系年"
-  },
-  {
-   "title": "涿郡览古 其五",
-   "author": "弘历",
-   "dynasty": "清",
-   "year": null,
-   "place": "涿郡",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "琼楼边洞乘云去，璧水琴高跨鲤来。此事今胡艰目睹，列仙传记果真哉。",
    "reason": "有地名、无核定系年"
   },
   {

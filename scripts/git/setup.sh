@@ -60,7 +60,13 @@ git config --local push.default simple
 git config --local fetch.prune true
 git config --local pull.rebase true
 git config --local core.quotepath false
-say "  push.default=simple / fetch.prune=true / pull.rebase=true / core.quotepath=false"
+if [ -d .githooks ]; then
+  git config --local core.hooksPath .githooks
+  say "  push.default=simple / fetch.prune=true / pull.rebase=true / core.quotepath=false"
+  say "  core.hooksPath=.githooks（pre-push 校验指纹与产物）"
+else
+  say "  push.default=simple / fetch.prune=true / pull.rebase=true / core.quotepath=false"
+fi
 
 say ""
 say "== 4. 身份（沿用已有，不代填） =="

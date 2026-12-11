@@ -72,8 +72,11 @@ function build() {
     const span = meta && Array.isArray(meta.span) ? meta.span : null;
     const anchorYear = year != null ? year : span ? Math.round((span[0] + span[1]) / 2) : null;
 
-    if (anchorYear == null || !place) {
-      // 不硬凑：缺年份或缺地点就进待核。
+    /* 只有「作于此地」才入链。「诗中提及」的地名（比如《忆扬州天宁寺竹》写在京師）
+     * 即使订了年份也不能当成写作地——那会把整条年代—地点线带偏。 */
+    const placeKind = place ? place[4] || 'mentioned' : null;
+    if (anchorYear == null || placeKind !== 'composed') {
+      // 不硬凑：缺年份或缺写作地就进待核。
       // 无地名的近万首原因完全一致，只计数不逐条列，否则文件膨胀到 1.8MB 且没有可读性。
       if (!place) {
         pendingNoPlace += 1;
@@ -85,10 +88,15 @@ function build() {
         dynasty,
         year: year == null ? null : year,
         place: place[0],
-        placeKind: place[4] || 'mentioned',
+        placeKind,
         conf: meta && meta.conf ? meta.conf : null,
         firstLine,
-        reason: anchorYear == null ? '有地名、无核定系年' : '有年、无核定地点',
+        reason:
+          anchorYear == null
+            ? '有地名、无核定系年'
+            : placeKind !== 'composed'
+            ? '有年，但地点只是诗中提及，非写作地'
+            : '有年、无核定地点',
       });
       continue;
     }
