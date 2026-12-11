@@ -1,21 +1,91 @@
 {
  "schema": 1,
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "note": "年代→地点→诗人→诗词。只收同时具备核定年份与核定地点的诗；缺任一项的进 pending，不按朝代或生卒年硬凑。conf 与 basis 逐条保留，便于回溯。",
  "stats": {
-  "chained": 131,
-  "pending": 583,
-  "pendingNoPlace": 9286,
-  "eras": 6,
-  "places": 60,
+  "chained": 143,
+  "pending": 577,
+  "pendingNoPlace": 9280,
+  "eras": 7,
+  "places": 68,
   "conf": {
-   "exact": 84,
-   "circa": 31,
-   "disputed": 13,
+   "exact": 94,
+   "circa": 32,
+   "disputed": 14,
    "era": 3
   }
  },
  "eras": [
+  {
+   "key": "sanguo",
+   "label": "三国",
+   "from": 220,
+   "to": 280,
+   "places": [
+    {
+     "name": "成都",
+     "modern": "四川成都",
+     "coord": [
+      104.071,
+      30.571
+     ],
+     "poets": [
+      {
+       "name": "诸葛亮",
+       "personKey": "zhugeliang",
+       "poems": [
+        {
+         "title": "出师表 / 前出师表",
+         "year": 227,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "建兴五年（227），诸葛亮率诸军北驻汉中，临发上疏。《三国志·蜀书·诸葛亮传》明载「五年，率诸军北驻汉中，临发，上疏曰」，上疏时在成都，故系于成都而非汉中。",
+         "routeStop": {
+          "key": "zhugeliang",
+          "stopYear": 214,
+          "stopPlace": "成都"
+         },
+         "line": "　　先帝创业未半而中道崩殂，今天下三分，益州疲弊，此诚危急存亡之秋也。然侍卫之臣",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "汉中",
+     "modern": "陕西汉中",
+     "coord": [
+      107.021,
+      33.071
+     ],
+     "poets": [
+      {
+       "name": "诸葛亮",
+       "personKey": "zhugeliang",
+       "poems": [
+        {
+         "title": "后出师表",
+         "year": 228,
+         "span": null,
+         "eraLabel": null,
+         "conf": "disputed",
+         "basis": "传统系于建兴六年（228）十一月，时诸葛亮在汉中再上疏请北伐，见裴松之注引《汉晋春秋》。然陈寿《三国志》本传不载此表，自清代以来真伪之争未决，故标存疑；年份本身（228）诸家无异说。",
+         "routeStop": {
+          "key": "zhugeliang",
+          "stopYear": 227,
+          "stopPlace": "汉中"
+         },
+         "line": "　　先帝深虑汉、贼不两立，王业不偏安，故托臣以讨贼也。以先帝之明，量臣之才，固知",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   {
    "key": "dongjin",
    "label": "东晋",
@@ -324,6 +394,23 @@
          "basis": "贞元十八年（802）韩愈任国子监四门博士时作，赠弟子李蟠。文中「李氏子蟠，年十七，好古文」与韩愈时任四门博士相合；具体年份有贞元十七、十八两说，取 802 并标「约」。",
          "routeStop": null,
          "line": "　　古之学者必有师。师者，所以传道受业解惑也。人非生而知之者，孰能无惑？惑而不从",
+         "placeKind": "composed"
+        }
+       ]
+      },
+      {
+       "name": "杜牧",
+       "personKey": null,
+       "poems": [
+        {
+         "title": "阿房宫赋",
+         "year": 825,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "宝历元年（825）杜牧二十三岁在长安作。作者《上知己文章启》自记「宝历大起宫室，广声色，故作《阿房宫赋》」，年份由自述与年岁互证，非后人推测。",
+         "routeStop": null,
+         "line": "　　六王毕，四海一，蜀山兀，阿房出。覆压三百余里，隔离天日。骊山北构而西折，直走",
          "placeKind": "composed"
         }
        ]
@@ -1428,6 +1515,33 @@
        ]
       }
      ]
+    },
+    {
+     "name": "邯郸",
+     "modern": "河北邯郸",
+     "coord": [
+      114.491,
+      36.611
+     ],
+     "poets": [
+      {
+       "name": "白居易",
+       "personKey": "baijuyi",
+       "poems": [
+        {
+         "title": "邯郸冬至夜思家",
+         "year": 804,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "贞元二十年（804）岁末，白居易行次邯郸，冬至夜宿驿舍作。诗首句「邯郸驿里逢冬至」自记其地其节，非题面推测；各家注本与教材注释均系于此年。",
+         "routeStop": null,
+         "line": "邯郸驿里逢冬至，抱膝灯前影伴身。 ",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -1612,6 +1726,21 @@
           "stopPlace": "黄州"
          },
          "line": "闾丘大夫孝终公显尝守黄州，作栖霞楼，为郡中胜绝。元丰五年，余谪居黄。正月十七日，",
+         "placeKind": "composed"
+        },
+        {
+         "title": "方山子传",
+         "year": 1081,
+         "span": null,
+         "eraLabel": null,
+         "conf": "circa",
+         "basis": "元丰四年（1081）作于黄州，记元丰三年正月赴贬所途中于岐亭遇陈慥事。朱明伦注本、周先慎《苏轼散文赏析集》系于 1081；亦有系于 1080 者，故标约年。岐亭宋属黄州，今湖北麻城西南。",
+         "routeStop": {
+          "key": "sushi",
+          "stopYear": 1080,
+          "stopPlace": "黄州"
+         },
+         "line": "　　方山子，光、黄间隐人也。少时慕朱家、郭解为人，闾里之侠皆宗之。稍壮，折节读书",
          "placeKind": "composed"
         },
         {
@@ -2015,6 +2144,50 @@
          "basis": "元丰八年（1085）二月自黄州赴汝州途经商丘（南京应天府），应知府王胜之邀为妙峰亭题额并赋此诗。",
          "routeStop": null,
          "line": "千寻挂云阙，十顷含风湾。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "开封",
+     "modern": "河南开封",
+     "coord": [
+      114.311,
+      34.801
+     ],
+     "poets": [
+      {
+       "name": "欧阳修",
+       "personKey": null,
+       "poems": [
+        {
+         "title": "秋声赋",
+         "year": 1059,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "嘉祐四年（1059）秋作，欧阳修时年五十三，任开封府尹。文中「欧阳子方夜读书」为自述，各家注本与《欧阳文忠公集》编年并同。",
+         "routeStop": null,
+         "line": "　　欧阳子方夜读书，闻有声自西南来者，悚然而听之，曰：“异哉！”初淅沥以萧飒，忽",
+         "placeKind": "composed"
+        }
+       ]
+      },
+      {
+       "name": "苏轼",
+       "personKey": "sushi",
+       "poems": [
+        {
+         "title": "留侯论",
+         "year": 1061,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "嘉祐六年（1061）苏轼应制科，寓居开封怀远驿备考，此文为所上二十五篇《进论》之一。《唐宋八大家散文鉴赏辞典》《古文观止鉴赏集评》并系于此年；灵感可溯至嘉祐五年春谒郏县留侯祠，但成文在次年。",
+         "routeStop": null,
+         "line": "　　古之所谓豪杰之士者，必有过人之节。人情有所不能忍者，匹夫见辱，拔剑而起，挺身",
          "placeKind": "composed"
         }
        ]
@@ -2484,44 +2657,6 @@
    "to": 1279,
    "places": [
     {
-     "name": "京口",
-     "modern": "镇江",
-     "coord": [
-      119.451,
-      32.201
-     ],
-     "poets": [
-      {
-       "name": "辛弃疾",
-       "personKey": "xinqiji",
-       "poems": [
-        {
-         "title": "南乡子·登京口北固亭有怀",
-         "year": 1204,
-         "span": null,
-         "eraLabel": null,
-         "conf": "disputed",
-         "basis": "约作于嘉泰四年（1204）或开禧元年（1205）知镇江府时，两说并存。取 1204。",
-         "routeStop": null,
-         "line": "何处望神州？满眼风光北固楼。千古兴亡多少事？悠悠。不尽长江滚滚流。",
-         "placeKind": "composed"
-        },
-        {
-         "title": "永遇乐·京口北固亭怀古",
-         "year": 1205,
-         "span": null,
-         "eraLabel": null,
-         "conf": "exact",
-         "basis": "开禧元年（1205），辛弃疾六十六岁知镇江府，登北固亭作。词中「四十三年」自 1162 年南归数起，至 1205 年正合，可与仕履互证。",
-         "routeStop": null,
-         "line": "千古江山，英雄无觅，孙仲谋处。舞榭歌台，风流总被雨打风吹去。斜阳草树，寻常巷陌，",
-         "placeKind": "composed"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "name": "建康",
      "modern": "南京",
      "coord": [
@@ -2553,6 +2688,55 @@
          "basis": "词题「建康中秋」自述其地与节令；辛弃疾 1174 年在建康，故系于本年中秋。",
          "routeStop": null,
          "line": "一轮秋影转金波，飞镜又重磨。把酒问姮娥：被白发、欺人奈何？",
+         "placeKind": "composed"
+        },
+        {
+         "title": "念奴娇·登建康赏心亭呈史致道留守",
+         "year": 1168,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "乾道四年（1168）辛弃疾任建康府通判，登赏心亭，呈建康行宫留守史正志（字致道）。《稼轩词编年笺注》系于乾道四年；人民网客户端、澎湃新闻述其建康仕履并同。词题已自记「建康赏心亭」与受赠者，地点无争议。",
+         "routeStop": null,
+         "line": "我来吊古，上危楼、赢得闲愁千斛。虎踞龙蟠何处是，只有兴亡满目。柳外斜阳，水边归鸟",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "京口",
+     "modern": "镇江",
+     "coord": [
+      119.451,
+      32.201
+     ],
+     "poets": [
+      {
+       "name": "辛弃疾",
+       "personKey": "xinqiji",
+       "poems": [
+        {
+         "title": "南乡子·登京口北固亭有怀",
+         "year": 1204,
+         "span": null,
+         "eraLabel": null,
+         "conf": "disputed",
+         "basis": "约作于嘉泰四年（1204）或开禧元年（1205）知镇江府时，两说并存。取 1204。",
+         "routeStop": null,
+         "line": "何处望神州？满眼风光北固楼。千古兴亡多少事？悠悠。不尽长江滚滚流。",
+         "placeKind": "composed"
+        },
+        {
+         "title": "永遇乐·京口北固亭怀古",
+         "year": 1205,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "开禧元年（1205），辛弃疾六十六岁知镇江府，登北固亭作。词中「四十三年」自 1162 年南归数起，至 1205 年正合，可与仕履互证。",
+         "routeStop": null,
+         "line": "千古江山，英雄无觅，孙仲谋处。舞榭歌台，风流总被雨打风吹去。斜阳草树，寻常巷陌，",
          "placeKind": "composed"
         }
        ]
@@ -2602,6 +2786,87 @@
        ]
       }
      ]
+    },
+    {
+     "name": "会稽",
+     "modern": "浙江绍兴",
+     "coord": [
+      120.58,
+      30
+     ],
+     "poets": [
+      {
+       "name": "辛弃疾",
+       "personKey": "xinqiji",
+       "poems": [
+        {
+         "title": "汉宫春·会稽秋风亭观雨",
+         "year": 1203,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "嘉泰三年（1203）六月辛弃疾出知绍兴府兼浙东安抚使，于府山新建秋风亭，秋日登亭赋此。绍兴日报《府山秋风亭上的豪放雅集》考订建亭与作词同在是年秋；词中「记去年袅袅」亦与初到越中相合。",
+         "routeStop": null,
+         "line": "亭上秋风，记去年袅袅，曾到吾庐。山河举目虽异，风景非殊。功成者去，觉团扇、便与人",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "池州",
+     "modern": "安徽池州",
+     "coord": [
+      117.491,
+      30.665
+     ],
+     "poets": [
+      {
+       "name": "岳飞",
+       "personKey": "yuefei",
+       "poems": [
+        {
+         "title": "池州翠微亭",
+         "year": 1135,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "绍兴五年（1135）春，岳飞率军驻防池州，月夜策马登齐山翠微亭作。首句「经年尘土满征衣」与其绍兴四年收复襄阳六郡后移驻池州的仕履相合；池州地方志与各家注本并同。",
+         "routeStop": null,
+         "line": "经年尘土满征衣，特特寻芳上翠微。",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "滁州",
+     "modern": "安徽滁州",
+     "coord": [
+      118.317,
+      32.301
+     ],
+     "poets": [
+      {
+       "name": "辛弃疾",
+       "personKey": "xinqiji",
+       "poems": [
+        {
+         "title": "木兰花慢·滁州送范倅",
+         "year": 1173,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "乾道九年（1173）中秋前夕，滁州通判范昂（字南伯）任满奉诏返京，辛弃疾时知滁州，作此送别。词中「屈指中秋，十分好月，不照人圆」正指其时。《稼轩先生年谱》列此词于滁州任所作；滁州市政府与滁州日报亦记是年秋送范昂。",
+         "routeStop": null,
+         "line": "老来情味减，对别酒，怯流年。况屈指中秋，十分好月，不照人圆。无情水都不管；共西风",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -2632,6 +2897,33 @@
          "basis": "至元十八年（1281）夏，囚于大都狱中二年，援孟子「浩然之气」自励而作。诗序自述土室环境。",
          "routeStop": null,
          "line": "余囚北庭，坐一土室。室广八尺，深可四寻。单扉低小，白间短窄，污下而幽暗。当此夏日",
+         "placeKind": "composed"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "徐州",
+     "modern": "江苏徐州",
+     "coord": [
+      117.181,
+      34.261
+     ],
+     "poets": [
+      {
+       "name": "文天祥",
+       "personKey": "wentianxiang",
+       "poems": [
+        {
+         "title": "徐州道中",
+         "year": 1279,
+         "span": null,
+         "eraLabel": null,
+         "conf": "exact",
+         "basis": "至元十六年（1279）九月初七日，文天祥被元军押解北上过徐州作。《指南后录》编次即题「九月初七日徐州道中」，前一首《发宿迁县》为九月六日，行程相衔；诗中「彭城古官道」亦自记其地。",
+         "routeStop": null,
+         "line": "彭城古官道，日中十马驰。",
          "placeKind": "composed"
         }
        ]
@@ -3001,17 +3293,6 @@
    "reason": "有地名、无核定系年"
   },
   {
-   "title": "邯郸冬至夜思家",
-   "author": "白居易",
-   "dynasty": "唐",
-   "year": null,
-   "place": "邯郸",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "邯郸驿里逢冬至，抱膝灯前影伴身。 ",
-   "reason": "有地名、无核定系年"
-  },
-  {
    "title": "咏早梅 / 扬州法曹梅花盛开",
    "author": "何逊",
    "dynasty": "南北朝",
@@ -3130,17 +3411,6 @@
    "placeKind": "mentioned",
    "conf": null,
    "firstLine": "白发将军亦壮哉，西京昨夜捷书来。",
-   "reason": "有地名、无核定系年"
-  },
-  {
-   "title": "池州翠微亭",
-   "author": "岳飞",
-   "dynasty": "宋",
-   "year": null,
-   "place": "池州",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "经年尘土满征衣，特特寻芳上翠微。",
    "reason": "有地名、无核定系年"
   },
   {
@@ -3430,17 +3700,6 @@
    "reason": "有地名、无核定系年"
   },
   {
-   "title": "木兰花慢·滁州送范倅",
-   "author": "辛弃疾",
-   "dynasty": "宋",
-   "year": null,
-   "place": "滁州",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "老来情味减，对别酒，怯流年。况屈指中秋，十分好月，不照人圆。无情水都不管；共西风",
-   "reason": "有地名、无核定系年"
-  },
-  {
    "title": "望海潮·洛阳怀古",
    "author": "秦观",
    "dynasty": "宋",
@@ -3584,17 +3843,6 @@
    "reason": "有地名、无核定系年"
   },
   {
-   "title": "念奴娇·登建康赏心亭呈史致道留守",
-   "author": "辛弃疾",
-   "dynasty": "宋",
-   "year": null,
-   "place": "建康",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "我来吊古，上危楼、赢得闲愁千斛。虎踞龙蟠何处是，只有兴亡满目。柳外斜阳，水边归鸟",
-   "reason": "有地名、无核定系年"
-  },
-  {
    "title": "金陵新亭",
    "author": "李白",
    "dynasty": "唐",
@@ -3658,17 +3906,6 @@
    "placeKind": "mentioned",
    "conf": null,
    "firstLine": "鹿轓龙节上恩华，衣绣先归士论嘉。",
-   "reason": "有地名、无核定系年"
-  },
-  {
-   "title": "徐州道中",
-   "author": "文天祥",
-   "dynasty": "宋",
-   "year": null,
-   "place": "徐州",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "彭城古官道，日中十马驰。",
    "reason": "有地名、无核定系年"
   },
   {
@@ -5176,17 +5413,6 @@
    "placeKind": "mentioned",
    "conf": null,
    "firstLine": "九陌风鸣尘堀堁，南郭隐几今丧我。长安作梦垂十年，梦想阳崎山一逻。",
-   "reason": "有地名、无核定系年"
-  },
-  {
-   "title": "汉宫春·会稽秋风亭观雨",
-   "author": "辛弃疾",
-   "dynasty": "宋",
-   "year": null,
-   "place": "会稽",
-   "placeKind": "mentioned",
-   "conf": null,
-   "firstLine": "亭上秋风，记去年袅袅，曾到吾庐。山河举目虽异，风景非殊。功成者去，觉团扇、便与人",
    "reason": "有地名、无核定系年"
   },
   {

@@ -304,9 +304,9 @@ node scripts/sync_version.js --check      # 资源指纹与 index.html 一致
 | `data/poetry/audit-report.json` | 生成物：核对报告与待核清单 |
 | `js/poetry_notes_index.js` | 生成物：注疏清单，poemId → 分块序号（62KB） |
 | `js/notes/nN-<hash>.js` | 生成物：注疏分块，14 块，单块 ≤600KB，文件名带内容指纹 |
-| `js/prose_index.js` | 生成物：古文目录（101 篇，24KB） |
-| `js/prose_body.js` | 生成物：古文正文（段落/注释/译文/赏析，836KB，整份懒加载） |
-| `data/poetry/prose-seed.json` | 古文策展清单（122 条，21 条标 optional＝源库确无） |
+| `js/prose_index.js` | 生成物：古文目录（123 篇，30KB） |
+| `js/prose_body.js` | 生成物：古文正文（段落/注释/译文/赏析，1138KB，整份懒加载） |
+| `data/poetry/prose-seed.json` | 古文策展清单（144 条，21 条标 optional＝源库确无） |
 | `scripts/build_poetry.js` / `build_place_chain.js` / `audit_poetry_chronology.js` / `build_poetry_notes.js` / `build_prose.js` / `sync_poem_keys.js` | 构建与核对 |
 
 ## 10. 诗歌地点链与待核清单
@@ -506,7 +506,7 @@ node scripts/sync_version.js --check      # 资源指纹与 index.html 一致
 
 ### 清单与构建
 
-`data/poetry/prose-seed.json`：122 条，逐条写题名与作者（同名篇目靠作者消歧）。
+`data/poetry/prose-seed.json`：144 条，逐条写题名与作者（同名篇目靠作者消歧）。
 
 - 非 `optional` 条目在源库找不到 → **构建失败**，逼着修题名，而不是悄悄少几篇；
 - 标了 `optional: true` 的 21 条是「已确认源库没有」（古文观止的左传选篇、报任安书、朋党论等），
@@ -521,8 +521,8 @@ node scripts/sync_version.js --check      # 资源指纹与 index.html 一致
 
 | 文件 | 内容 | 体积 | 何时取 |
 |---|---|---|---|
-| `js/prose_index.js` | 101 篇目录：题/作者/朝代/首句/字数/是否也在诗库/年/地/依据 | 24KB | 与诗库索引一起预取 |
-| `js/prose_body.js` | 段落、注释、译文、赏析 | 836KB | 点开某篇时 |
+| `js/prose_index.js` | 123 篇目录：题/作者/朝代/首句/字数/是否也在诗库/年/地/依据 | 30KB | 与诗库索引一起预取 |
+| `js/prose_body.js` | 段落、注释、译文、赏析 | 1138KB | 点开某篇时 |
 
 行格式：`[id, 题, 作者, 朝代, 首句, 字数, 诗库行号(-1=仅此处), 年, 地, 置信度, 依据]`。
 
@@ -531,12 +531,12 @@ node scripts/sync_version.js --check      # 资源指纹与 index.html 一致
 - 搜「滕王阁序」「岳阳楼记」「师说」出 **kind=prose** 结果，标签「文」，点开直接进**整篇阅读页**
   （长文塞进浮层卡片没法读）：按段排版、首行缩进，下接注释 / 译文 / 赏析；
 - 同一题名既有古文又有诗库条目时（岳阳楼记、前赤壁赋等 59 篇），**古文优先**，诗库那条被去重；
-- 有编年的 8 篇（岳阳楼记 1046 邓州、石钟山记 1084 湖口、滕王阁序 675 洪州、兰亭集序 353 会稽、
+- 有编年的 17 篇（岳阳楼记 1046 邓州、石钟山记 1084 湖口、滕王阁序 675 洪州、兰亭集序 353 会稽、
   师说约 802 长安等）在阅读页显示年份、地点与「依据」，与诗卡同一套写法；
 - 深链接 `?view=prose&prose=<序号>`。
 
 ### 已知取舍
 
-- 只收 101 篇，不是「古文全库」：源库 46 万条以诗词为主，古文仅数百篇且多为教材名篇；
+- 只收 123 篇，不是「古文全库」：源库 46 万条以诗词为主，古文仅数百篇且多为教材名篇；
   要更多只能接第三方（poems-db 的四部/集部），那些是另一套授权与 schema，需单独评估。
 - 古文正文里的「（X 一作：Y）」异文与诗一样缩为小号灰字，不删除。

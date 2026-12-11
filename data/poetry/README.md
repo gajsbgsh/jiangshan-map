@@ -17,8 +17,8 @@
 | `js/poetry_lines.js` | 生成物：正文（约 848 KB，打开诗卡才加载） |
 | `js/poetry_notes_index.js` | 生成物：注疏清单（62 KB，首次开诗卡才加载） |
 | `js/notes/nN-<hash>.js` | 生成物：注疏分块（14 块 / 7.6 MB，按块加载） |
-| `data/poetry/prose-seed.json` | 古文策展清单（122 条；optional＝源库确无，缺失不阻断） |
-| `js/prose_index.js` | 生成物：古文目录（101 篇 / 24 KB，随诗库索引预取） |
+| `data/poetry/prose-seed.json` | 古文策展清单（144 条；optional＝源库确无，缺失不阻断） |
+| `js/prose_index.js` | 生成物：古文目录（123 篇 / 30 KB，随诗库索引预取） |
 | `js/prose_body.js` | 生成物：古文正文与注疏（836 KB，点开某篇才取） |
 | `scripts/build_poetry.js` | 构建器：诗库 → 索引 + 正文 |
 | `scripts/build_poetry_notes.js` | 构建器：诗库 → 注疏清单 + 分块（注释/译文/赏析） |
@@ -104,7 +104,7 @@ node scripts/sync_version.js
 | +1 | 人物档案有生卒（可做上下界校验） |
 
 当前：高可核 6 首（均因系年无定论暂缓）、中可核 258 首、其余 9,604 首仅能按朝代归类。
-古文 101 篇另有目录（`js/prose_index.js`），其中 8 篇复用本表获得编年。
+古文 123 篇另有目录（`js/prose_index.js`），其中 17 篇复用本表获得编年。
 
 ## 修改守则
 
