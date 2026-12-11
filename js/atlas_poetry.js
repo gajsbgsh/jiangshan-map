@@ -579,8 +579,25 @@
         .filter(Boolean);
       const chunk = sentences.length ? sentences : [String(raw)];
       box.innerHTML = chunk
-        .map((s) => `<p class="poem-line">${esc(s)}</p>`)
+        .map((s) => `<p class="poem-line">${this._poemRichLine(s)}</p>`)
         .join('');
+    }
+
+    /* 正文里的「（攀援 一作：攀缘）」是校勘异文：删掉丢信息，同排打断节奏，
+     * 缩成小号灰字留在原处。与详情页共用同一规则。 */
+    _poemRichLine(text) {
+      const VARIANT = /[（(][^（）()]{0,60}(?:一作|通)[：:][^（）()]{0,120}[）)]/g;
+      const s = String(text == null ? '' : text);
+      let out = '';
+      let last = 0;
+      let m;
+      while ((m = VARIANT.exec(s))) {
+        out += esc(s.slice(last, m.index));
+        out += `<span class="pd-var">${esc(m[0])}</span>`;
+        last = m.index + m[0].length;
+      }
+      out += esc(s.slice(last));
+      return out;
     }
 
     /* 诗题里能切出的地名片段：只做文本切片，不去猜写作地。

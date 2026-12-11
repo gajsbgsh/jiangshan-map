@@ -34,7 +34,7 @@
    * 与正文同排又会打断读诗的节奏——缩成小一号的灰字留在原处。 */
   const VARIANT = /[（(][^（）()]{0,60}(?:一作|通)[：:][^（）()]{0,120}[）)]/g;
 
-  function richLine(text) {
+  function richLineLocal(text) {
     const s = String(text);
     let out = '';
     let last = 0;
@@ -47,6 +47,15 @@
     }
     out += esc(s.slice(last));
     return out;
+  }
+
+  /* 卡片模块常驻，优先复用它的实现，避免两处规则走偏 */
+  function richLine(text) {
+    return typeof window !== 'undefined' &&
+      window.atlasApp &&
+      typeof window.atlasApp._poemRichLine === 'function'
+      ? window.atlasApp._poemRichLine(text)
+      : richLineLocal(text);
   }
 
   /* 按句切行，但括号里的「；」不算句末——否则「（不足贵 一作：何足贵；不复醒 一作：…）」

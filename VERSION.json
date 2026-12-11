@@ -1,6 +1,6 @@
 {
   "name": "jiangshan-map",
-  "version": "2.8.0",
+  "version": "2.8.1",
   "upstream": "DeanChensj/jiangshan-map",
   "note": "本仓库在上游基础上接入诗词模块。version 为本仓库版本，与上游版本不通用；改动前请先看 CHANGELOG.md。",
   "poetry": {
@@ -30,7 +30,7 @@
       "body": "js/prose_body.js"
     }
   },
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "chronicle": {
     "dynasties": 18,
     "milestones": 542,
