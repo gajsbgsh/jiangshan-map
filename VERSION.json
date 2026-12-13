@@ -1,6 +1,6 @@
 {
   "name": "jiangshan-map",
-  "version": "2.20.0",
+  "version": "2.21.0",
   "upstream": "DeanChensj/jiangshan-map",
   "note": "本仓库在上游基础上接入诗词模块。version 为本仓库版本，与上游版本不通用；改动前请先看 CHANGELOG.md。",
   "poetry": {
@@ -42,7 +42,7 @@
     },
     "chainEras": 8
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "chronicle": {
     "dynasties": 18,
     "milestones": 542,
@@ -167,5 +167,21 @@
       "note": "现代国家/地区边界参照层；台湾并入中国，不表示主权立场；首次切换全球时懒加载，不占首屏。2.19 增加中国事件坐标点、区域色差、海洋渐变与洋名标注。"
     },
     "note": "侧栏中国/世界切页；世界地图为现代国家参照层，历史政权面积据 Cliopatria CC BY 4.0，仅作同期参照，不叠历史政权边界；中国本土事件走 china-events.json 的 cn 范围，不回写 events.json"
+  },
+  "firstPaint": {
+    "gzipKB": 344.2,
+    "ceilingKB": 359.4,
+    "headroomKB": 15.5,
+    "note": "atlas_poetry.js 改为懒加载（atlas_poetry_boot.js 触发）"
+  },
+  "worldRefresh": {
+    "script": "scripts/refresh_world.js",
+    "meta": "data/world/source-meta.json",
+    "doc": "docs/world-data.md",
+    "upstream": "Natural Earth 1:110m Admin 0 (public domain)",
+    "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+    "features": 177,
+    "automation": "每月 1 日 09:00 —check，只报告不改数据",
+    "note": "events/polities/figures 是本站撰写的文本，不在刷新范围"
   }
 }

@@ -2,6 +2,11 @@
 
 供侧栏「中国 / 世界」切页与「中国 / 全球」地图切换使用。五份文件都是构建期产物，运行时不访问外部服务。
 
+> **刷新**：`countries.json` 与 `ne_110m_admin_0_countries.geojson` 是上游产物，
+> 用 `node scripts/refresh_world.js` 更新（`--check` 只看不动）。
+> 来源版本记录在 `source-meta.json`，流程与取舍见 [../../docs/world-data.md](../../docs/world-data.md)。
+> 其余四份是本站撰写的文本或派生产物，不随上游变化。
+
 ## 文件
 
 | 文件 | 内容 | 条目 | 体积（raw / gzip） | 许可 |

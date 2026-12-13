@@ -1,0 +1,10 @@
+{
+  "v": 1,
+  "source": "https://cdn.jsdelivr.net/gh/nvkelso/natural-earth-vector@master/geojson/ne_110m_admin_0_countries.geojson",
+  "upstream": "Natural Earth 1:110m Admin 0 Countries (public domain)",
+  "fetchedAt": "2026-12-13",
+  "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+  "features": 177,
+  "bytes": 838726,
+  "note": "此处记录的是本仓库停用的上游版本；比对用 sha256，不看日期。events.json / polities.json / figures.json 是本站撰写的文本，不在刷新范围。"
+}

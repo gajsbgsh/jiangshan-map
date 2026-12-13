@@ -3,6 +3,35 @@
 本文件记录本仓库（衍生版）的变更，格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)。
 版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)，与上游 `DeanChensj/jiangshan-map` 的版本不通用。
 
+## [2.21.0] - 2026-12-13
+
+### 首屏预算
+- **`atlas_poetry.js`（16.0KB gzip）移出首屏**：它干三件事——把诗文结果混进搜索、
+  渲染诗卡/古文卡、处理 `?view=poem|prose` 深链接——全部发生在「用户去搜诗」之后。
+  新增 `atlas_poetry_boot.js`（1.1KB）作入口：搜索框一聚焦就预取，模块到位后若结果面板
+  开着就派发一次 input 补跑搜索；深链接在模块到位后补走一次 restore
+- 首屏同步脚本 358.6 → **344.2KB**（上限 359.4KB），余量从 797 字节恢复到 **15.5KB**
+  ——此前任何新功能都会顶爆 `perf_budget`
+
+### 取舍
+- **不在 input 时才加载**：输入→防抖 120ms→渲染，这个窗口太短，16KB 有概率赶不上，
+  用户会以为「搜不到诗」。聚焦预取把窗口拉到 300ms 以上
+- **没有继续拆 `lore_core.js`**：政权档案（22.5KB）被搜索与默认开启的「历史疆域」图层
+  同时用到，年号跨度（14.6KB）在首屏时间轴就要渲染，关隘（5.5KB）在地图层就要画。
+  拆它们的收益抵不上时序风险
+
+### 世界数据刷新机制
+- 新增 `scripts/refresh_world.js`：`--check` 只比对不动文件、`--dry-run` 列出差异、
+  无参则备份→覆盖 geojson→重建 `countries.json`→写 meta
+- 新增 `data/world/source-meta.json`：记录上游 sha256、要素数、抓取日期。
+  比对看哈希不看日期——日期只说明「何时取过」，不说明「内容一样」
+- 新增 `docs/world-data.md`：划清「上游产物」（countries.json / geojson）与
+  「本站撰写」（events / polities / figures）的边界，后者不随上游刷新
+- 建立月度自动检查（每月 1 日 09:00 跑 `--check`；发现差异只报告，不自动改数据）
+
+### 兼容
+- 诗库检索、诗卡、古文、深链接行为不变；`t_poetry` / `t_prose` 夹具改为先聚焦搜索框
+
 ## [2.20.0] - 2026-12-11
 
 ### 新增
