@@ -48,6 +48,11 @@ node scripts/sync_version.js                                 # 刷新资源指�
 ## 许可与数据来源
 
 - 代码与地图数据沿用上游 **GPL-3.0**；郡/州/府边界（CHGIS）仍限学术非商业、不得再分发。
+- **同期世界层**：现代国界来自 Natural Earth（Public domain）；世界政权面积来自 Cliopatria（CC BY 4.0）；
+  `data/world/china-events.json` 由中国主图里程碑派生，随项目 GPL-3.0；人物志
+  `data/world/figures.json` 为本站整理（CC BY 4.0），引文原文为公有领域或短引文，出处见文件内
+  `source` / `sourceUrl`。以上均只作同期背景参照，不表示历史疆域或主权主张，
+  详见 `data/world/README.md`。
 - **诗歌文本层不适用 GPL-3.0**：上游数据源中 chinese-gushiwen 未声明许可、sheepzh/poetry 禁止商用，
   故诗词文本仅供学习交流，不得商用。商用请自行替换 `scripts/build_poetry.js` 的数据源。
 

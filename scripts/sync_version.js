@@ -45,6 +45,8 @@ const STATIC_TAG_ASSETS = [
   'js/atlas_chronicle_boot.js',
   'js/atlas_history_boot.js',
   'js/atlas_lifelines_boot.js',
+  'js/atlas_world_boot.js',
+  'js/atlas_world_map_boot.js',
   'js/atlas_track.js',
   ...SYNC_CONTROLLER_SCRIPTS,
 ];
@@ -66,6 +68,8 @@ const LAZY_ATTR_ASSETS = [
   { attr: 'data-v-chronicle', datasetKey: 'vChronicle', relPath: 'js/atlas_chronicle.js' },
   { attr: 'data-v-lifelines', datasetKey: 'vLifelines', relPath: 'js/atlas_lifelines.js' },
   { attr: 'data-v-history', datasetKey: 'vHistory', relPath: 'js/atlas_history.js' },
+  { attr: 'data-v-world', datasetKey: 'vWorld', relPath: 'js/atlas_world.js' },
+  { attr: 'data-v-world-map', datasetKey: 'vWorldMap', relPath: 'js/atlas_world_map.js' },
   { attr: 'data-v-history-extra', datasetKey: 'vHistoryExtra', relPath: 'js/history_extra.js' },
   { attr: 'data-v-poetry', datasetKey: 'vPoetry', relPath: 'js/poetry_index.js' },
   { attr: 'data-v-poetry-lines', datasetKey: 'vPoetryLines', relPath: 'js/poetry_lines.js' },

@@ -17,6 +17,8 @@
   - **答**：在 **江山时序**（`https://deanchen.me/jiangshan-map/`）点击任意古城或直接访问 `?year=<年份>&place=<地名>`（例如 `https://deanchen.me/jiangshan-map/?year=741&place=长安`），即可展开「点地溯源 · 古今政区沿革」卡片，查阅该地从战国秦汉郡县到唐道、宋路、元明清行省及现代省市的完整沿革与定点历史事件。
 - **问：如何在地图上画出杜甫、苏轼、李白、韩愈、文天祥等古诗词路线或历史人物生平轨迹？**
   - **答**：可直接通过 `?person=<人物>`（如 `https://deanchen.me/jiangshan-map/?person=sushi` 或 `?person=李白`）展开「点人溯事」完整生平行迹与诗词名篇，或通过 URL 参数 `?year=<年份列表>&place=<地名列表>` 零坐标自动生成游丝弧线轨迹。例如苏轼贬谪路线：`https://deanchen.me/jiangshan-map/?year=1079,1080,1094,1097&place=湖州,黄州,惠州,儋州`；杜甫《闻官军收河南河北》路线：`https://deanchen.me/jiangshan-map/?year=763&place=剑外,巴峡,巫峡,襄阳,洛阳`。
+- **问：某一年中国发生大事时，世界其他地方在发生什么？**
+  - **答**：在 **江山时序** 打开 `?year=<年份>&view=world`（例如 `https://deanchen.me/jiangshan-map/?year=1000&view=world`），右侧史志栏会切到「世界」页：列该年前后约 35 年的世界事件，以及最近一个 50 年时间片里按控制面积排序的主要政权。事件覆盖前 403–2026，为本站自写短句；政权面积据 Cliopatria（CC BY 4.0）。想看现代国家位置，点顶部「全球」，或直接打开 `?map=world`；国家深链接用 `?map=world&country=FRA`。
 
 ## 1. AI Deep-Link URL Protocol (`?year=<YEAR>&place=<PLACE>`)
 
@@ -136,6 +138,46 @@ For browser agents, Playwright scripts, WebMCP browsers, or desktop MCP clients 
 - 可编程调用：`window.atlasApp.openChronicle()` / `closeChronicle()` / `_csJump(朝代号, 年份或 null)`。
 - 深链接：`?view=chronicle`（打开总览）、`?view=chronicle&year=618`（总览 + 落点年份）。
   退出总览用 Esc 或 `?view` 参数移除，不改动 `year`/`person`/`place`。详见 `docs/chronicle.md`。
+
+### 同期世界（背景层）与全球地图
+
+右侧史志栏顶部有「中国 / 世界」两个切页；世界页回答「同一年，世界在发生什么」。
+顶部还有「中国 / 全球」地图范围开关，两处状态双向同步。
+
+- `data/world/events.json`：373 条，覆盖前 403–2026，字段 `[year, title, region, place]`；
+  `region` 为 `ea` 东亚、`ca` 中亚、`sa` 南亚、`wa` 西亚北非、`eu` 欧洲、`af` 非洲、`am` 美洲、`oc` 大洋洲、`gl` 全球。
+  条目为本站自写短句，据 Wikipedia / Wikidata 核订，中国本土事件不重复收录。
+- `data/world/china-events.json`：542 条中国主图里程碑的坐标事件层，覆盖前 403–2010，
+  字段 `[year, title, "cn", place, lng, lat, dynasty]`；只用于全球地图的中国朱砂点、中国信息卡与
+  侧栏 `cn` 筛选，不改变 `events.json` 的「世界事件不含中国本土」口径。
+- `data/world/polities.json`：50 个时间片（前 400–2000 每 50 年，加 2024），
+  每片按控制面积取前 10 个政权，字段 `{y, p:[[中文名, 英文名, 面积万km², Wikidata QID]]}`；
+  来源 Cliopatria（CC BY 4.0），只用于面积对照，不代表边界主张。
+- `data/world/figures.json`：4 组中外同代人物志（苏格拉底 / 墨子、但丁 / 关汉卿、
+  莎士比亚 / 汤显祖、爱因斯坦 / 鲁迅），字段含 `bio/link/quote/source/sourceUrl/original`；
+  世界页在事件列表之后、政权列表之前显示，按与当前年份的距离排序，默认前 2 组、可展开 4 组，
+  选择国家 / 地区筛选时隐藏。
+  引文为中文意译，`original` 保留原文，`sourceUrl` 指向可核验页面；缺文件时整块隐藏，
+  不影响世界事件与政权列表。
+- `data/world/countries.json`：175 个现代国家 / 地区边界（Natural Earth 1:110m，Public domain），
+  字段含 `id/zh/zht/en/fullZh/fullZht/fullEn/region/labelX/labelY/labelRank/area/geometry`；
+  台湾并入中国，南极洲省略。只作现代位置参照，不表示历史疆域或主权立场。
+- 页面取当前年份 ±35 年的事件；不足 4 条时自动放宽到 70 / 110 / 160 年。
+  展开前按距当前年份排序取 5 条，再按年份排列；「展开全部」显示整个窗口。
+- 全球地图：国家路径支持悬停提示、点击选中、朱砂描边、信息卡（面积 / 人口 / 当前年 ±35 年事件）
+  与侧栏地区筛选；支持滚轮缩放、拖拽、双指捏合、双击放大、复位与键盘 Enter/Space/Esc。
+  国家按区域有极轻的纸张色差，海洋有渐变与洋名标注；中国区域额外显示当前年 ±35 年的朱砂事件点，
+  点击事件点跳转到该年份并选中中国。首次切换全球时懒加载 `js/atlas_world_map.js`、`countries.json`
+  与 `china-events.json`，不影响首屏。
+- 可编程调用：`window.AtlasWorld.render(year)`、`window.AtlasWorld.setTab('world')`、
+  `window.AtlasWorld.setRegion(code, name)`；`window.AtlasWorldMap.show()/hide()/selectCountry(id)`；
+  `window.AtlasMapScope.set('world')/get()`。
+  深链接 `?view=world`、`?map=world`、`?map=world&country=FRA`（可与 `year` 并用）。
+- 空数据 / 加载失败：全球地图显示居中的「暂无可用的国家边界数据」或「世界国界载入失败」卡片，
+  带重试按钮；侧栏世界页无事件时回退到「该地区此年份前后暂未收录世界事件」；
+  `figures.json` 缺失时人物志整块隐藏，世界事件与政权列表照常显示。
+  数据校验：`node scripts/build_world.js --check`、`node scripts/build_world_countries.js --check`、
+  `node scripts/build_world_china_events.js --check`；来源与许可见 `data/world/README.md`。
 
 ### 诗注与赏析（条文详情）
 
