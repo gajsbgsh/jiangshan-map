@@ -20,6 +20,7 @@
   var WINDOW_STEPS = [35, 70, 110, 160];
   var MIN_EVENTS = 4;
   var EVENT_LIMIT = 5;
+  var CN_LIMIT = 5;
   var POLITY_LIMIT = 5;
   var FIGURE_LIMIT = 2;
 
@@ -238,6 +239,20 @@
     polityBlock.appendChild(pList);
     polityBlock.appendChild(pMore);
 
+    // 同期中国：世界侧栏讲「同一时期的世界」，但读的人是中国史的使用者——
+    // 看见前 500 年的希腊，多半想顺手知道此时中国在做什么。
+    // 放在世界事件之后、政权与人物志之前：先世界、再对照、后补充信息。
+    var cnBlock = el('div', 'world-cn-block');
+    var cnHead = el('div', 'world-cn-head');
+    cnHead.appendChild(el('h4', null, '同期中国'));
+    var cnNote = el('span', null, '');
+    cnNote.id = 'world-cn-note';
+    cnHead.appendChild(cnNote);
+    var cnList = el('ul', 'world-events');
+    cnList.id = 'world-cn-events';
+    cnBlock.appendChild(cnHead);
+    cnBlock.appendChild(cnList);
+
     var figureBlock = el('div', 'world-figure-block');
     var fHead = el('div', 'world-figure-head');
     fHead.appendChild(el('h4', null, '人物志 · 四组同代人'));
@@ -264,6 +279,7 @@
     section.appendChild(filter);
     section.appendChild(list);
     section.appendChild(more);
+    section.appendChild(cnBlock);
     section.appendChild(figureBlock);
     section.appendChild(polityBlock);
     section.appendChild(foot);
@@ -274,7 +290,13 @@
 
     section.addEventListener('click', function (e) {
       var t = e.target;
-      if (!t || !t.id) return;
+      if (!t) return;
+      var cnRow = t.closest ? t.closest('[data-cn-year]') : null;
+      if (cnRow) {
+        openChinaEvent(cnRow.getAttribute('data-cn-year'));
+        return;
+      }
+      if (!t.id) return;
       if (t.id === 'world-more') {
         STATE.expanded = !STATE.expanded;
         render(STATE.year);
@@ -306,6 +328,8 @@
     if (more) more.hidden = true;
     var pMore = document.getElementById('world-polity-more');
     if (pMore) pMore.hidden = true;
+    var cnBlock = document.querySelector('#world-section .world-cn-block');
+    if (cnBlock) cnBlock.hidden = true;
     var figureBlock = document.querySelector('#world-section .world-figure-block');
     if (figureBlock) figureBlock.hidden = true;
     var fMore = document.getElementById('world-figure-more');
@@ -348,6 +372,93 @@
     STATE.regionFilter = null;
     STATE.regionName = '';
     render(STATE.year);
+  }
+
+  /* 同期中国：从 china-events.json（542 条，主图 milestones 派生）取当前年附近
+   * 最近 5 件。窗口比世界事件宽一倍——中国事件密，±35 年内常常挤满，
+   * 但也不能让「前 500 年」这种空档时刻只剩一条。
+   *
+   * 侧栏已经按区域筛选时不显示：那时主列表本身就是中国事件，再列一遍是重复。 */
+  function renderChina(year, section) {
+    var block = section && section.querySelector('.world-cn-block');
+    if (!block) return;
+    var list = document.getElementById('world-cn-events');
+    var note = document.getElementById('world-cn-note');
+    var events = STATE.chinaEvents || [];
+    var dup = Boolean(STATE.regionFilter);
+    block.hidden = dup || !events.length;
+    if (!list || dup || !events.length) {
+      if (list) list.innerHTML = '';
+      if (note) note.textContent = '';
+      return;
+    }
+
+    var reach = BASE_WINDOW * 2;
+    var near = events
+      .filter(function (ev) {
+        return Number.isFinite(ev[0]) && Math.abs(ev[0] - year) <= reach;
+      })
+      .sort(function (a, b) {
+        return Math.abs(a[0] - year) - Math.abs(b[0] - year) || a[0] - b[0];
+      })
+      .slice(0, CN_LIMIT)
+      .sort(function (a, b) {
+        return a[0] - b[0];
+      });
+
+    if (!near.length) {
+      block.hidden = true;
+      if (list) list.innerHTML = '';
+      if (note) note.textContent = '';
+      return;
+    }
+
+    var a = app();
+    var english = a && a.locale === 'en';
+    var zhFn = a && typeof a._zh === 'function' ? a._zh.bind(a) : function (x) { return x; };
+    list.innerHTML = '';
+    for (var i = 0; i < near.length; i += 1) {
+      var ev = near[i];
+      var li = el('li');
+      li.setAttribute('data-cn-year', String(ev[0]));
+      li.title = english
+        ? 'Back to the China map at ' + yearLabel(ev[0])
+        : '回到中国主图，查看' + yearLabel(ev[0]) + '年';
+      li.appendChild(el('span', 'wev-yr', yearLabel(ev[0])));
+      var body = el('span', 'wev-body');
+      body.appendChild(el('span', 'wev-title', zhFn(ev[1])));
+      if (ev[3]) body.appendChild(el('span', 'wev-meta', zhFn(ev[3])));
+      li.appendChild(body);
+      list.appendChild(li);
+    }
+    if (note) {
+      note.textContent = english
+        ? '±' + reach + 'y · ' + near.length + ' events · click to return'
+        : '前后 ' + reach + ' 年 · ' + near.length + ' 件 · 点条目回主图';
+    }
+  }
+
+  /* 点「同期中国」的一条：切回中国主图 → 跳那年 → 展开事件气泡。
+   * 范围切换没有公开 API，直接触发顶部那颗按钮，与用户手动点等价。 */
+  function openChinaEvent(year) {
+    var a = app();
+    if (!a) return;
+    var cnBtn = document.querySelector('#map-scope-switch [data-scope="cn"]');
+    if (cnBtn) cnBtn.click();
+    if (typeof a.jumpToYear === 'function') a.jumpToYear(Number(year));
+    var dd = (a.dynasties || []).filter(function (d) {
+      return Number(year) >= d.fromYear && Number(year) <= d.toYear;
+    })[0];
+    var m =
+      dd &&
+      (dd.milestones || []).filter(function (mm) {
+        return Number(mm.year) === Number(year);
+      })[0];
+    if (m && typeof a.openMilestoneBalloon === 'function') {
+      setTimeout(function () {
+        a.openMilestoneBalloon(dd, m, {});
+      }, 320);
+    }
   }
 
   function renderFigures(year, section) {
@@ -523,6 +634,8 @@
         more.textContent = STATE.expanded ? '收起' : '展开全部 ' + win.events.length + ' 条';
       }
     }
+
+    renderChina(y, section);
 
     var slice = sliceFor(y);
     var pList = document.getElementById('world-polities');

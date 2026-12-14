@@ -1,6 +1,6 @@
 {
   "name": "jiangshan-map",
-  "version": "2.21.0",
+  "version": "2.22.0",
   "upstream": "DeanChensj/jiangshan-map",
   "note": "本仓库在上游基础上接入诗词模块。version 为本仓库版本，与上游版本不通用；改动前请先看 CHANGELOG.md。",
   "poetry": {
@@ -42,7 +42,7 @@
     },
     "chainEras": 8
   },
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "chronicle": {
     "dynasties": 18,
     "milestones": 542,
@@ -183,5 +183,13 @@
     "features": 177,
     "automation": "每月 1 日 09:00 —check，只报告不改数据",
     "note": "events/polities/figures 是本站撰写的文本，不在刷新范围"
+  },
+  "worldRev": {
+    "block": "#world-cn-events（.world-cn-block）",
+    "source": "data/world/china-events.json（542 条，主图派生，零额外请求）",
+    "window": "±70y（世界事件的 2 倍），取最近 5 件后按年升序",
+    "entry": "编年面板 → 世界 → 同期中国 → 点条目回主图",
+    "hiddenWhen": "regionFilter 生效时（主列表已是中国事件）",
+    "note": "点条目走 [data-scope=\"cn\"] 按钮 + jumpToYear + openMilestoneBalloon"
   }
 }
